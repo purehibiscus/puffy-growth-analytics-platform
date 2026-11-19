@@ -117,7 +117,7 @@ def test_audit_log_records_inventory_change(tmp_path, monkeypatch):
         "sku": "TEST-001",
         "inventory_item_id": "test-item-1",
         "shopify_available_qty": 5,
-        "inventory_qty": 12,
+        "source_inventory_qty": 12,
     })
 
     append_audit_log("test-run-1", row, "UPDATED")
@@ -131,6 +131,30 @@ def test_audit_log_records_inventory_change(tmp_path, monkeypatch):
     assert log.loc[0, "quantity_delta"] == 7
     assert log.loc[0, "outcome"] == "UPDATED"
 
+def test_audit_log_uses_reconciliation_output_schema(
+    tmp_path, monkeypatch
+):
+    monkeypatch.setattr(inventory_sync, "OUTPUT_DIR", tmp_path)
+
+    reconciliation = build_reconciliation(
+        source_data(quantity=15),
+        shopify_data(quantity=8),
+    )
+
+    row = reconciliation.iloc[0]
+
+    assert row["status"] == "MISMATCH"
+    assert row["source_inventory_qty"] == 15
+    assert row["shopify_available_qty"] == 8
+
+    append_audit_log("integration-run-1", row, "UPDATED")
+
+    log = pd.read_csv(tmp_path / "inventory_audit_log.csv")
+
+    assert log.loc[0, "original_quantity"] == 8
+    assert log.loc[0, "target_quantity"] == 15
+    assert log.loc[0, "quantity_delta"] == 7
+    assert log.loc[0, "outcome"] == "UPDATED"
 
 def test_audit_log_appends_records(tmp_path, monkeypatch):
     monkeypatch.setattr(inventory_sync, "OUTPUT_DIR", tmp_path)

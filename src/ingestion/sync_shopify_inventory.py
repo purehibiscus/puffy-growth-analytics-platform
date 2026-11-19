@@ -270,11 +270,11 @@ def append_audit_log(run_id, row, outcome):
         "sku": row.get("sku", ""),
         "inventory_item_id": row.get("inventory_item_id", ""),
         "original_quantity": row.get("shopify_available_qty", ""),
-        "target_quantity": row.get("inventory_qty", ""),
+        "target_quantity": row.get("source_inventory_qty", ""),
         "quantity_delta": (
-            row.get("inventory_qty", 0)
+            row.get("source_inventory_qty", 0)
             - row.get("shopify_available_qty", 0)
-            if pd.notna(row.get("inventory_qty"))
+            if pd.notna(row.get("source_inventory_qty"))
             and pd.notna(row.get("shopify_available_qty"))
             else ""
         ),
