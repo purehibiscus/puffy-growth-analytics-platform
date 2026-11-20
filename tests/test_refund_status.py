@@ -69,3 +69,29 @@ def test_input_orders_are_not_modified():
     validate_refund_status(orders)
 
     pd.testing.assert_frame_equal(orders, original)
+
+
+def test_missing_refund_amount_is_flagged():
+    orders = pd.DataFrame([{
+        "order_id": "ORD-006",
+        "order_status": "refunded",
+        "refund_amount": None,
+        "net_revenue": 0.00,
+    }])
+
+    result = validate_refund_status(orders)
+
+    assert result.loc[0, "refund_status_issue"]
+
+
+def test_missing_net_revenue_is_flagged():
+    orders = pd.DataFrame([{
+        "order_id": "ORD-007",
+        "order_status": "cancelled",
+        "refund_amount": 75.00,
+        "net_revenue": None,
+    }])
+
+    result = validate_refund_status(orders)
+
+    assert result.loc[0, "refund_status_issue"]
