@@ -65,3 +65,62 @@ def test_tolerance_must_be_positive():
 
     with pytest.raises(ValueError, match="greater than zero"):
         build_revenue_reconciliation(orders, items, tolerance=0)
+
+def test_duplicate_order_headers_are_rejected():
+    orders, items = sample_data()
+    orders = pd.concat([orders, orders], ignore_index=True)
+
+    with pytest.raises(ValueError, match="duplicate order_id"):
+        build_revenue_reconciliation(orders, items)
+
+
+def test_orphaned_item_orders_are_rejected():
+    orders, items = sample_data()
+    items.loc[1] = {"order_id": "ORD-UNKNOWN", "line_revenue": 20.00}
+
+    with pytest.raises(ValueError, match="no matching order"):
+        build_revenue_reconciliation(orders, items)
+
+
+@pytest.mark.parametrize("field,value", [
+    ("subtotal", None),
+    ("discount", "invalid"),
+    ("shipping", float("nan")),
+    ("tax", float("inf")),
+    ("refund_amount", None),
+    ("net_revenue", "invalid"),
+])
+def test_invalid_order_financial_values_are_rejected(field, value):
+    orders, items = sample_data()
+    orders[field] = orders[field].astype(object)
+    orders.loc[0, field] = value
+
+    with pytest.raises(ValueError, match="finite numeric values"):
+        build_revenue_reconciliation(orders, items)
+
+
+def test_invalid_item_revenue_is_rejected():
+    orders, items = sample_data()
+    items["line_revenue"] = items["line_revenue"].astype(object)
+    items.loc[0, "line_revenue"] = "invalid"
+
+    with pytest.raises(ValueError, match="finite numeric values"):
+        build_revenue_reconciliation(orders, items)
+
+
+def test_missing_order_identifier_is_rejected():
+    orders, items = sample_data()
+    orders.loc[0, "order_id"] = None
+
+    with pytest.raises(ValueError, match="order_id"):
+        build_revenue_reconciliation(orders, items)
+
+def test_reconciliation_does_not_modify_input_orders():
+    orders, items = sample_data()
+    orders["subtotal"] = orders["subtotal"].astype(object)
+    orders.loc[0, "subtotal"] = "100.00"
+    original_orders = orders.copy(deep=True)
+
+    build_revenue_reconciliation(orders, items)
+
+    pd.testing.assert_frame_equal(orders, original_orders)
