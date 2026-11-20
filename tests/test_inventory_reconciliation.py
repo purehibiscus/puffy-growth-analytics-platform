@@ -131,6 +131,7 @@ def test_audit_log_records_inventory_change(tmp_path, monkeypatch):
     assert log.loc[0, "quantity_delta"] == 7
     assert log.loc[0, "outcome"] == "UPDATED"
 
+
 def test_audit_log_uses_reconciliation_output_schema(
     tmp_path, monkeypatch
 ):
@@ -155,6 +156,7 @@ def test_audit_log_uses_reconciliation_output_schema(
     assert log.loc[0, "target_quantity"] == 15
     assert log.loc[0, "quantity_delta"] == 7
     assert log.loc[0, "outcome"] == "UPDATED"
+
 
 def test_audit_log_appends_records(tmp_path, monkeypatch):
     monkeypatch.setattr(inventory_sync, "OUTPUT_DIR", tmp_path)
@@ -232,24 +234,39 @@ def test_set_inventory_handles_missing_mutation_result(monkeypatch):
     assert result == "UPDATE_FAILED: Missing mutation result."
 
 
-def test_set_inventory_uses_compare_and_set_quantities(monkeypatch):
-    captured = {}
+def test_set_inventory_verifies_quantity_after_mutation(monkeypatch):
+    captured = {"queries": []}
 
     def fake_graphql_request(access_token, query):
-        captured["query"] = query
+        captured["queries"].append(query)
+
+        if "inventorySetQuantities" in query:
+            return {
+                "data": {
+                    "inventorySetQuantities": {
+                        "userErrors": [],
+                        "inventoryAdjustmentGroup": {
+                            "createdAt": "2026-10-15T00:00:00Z",
+                            "reason": "correction",
+                            "changes": [{
+                                "name": "available",
+                                "delta": 7,
+                                "quantityAfterChange": 12,
+                            }],
+                        },
+                    }
+                }
+            }
+
         return {
             "data": {
-                "inventorySetQuantities": {
-                    "userErrors": [],
-                    "inventoryAdjustmentGroup": {
-                        "createdAt": "2026-10-15T00:00:00Z",
-                        "reason": "correction",
-                        "changes": [{
+                "inventoryItem": {
+                    "inventoryLevel": {
+                        "quantities": [{
                             "name": "available",
-                            "delta": 7,
-                            "quantityAfterChange": 12,
-                        }],
-                    },
+                            "quantity": 12,
+                        }]
+                    }
                 }
             }
         }
@@ -269,7 +286,103 @@ def test_set_inventory_uses_compare_and_set_quantities(monkeypatch):
 
     result = inventory_sync.set_inventory("fake-token", row, "test-run")
 
-    assert result == "UPDATED"
-    assert "changeFromQuantity: 5" in captured["query"]
-    assert "quantity: 12" in captured["query"]
-    assert "gid://shopify/InventoryItem/1" in captured["query"]
+    assert result == "UPDATED_VERIFIED"
+    assert len(captured["queries"]) == 2
+    assert "changeFromQuantity: 5" in captured["queries"][0]
+    assert "quantity: 12" in captured["queries"][0]
+    assert "gid://shopify/InventoryItem/1" in captured["queries"][1]
+    assert "inventoryLevel" in captured["queries"][1]
+
+
+def test_set_inventory_detects_verification_quantity_mismatch(monkeypatch):
+    calls = {"count": 0}
+
+    def fake_graphql_request(access_token, query):
+        calls["count"] += 1
+
+        if "inventorySetQuantities" in query:
+            return {
+                "data": {
+                    "inventorySetQuantities": {
+                        "userErrors": [],
+                        "inventoryAdjustmentGroup": {
+                            "createdAt": "2026-10-15T00:00:00Z",
+                            "reason": "correction",
+                            "changes": [],
+                        },
+                    }
+                }
+            }
+
+        return {
+            "data": {
+                "inventoryItem": {
+                    "inventoryLevel": {
+                        "quantities": [{
+                            "name": "available",
+                            "quantity": 10,
+                        }]
+                    }
+                }
+            }
+        }
+
+    monkeypatch.setattr(
+        inventory_sync,
+        "graphql_request",
+        fake_graphql_request,
+    )
+
+    row = pd.Series({
+        "sku": "TEST-001",
+        "shopify_available_qty": 5,
+        "source_inventory_qty": 12,
+        "inventory_item_id": "gid://shopify/InventoryItem/1",
+    })
+
+    result = inventory_sync.set_inventory("fake-token", row, "test-run")
+
+    assert result == "UPDATE_VERIFICATION_FAILED: expected 12, observed 10"
+    assert calls["count"] == 2
+
+
+def test_set_inventory_reports_verification_query_failure(monkeypatch):
+    calls = {"count": 0}
+
+    def fake_graphql_request(access_token, query):
+        calls["count"] += 1
+
+        if "inventorySetQuantities" in query:
+            return {
+                "data": {
+                    "inventorySetQuantities": {
+                        "userErrors": [],
+                        "inventoryAdjustmentGroup": {
+                            "createdAt": "2026-10-15T00:00:00Z",
+                            "reason": "correction",
+                            "changes": [],
+                        },
+                    }
+                }
+            }
+
+        raise RuntimeError("Verification query unavailable")
+
+    monkeypatch.setattr(
+        inventory_sync,
+        "graphql_request",
+        fake_graphql_request,
+    )
+
+    row = pd.Series({
+        "sku": "TEST-001",
+        "shopify_available_qty": 5,
+        "source_inventory_qty": 12,
+        "inventory_item_id": "gid://shopify/InventoryItem/1",
+    })
+
+    result = inventory_sync.set_inventory("fake-token", row, "test-run")
+
+    assert result.startswith("UPDATE_APPLIED_VERIFICATION_ERROR:")
+    assert "Verification query unavailable" in result
+    assert calls["count"] == 2

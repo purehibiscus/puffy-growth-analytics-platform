@@ -189,7 +189,7 @@ def build_reconciliation(source, shopify):
 
 
 def set_inventory(access_token, row, run_id):
-    """Set one quantity using a compare-and-set safety check."""
+    """Set one quantity using compare-and-set and verify the final quantity."""
     sku = row["sku"]
     current_qty = int(row["shopify_available_qty"])
     target_qty = int(row["source_inventory_qty"])
@@ -256,7 +256,55 @@ def set_inventory(access_token, row, run_id):
     if not isinstance(adjustment_group, dict):
         return "UPDATE_FAILED: Missing inventory adjustment group."
 
-    return "UPDATED"
+    # Independently read the location-specific available quantity.
+    verification_query = f"""
+    query {{
+      inventoryItem(id: "{inventory_item_id}") {{
+        inventoryLevel(locationId: "{LOCATION_ID}") {{
+          quantities(names: ["available"]) {{
+            name
+            quantity
+          }}
+        }}
+      }}
+    }}
+    """
+
+    try:
+        verification_response = graphql_request(
+            access_token,
+            verification_query,
+        )
+
+        inventory_item = (
+            (verification_response.get("data") or {}).get(
+                "inventoryItem"
+            ) or {}
+        )
+        inventory_level = inventory_item.get("inventoryLevel") or {}
+
+        observed_qty = None
+        for quantity in inventory_level.get("quantities") or []:
+            if quantity.get("name") == "available":
+                observed_qty = int(quantity["quantity"])
+                break
+
+    except Exception as exc:
+        return (
+            "UPDATE_APPLIED_VERIFICATION_ERROR: "
+            f"{exc}"
+        )
+
+    if observed_qty is None or observed_qty != target_qty:
+        observed = (
+            observed_qty if observed_qty is not None else "unavailable"
+        )
+        return (
+            "UPDATE_VERIFICATION_FAILED: "
+            f"expected {target_qty}, observed {observed}"
+        )
+
+    return "UPDATED_VERIFIED"
 
 def append_audit_log(run_id, row, outcome):
     audit_path = OUTPUT_DIR / "inventory_audit_log.csv"
