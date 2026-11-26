@@ -1,4 +1,3 @@
-
 version: 2
 
 models:
@@ -18,13 +17,14 @@ models:
         data_tests:
           - not_null
 
-
   - name: fct_ga4_sessions
-    description: "One row per synthetic GA4 session."
+    description: "One row per user-session pair."
     columns:
+      - name: user_id
+        data_tests:
+          - not_null
       - name: session_id
         data_tests:
-          - unique
           - not_null
       - name: session_date
         data_tests:

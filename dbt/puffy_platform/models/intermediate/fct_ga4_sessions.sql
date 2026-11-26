@@ -9,8 +9,8 @@ with events as (
 session_summary as (
 
     select
+        user_id,
         session_id,
-        max(user_id) as user_id,
 
         min(event_timestamp) as session_start_timestamp,
         max(event_timestamp) as session_end_timestamp,
@@ -80,7 +80,7 @@ array_agg(
         max(scroll_depth_pct) as max_scroll_depth_pct
 
     from events
-    group by session_id
+    group by user_id, session_id
 
 )
 

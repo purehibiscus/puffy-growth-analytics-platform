@@ -1,6 +1,7 @@
 with session_events as (
 
     select
+        user_id,
         session_id,
         date(min(event_timestamp)) as session_date,
 
@@ -21,7 +22,7 @@ with session_events as (
         ) as events
 
     from {{ ref('stg_ga4_events') }}
-    group by session_id
+    group by user_id, session_id
 
 ),
 
@@ -153,6 +154,7 @@ purchase_stage as (
 )
 
 select
+    user_id,
     session_id,
     session_date,
 
