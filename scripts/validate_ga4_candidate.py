@@ -2,7 +2,7 @@
 from pathlib import Path
 import pandas as pd
 
-path = Path("data/synthetic/ga4_events_corrected_candidate.csv")
+path = Path("data/synthetic/ga4_events.csv")
 df = pd.read_csv(path)
 df["event_timestamp"] = pd.to_datetime(
     df["event_timestamp"], utc=True, errors="coerce"

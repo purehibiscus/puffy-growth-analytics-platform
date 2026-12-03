@@ -32,7 +32,7 @@ def summarize_dataset(name, path):
 
     df = pd.read_csv(
         path,
-        usecols=["event_name", "session_id", "event_timestamp"],
+        usecols=["event_name", "session_id", "user_id", "event_timestamp"],
     )
 
     df["event_timestamp"] = pd.to_datetime(
@@ -43,7 +43,7 @@ def summarize_dataset(name, path):
 
     sessions = (
         df.sort_values(["session_id", "event_timestamp"])
-        .groupby("session_id", sort=False)["event_name"]
+        .groupby(["user_id", "session_id"], sort=False)["event_name"]
         .agg(list)
     )
 

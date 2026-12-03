@@ -143,3 +143,52 @@ def test_different_seeds_change_generated_data(tmp_path):
     )
 
     assert not first.equals(second)
+
+def test_each_session_belongs_to_exactly_one_user(tmp_path):
+    df = generate_to_path(tmp_path / "events.csv")
+
+    users_per_session = (
+        df.groupby("session_id")["user_id"].nunique()
+    )
+
+    assert (users_per_session == 1).all()
+
+
+def test_user_experiment_assignment_is_consistent_across_sessions(tmp_path):
+    df = generate_to_path(
+        tmp_path / "events.csv",
+        rows=10000,
+        seed=42,
+    )
+
+    enrolled = df[df["experiment_id"] != "(none)"]
+
+    assignments = (
+        enrolled.groupby(["user_id", "experiment_id"])[
+            "experiment_variant"
+        ].nunique()
+    )
+
+    assert (assignments == 1).all()
+
+
+def test_experiment_assignments_have_valid_variants(tmp_path):
+    df = generate_to_path(
+        tmp_path / "events.csv",
+        rows=10000,
+        seed=42,
+    )
+
+    enrolled = df[df["experiment_id"] != "(none)"]
+
+    assert set(enrolled["experiment_id"].unique()).issubset(
+        {"EXP-001", "EXP-002"}
+    )
+
+    assert set(enrolled["experiment_variant"].unique()).issubset(
+        {"control", "treatment"}
+    )
+
+    unenrolled = df[df["experiment_id"] == "(none)"]
+
+    assert (unenrolled["experiment_variant"] == "(none)").all()

@@ -240,6 +240,7 @@ def generate_events(rows, seed, days, output, chunk_size):
 
     # Users can appear in multiple sessions, as in normal analytics data.
     user_pool_size = max(1, rows // 8)
+    experiment_assignments = {}
 
     with output.open("w", newline="", encoding="utf-8") as csv_file:
         writer = csv.DictWriter(
@@ -269,8 +270,14 @@ def generate_events(rows, seed, days, output, chunk_size):
             if experiment_id == "(none)":
                 experiment_variant = "(none)"
             else:
-                experiment_variant = rng.choice(["control", "treatment"])
+                assignment_key = (user_id, experiment_id)
 
+                if assignment_key not in experiment_assignments:
+                    experiment_assignments[assignment_key] = rng.choice(
+                        ["control", "treatment"]
+                    )
+
+                experiment_variant = experiment_assignments[assignment_key]
             context = {
                 "traffic_source": traffic_source,
                 "traffic_medium": traffic_medium,
