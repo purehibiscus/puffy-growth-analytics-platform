@@ -1,0 +1,68 @@
+{
+  "dataset": "Puffy synthetic Shopify v2",
+  "generated_at_utc": "2026-12-08T11:16:21Z",
+  "seed": 42,
+  "parameters": {
+    "orders": 30000,
+    "days": 60,
+    "start_date": "2026-06-01",
+    "end_date_exclusive": "2026-07-31",
+    "currency": "USD"
+  },
+  "source_files": [
+    "data/synthetic/customers.csv",
+    "data/synthetic/products.csv",
+    "data/synthetic/shopify_orders.csv",
+    "data/synthetic/shopify_order_items.csv"
+  ],
+  "source_counts": {
+    "customers": 25000,
+    "active_products": 94
+  },
+  "row_counts": {
+    "orders": 30000,
+    "order_items": 57600
+  },
+  "basket_size_counts": {
+    "2": 10500,
+    "1": 12000,
+    "3": 5400,
+    "4": 2100
+  },
+  "lifecycle_scenario_counts": {
+    "paid_fulfilled": 21000,
+    "partially_refunded": 2100,
+    "cancelled_before_capture": 900,
+    "paid_partially_fulfilled": 1500,
+    "pending_unfulfilled": 1500,
+    "refunded_after_fulfillment": 900,
+    "paid_unfulfilled": 1500,
+    "cancelled_after_capture": 600
+  },
+  "coupon_counts": {
+    "NONE": 17445,
+    "WELCOME10": 4136,
+    "SAVE15": 2945,
+    "SUMMER25": 2733,
+    "BUNDLE20": 2741
+  },
+  "assumptions": [
+    "All generated records are fictional synthetic data.",
+    "Only active products are selected.",
+    "Product category weights are based on v1 item category counts.",
+    "Product prices and costs use the source product catalogue.",
+    "Coupon labels determine the discount rate; NONE means zero discount.",
+    "BUNDLE20 is assigned only to baskets with at least two lines.",
+    "Free shipping always has a zero shipping charge.",
+    "Standard and express shipping charges are sampled from positive v1 amounts.",
+    "Tax is calculated on discounted merchandise value using pooled v1 tax rates.",
+    "Net revenue equals amount captured less refunds.",
+    "Refunds may occur after fulfillment and delivery.",
+    "A refund does not imply a physical product return.",
+    "Marketing dimensions are sampled as complete combinations from v1 orders."
+  ],
+  "checksums_sha256": {
+    "shopify_orders_v2.csv": "b76b49c5129667a6696a4d6eca0f2d0dad17ccc87866e9dc776b831d27f6626f",
+    "shopify_order_items_v2.csv": "62a8e16c2d1be86a5e369b90af07c765e1bb837c91b0067c3f16351fe23268c8"
+  }
+}

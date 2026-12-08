@@ -40,3 +40,8 @@ data/synthetic/ga4_events_generated_*.csv
 
 # Corrected GA4 candidate: generated locally, not committed
 data/synthetic/ga4_events_corrected_candidate.csv
+
+# Temporary Shopify V2 validation outputs
+data/synthetic/shopify_v2_integration_test/
+data/synthetic/shopify_v2_repro_test/
+data/synthetic/shopify_v2_utc_test/
