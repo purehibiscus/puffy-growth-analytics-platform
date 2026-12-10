@@ -88,3 +88,34 @@ models:
       - name: sessions
         data_tests:
           - not_null
+
+  - name: mart_growth_performance_daily_v2
+    description: >
+      Daily Shopify V2 growth and revenue performance by acquisition,
+      geography, and device. Eligible revenue includes paid and
+      partially refunded orders only.
+    columns:
+      - name: order_date
+        data_tests:
+          - not_null
+      - name: currency
+        data_tests:
+          - not_null
+      - name: total_orders
+        data_tests:
+          - not_null
+      - name: eligible_orders
+        data_tests:
+          - not_null
+      - name: recorded_net_revenue
+        data_tests:
+          - not_null
+      - name: eligible_net_revenue
+        data_tests:
+          - not_null
+      - name: total_amount_captured
+        data_tests:
+          - not_null
+      - name: total_amount_outstanding
+        data_tests:
+          - not_null

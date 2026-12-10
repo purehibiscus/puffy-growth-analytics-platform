@@ -99,3 +99,68 @@ models:
       - name: user_id
         data_tests:
           - not_null
+
+
+  - name: stg_shopify_orders_v2
+    description: "Cleaned order-level transactions from the synthetic Shopify V2 dataset."
+    columns:
+      - name: order_id
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_customers')
+                field: customer_id
+      - name: order_timestamp
+        data_tests:
+          - not_null
+      - name: order_status
+        data_tests:
+          - not_null
+      - name: financial_status
+        data_tests:
+          - not_null
+      - name: fulfillment_status
+        data_tests:
+          - not_null
+      - name: item_count
+        data_tests:
+          - not_null
+      - name: total_quantity
+        data_tests:
+          - not_null
+      - name: net_revenue
+        data_tests:
+          - not_null
+
+  - name: stg_shopify_order_items_v2
+    description: "Cleaned order-line records from the synthetic Shopify V2 dataset."
+    columns:
+      - name: order_item_id
+        data_tests:
+          - unique
+          - not_null
+      - name: order_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_shopify_orders_v2')
+                field: order_id
+      - name: product_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_products')
+                field: product_id
+      - name: quantity
+        data_tests:
+          - not_null
+      - name: fulfilled_quantity
+        data_tests:
+          - not_null

@@ -32,3 +32,52 @@ models:
       - name: event_count
         data_tests:
           - not_null
+
+  - name: int_order_items_enriched_v2
+    columns:
+      - name: order_item_id
+        data_tests:
+          - unique
+          - not_null
+      - name: order_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_shopify_orders_v2')
+                field: order_id
+      - name: product_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_products')
+                field: product_id
+      - name: line_revenue
+        data_tests:
+          - not_null
+      - name: gross_margin
+        data_tests:
+          - not_null
+
+  - name: fct_orders_v2
+    columns:
+      - name: order_id
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        data_tests:
+          - not_null
+      - name: order_date
+        data_tests:
+          - not_null
+      - name: financial_status
+        data_tests:
+          - not_null
+      - name: net_revenue
+        data_tests:
+          - not_null
+      - name: order_item_count
+        data_tests:
+          - not_null

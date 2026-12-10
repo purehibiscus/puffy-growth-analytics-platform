@@ -20,3 +20,9 @@ sources:
 
       - name: ga4_events
         identifier: raw_ga4_events
+
+      - name: shopify_orders_v2
+        identifier: raw_shopify_orders_v2
+
+      - name: shopify_order_items_v2
+        identifier: raw_shopify_order_items_v2
