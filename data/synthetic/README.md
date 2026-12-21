@@ -5,6 +5,24 @@ Privacy-safe synthetic data for the e-commerce experimentation project.
 All records are fictional and generated with deterministic seed 42.
 Do not represent this as real Puffy data.
 
+Customer Dataset Restoration
+
+The original customer source file, `customers.csv`, contains 25,000 synthetic customer records. During BigQuery restoration, 14,836 missing loyalty-tier values represented as the literal string `None` were normalized to null values for correct ingestion.
+
+The restored upload file is:
+
+* `customers_cleaned.csv`
+
+Validation confirmed:
+
+* 25,000 records and 25,000 unique customer IDs.
+* The original 10-column schema was preserved.
+* All 14,836 missing loyalty-tier values were normalized to null.
+* No literal `None` values remain in the cleaned file.
+* The original `customers.csv` remains unchanged.
+
+The cleaned file was used to restore `growthanalytics.raw_customers` in BigQuery. This is a controlled restoration artifact, not an automatic ingestion pipeline.
+
 GA4 Events Dataset
 
 Primary dataset: `ga4_events.csv`

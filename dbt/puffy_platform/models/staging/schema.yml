@@ -133,10 +133,45 @@ models:
       - name: total_quantity
         data_tests:
           - not_null
+      - name: subtotal
+        data_tests:
+          - not_null
+      - name: discount
+        data_tests:
+          - not_null
+      - name: shipping
+        data_tests:
+          - not_null
+      - name: tax
+        data_tests:
+          - not_null
+      - name: gross_order_value
+        data_tests:
+          - not_null
+      - name: amount_captured
+        data_tests:
+          - not_null
+      - name: item_refund_amount
+        data_tests:
+          - not_null
+      - name: shipping_refund_amount
+        data_tests:
+          - not_null
+      - name: tax_refund_amount
+        data_tests:
+          - not_null
+      - name: refund_amount
+        data_tests:
+          - not_null
       - name: net_revenue
         data_tests:
           - not_null
-
+      - name: amount_outstanding
+        data_tests:
+          - not_null
+      - name: currency
+        data_tests:
+          - not_null
   - name: stg_shopify_order_items_v2
     description: "Cleaned order-line records from the synthetic Shopify V2 dataset."
     columns:
@@ -162,5 +197,26 @@ models:
         data_tests:
           - not_null
       - name: fulfilled_quantity
+        data_tests:
+          - not_null
+      - name: unit_price
+        data_tests:
+          - not_null
+      - name: unit_cost
+        data_tests:
+          - not_null
+      - name: gross_line_value
+        data_tests:
+          - not_null
+      - name: discount
+        data_tests:
+          - not_null
+      - name: line_revenue
+        data_tests:
+          - not_null
+      - name: gross_margin
+        data_tests:
+          - not_null
+      - name: item_refund_amount
         data_tests:
           - not_null

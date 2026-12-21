@@ -15,6 +15,19 @@ with expected as (
             financial_status in ('paid', 'partially_refunded')
         ) as expected_eligible_orders,
 
+        countif(financial_status = 'pending') as expected_pending_orders,
+        countif(financial_status = 'voided') as expected_voided_orders,
+        countif(financial_status = 'refunded') as expected_refunded_orders,
+
+        countif(
+            financial_status = 'partially_refunded'
+        ) as expected_partially_refunded_orders,
+
+        countif(order_status = 'cancelled') as expected_cancelled_orders,
+
+        sum(units_ordered) as expected_units_ordered,
+        sum(units_fulfilled) as expected_units_fulfilled,
+
         sum(net_revenue) as expected_recorded_net_revenue,
 
         sum(
@@ -23,7 +36,18 @@ with expected as (
                     then net_revenue
                 else 0
             end
-        ) as expected_eligible_net_revenue
+        ) as expected_eligible_net_revenue,
+
+        sum(amount_captured) as expected_total_amount_captured,
+        sum(amount_outstanding) as expected_total_amount_outstanding,
+
+        sum(discount) as expected_total_discounts,
+        sum(refund_amount) as expected_total_recorded_refunds,
+        sum(shipping) as expected_total_shipping,
+        sum(tax) as expected_total_tax,
+
+        sum(item_revenue) as expected_item_revenue,
+        sum(item_gross_margin) as expected_item_gross_margin
 
     from {{ ref('fct_orders_v2') }}
 
@@ -47,7 +71,12 @@ actual as (
 
 select
     coalesce(e.order_date, a.order_date) as order_date,
-    coalesce(e.currency, a.currency) as currency
+    coalesce(e.currency, a.currency) as currency,
+    coalesce(e.traffic_source, a.traffic_source) as traffic_source,
+    coalesce(e.traffic_medium, a.traffic_medium) as traffic_medium,
+    coalesce(e.campaign, a.campaign) as campaign,
+    coalesce(e.shipping_country, a.shipping_country) as shipping_country,
+    coalesce(e.device_category, a.device_category) as device_category
 
 from expected e
 
@@ -61,9 +90,41 @@ full outer join actual a
     and e.device_category is not distinct from a.device_category
 
 where
-    e.order_date is null
+       e.order_date is null
     or a.order_date is null
-    or e.expected_total_orders != a.total_orders
-    or e.expected_eligible_orders != a.eligible_orders
-    or abs(e.expected_recorded_net_revenue - a.recorded_net_revenue) > 0.01
-    or abs(e.expected_eligible_net_revenue - a.eligible_net_revenue) > 0.01
+
+    or e.expected_total_orders is distinct from a.total_orders
+    or e.expected_eligible_orders is distinct from a.eligible_orders
+
+    or e.expected_pending_orders is distinct from a.pending_orders
+    or e.expected_voided_orders is distinct from a.voided_orders
+    or e.expected_refunded_orders is distinct from a.refunded_orders
+    or e.expected_partially_refunded_orders is distinct from a.partially_refunded_orders
+    or e.expected_cancelled_orders is distinct from a.cancelled_orders
+
+    or e.expected_units_ordered is distinct from a.units_ordered
+    or e.expected_units_fulfilled is distinct from a.units_fulfilled
+
+    or e.expected_recorded_net_revenue is distinct from a.recorded_net_revenue
+    or e.expected_eligible_net_revenue is distinct from a.eligible_net_revenue
+
+    or e.expected_total_amount_captured is distinct from a.total_amount_captured
+    or e.expected_total_amount_outstanding is distinct from a.total_amount_outstanding
+
+    or e.expected_total_discounts is distinct from a.total_discounts
+    or e.expected_total_recorded_refunds is distinct from a.total_recorded_refunds
+    or e.expected_total_shipping is distinct from a.total_shipping
+    or e.expected_total_tax is distinct from a.total_tax
+
+    or e.expected_item_revenue is distinct from a.item_revenue
+    or e.expected_item_gross_margin is distinct from a.item_gross_margin
+
+    or safe_divide(
+        e.expected_eligible_net_revenue,
+        e.expected_eligible_orders
+    ) is distinct from a.eligible_revenue_per_order
+
+    or safe_divide(
+        e.expected_item_gross_margin,
+        e.expected_item_revenue
+    ) is distinct from a.item_gross_margin_rate
