@@ -48,6 +48,13 @@ with expected as (
 
         sum(item_revenue) as expected_item_revenue,
         sum(item_gross_margin) as expected_item_gross_margin
+        ,
+
+        sum(item_net_revenue_after_refunds)
+            as expected_item_net_revenue_after_refunds,
+
+        sum(item_gross_margin_after_refunds)
+            as expected_item_gross_margin_after_refunds
 
     from {{ ref('fct_orders_v2') }}
 
@@ -119,6 +126,12 @@ where
     or e.expected_item_revenue is distinct from a.item_revenue
     or e.expected_item_gross_margin is distinct from a.item_gross_margin
 
+    or e.expected_item_net_revenue_after_refunds
+        is distinct from a.item_net_revenue_after_refunds
+
+    or e.expected_item_gross_margin_after_refunds
+        is distinct from a.item_gross_margin_after_refunds
+
     or safe_divide(
         e.expected_eligible_net_revenue,
         e.expected_eligible_orders
@@ -128,3 +141,8 @@ where
         e.expected_item_gross_margin,
         e.expected_item_revenue
     ) is distinct from a.item_gross_margin_rate
+
+    or safe_divide(
+        e.expected_item_gross_margin_after_refunds,
+        e.expected_item_net_revenue_after_refunds
+    ) is distinct from a.item_gross_margin_after_refunds_rate

@@ -53,7 +53,13 @@ daily_growth as (
         sum(tax) as total_tax,
 
         sum(item_revenue) as item_revenue,
-        sum(item_gross_margin) as item_gross_margin
+        sum(item_gross_margin) as item_gross_margin,
+
+        sum(item_net_revenue_after_refunds)
+            as item_net_revenue_after_refunds,
+
+        sum(item_gross_margin_after_refunds)
+            as item_gross_margin_after_refunds
 
     from orders
 
@@ -79,6 +85,11 @@ select
     safe_divide(
         item_gross_margin,
         item_revenue
-    ) as item_gross_margin_rate
+    ) as item_gross_margin_rate,
+
+    safe_divide(
+        item_gross_margin_after_refunds,
+        item_net_revenue_after_refunds
+    ) as item_gross_margin_after_refunds_rate
 
 from daily_growth

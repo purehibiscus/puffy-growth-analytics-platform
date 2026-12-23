@@ -1,6 +1,6 @@
 {
   "dataset": "Puffy synthetic Shopify v2",
-  "generated_at_utc": "2026-12-08T11:16:21Z",
+  "generated_at_utc": "2026-12-22T05:12:13Z",
   "seed": 42,
   "parameters": {
     "orders": 30000,
@@ -62,7 +62,7 @@
     "Marketing dimensions are sampled as complete combinations from v1 orders."
   ],
   "checksums_sha256": {
-    "shopify_orders_v2.csv": "b76b49c5129667a6696a4d6eca0f2d0dad17ccc87866e9dc776b831d27f6626f",
-    "shopify_order_items_v2.csv": "62a8e16c2d1be86a5e369b90af07c765e1bb837c91b0067c3f16351fe23268c8"
+    "shopify_orders_v2.csv": "ffd5a3606cfe41ce0ffa06316cbb616a20b6d4e16f494d2803fd5ad8ff599e06",
+    "shopify_order_items_v2.csv": "654b4c67a8aabe71cf651213ae33b53fa21b1759f15264f81f46ec38355a98fb"
   }
 }

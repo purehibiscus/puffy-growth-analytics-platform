@@ -1,3 +1,4 @@
+
 with orders as (
 
     select *
@@ -14,7 +15,13 @@ order_item_metrics as (
         sum(fulfilled_quantity) as units_fulfilled,
         sum(line_revenue) as item_revenue,
         sum(gross_margin) as item_gross_margin,
-        sum(item_refund_amount) as item_refund_amount
+        sum(item_refund_amount) as item_refund_amount,
+
+        sum(item_net_revenue_after_refunds)
+            as item_net_revenue_after_refunds,
+
+        sum(item_gross_margin_after_refunds)
+            as item_gross_margin_after_refunds
 
     from {{ ref('int_order_items_enriched_v2') }}
     group by order_id
@@ -67,7 +74,14 @@ select
     coalesce(i.item_revenue, 0) as item_revenue,
     coalesce(i.item_gross_margin, 0) as item_gross_margin,
 
-    coalesce(i.item_refund_amount, 0) as item_refund_amount_from_items
+    coalesce(i.item_refund_amount, 0)
+        as item_refund_amount_from_items,
+
+    coalesce(i.item_net_revenue_after_refunds, 0)
+        as item_net_revenue_after_refunds,
+
+    coalesce(i.item_gross_margin_after_refunds, 0)
+        as item_gross_margin_after_refunds
 
 from orders o
 

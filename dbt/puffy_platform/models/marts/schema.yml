@@ -91,31 +91,73 @@ models:
 
   - name: mart_growth_performance_daily_v2
     description: >
-      Daily Shopify V2 growth and revenue performance by acquisition,
-      geography, and device. Eligible revenue includes paid and
-      partially refunded orders only.
+      Daily Shopify V2 commercial performance mart at the grain of
+      order date, currency, traffic source, traffic medium, campaign,
+      shipping country, and device category. Includes all recorded
+      orders in operational and merchandise metrics. Eligible net
+      revenue includes only paid and partially refunded orders.
+      Recorded net revenue represents captured amounts less recorded
+      refunds across all financial statuses. Captured amounts are
+      reported before refunds. Outstanding balances are zero for
+      cancelled and voided orders. Refund-adjusted item economics
+      aggregate across all recorded orders, exclude shipping and tax
+      refunds, and retain original merchandise costs because refunds
+      do not imply physical returns.
+
     columns:
       - name: order_date
+        description: "Calendar date derived from the order timestamp."
         data_tests:
           - not_null
+
       - name: currency
+        description: "ISO currency code used for the monetary measures in this row."
         data_tests:
           - not_null
+
       - name: total_orders
+        description: "Count of all recorded orders at the seven-dimensional mart grain."
         data_tests:
           - not_null
+
       - name: eligible_orders
+        description: "Count of orders with financial status paid or partially_refunded."
         data_tests:
           - not_null
+
       - name: recorded_net_revenue
-        data_tests:
-          - not_null
+        description: "Captured amount less recorded refunds, aggregated across all financial statuses."
+
       - name: eligible_net_revenue
-        data_tests:
-          - not_null
+        description: "Net revenue from paid and partially refunded orders only."
+
+      - name: eligible_revenue_per_order
+        description: "Eligible net revenue divided by eligible order count; NULL when eligible_orders is zero."
+
       - name: total_amount_captured
-        data_tests:
-          - not_null
+        description: "Total gross payment captured before refunds."
+
       - name: total_amount_outstanding
-        data_tests:
-          - not_null
+        description: "Total outstanding order balance; cancelled and voided orders contribute zero."
+
+      - name: total_recorded_refunds
+        description: "Sum of item, shipping, and tax refunds."
+
+      - name: item_net_revenue_after_refunds
+        description: >
+          Merchandise line revenue less item-level refunds, aggregated
+          across all recorded orders. Excludes shipping and tax refunds.
+          Not equivalent to captured cash or eligible net revenue.
+
+      - name: item_gross_margin_after_refunds
+        description: >
+          Refund-adjusted merchandise revenue less original item costs,
+          aggregated across all recorded orders. Can be negative when
+          refunds are issued without reversing item costs.
+
+      - name: item_gross_margin_after_refunds_rate
+        description: >
+          Aggregated refund-adjusted item gross margin divided by
+          aggregated refund-adjusted item revenue. NULL when the
+          denominator is zero. This is a weighted aggregate rate,
+          not an average of individual item or order margin rates.

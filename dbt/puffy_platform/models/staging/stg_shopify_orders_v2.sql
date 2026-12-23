@@ -41,7 +41,16 @@ renamed as (
 
         upper(trim(currency)) as currency,
         lower(trim(payment_method)) as payment_method,
-        upper(trim(shipping_country)) as shipping_country,
+
+        case upper(trim(shipping_country))
+            when 'AUSTRALIA' then 'AU'
+            when 'CANADA' then 'CA'
+            when 'UK' then 'GB'
+            when 'UNITED KINGDOM' then 'GB'
+            when 'US' then 'US'
+            when 'UNITED STATES' then 'US'
+            else upper(trim(shipping_country))
+        end as shipping_country,
         lower(trim(device_category)) as device_category,
         landing_page,
         lower(trim(traffic_source)) as traffic_source,

@@ -41,8 +41,18 @@ where
     )
 
     or (
+        fulfillment_status = 'partial'
+        and fulfilled_at is null
+    )
+
+    or (
         fulfillment_status = 'fulfilled'
         and (fulfilled_at is null or delivered_at is null)
+    )
+
+    or (
+        fulfillment_status in ('unfulfilled', 'cancelled')
+        and fulfilled_at is not null
     )
 
     or (

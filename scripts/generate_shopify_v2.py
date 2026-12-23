@@ -573,6 +573,11 @@ def generate_order(
             days=rng.randint(1, 14)
         )
 
+    elif fulfillment_status == "partial":
+        fulfilled_at = payment_captured_at + timedelta(
+            days=rng.randint(1, 4)
+        )
+
     elif fulfillment_status == "fulfilled":
         fulfilled_at = payment_captured_at + timedelta(
             days=rng.randint(1, 4)

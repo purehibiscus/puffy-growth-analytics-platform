@@ -586,3 +586,26 @@ def test_single_line_partial_fulfillment_has_two_units(
     assert items[0]["quantity"] == 2
     assert 0 < items[0]["fulfilled_quantity"] < 2
     assert order["fulfillment_status"] == "partial"
+
+def test_partial_fulfillment_has_fulfillment_timestamp_but_no_delivery(
+    order_inputs, customer, dimension, products
+):
+    order, items = create_order(
+        "paid_partially_fulfilled",
+        order_inputs,
+        customer,
+        dimension,
+        products,
+        basket_size=1,
+    )
+
+    captured = datetime.strptime(
+        order["payment_captured_at"], "%Y-%m-%d %H:%M:%S"
+    )
+    fulfilled = datetime.strptime(
+        order["fulfilled_at"], "%Y-%m-%d %H:%M:%S"
+    )
+
+    assert sum(i["fulfilled_quantity"] for i in items) > 0
+    assert fulfilled > captured
+    assert order["delivered_at"] == ""

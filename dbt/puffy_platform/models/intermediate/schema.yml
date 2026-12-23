@@ -33,13 +33,17 @@ models:
         data_tests:
           - not_null
 
+
   - name: int_order_items_enriched_v2
+    description: "One row per Shopify V2 order item, enriched with product attributes and pre-refund and refund-adjusted item economics. Refund-adjusted margin retains item cost because synthetic refunds do not imply physical returns."
     columns:
       - name: order_item_id
+        description: "Unique order-item identifier."
         data_tests:
           - unique
           - not_null
       - name: order_id
+        description: "Parent Shopify order identifier."
         data_tests:
           - not_null
           - relationships:
@@ -54,13 +58,26 @@ models:
                 to: ref('stg_products')
                 field: product_id
       - name: line_revenue
+        description: "Item revenue after discount but before refunds."
         data_tests:
           - not_null
       - name: gross_margin
+        description: "Pre-refund item gross margin: line revenue less item cost."
         data_tests:
           - not_null
+      - name: item_net_revenue_after_refunds
+        description: "Item line revenue less item-level refunds."
+        data_tests:
+          - not_null
+      - name: item_gross_margin_after_refunds
+        description: "Refund-adjusted item revenue less original item cost. Can be negative when refunds are issued without reversing cost."
+        data_tests:
+          - not_null
+      - name: item_gross_margin_after_refunds_rate
+        description: "Refund-adjusted item gross margin divided by refund-adjusted item revenue. Null when refund-adjusted item revenue is zero."
 
   - name: fct_orders_v2
+    description: "One row per Shopify V2 order, combining order financials with aggregated item-level operational and profitability measures."
     columns:
       - name: order_id
         data_tests:
@@ -76,8 +93,17 @@ models:
         data_tests:
           - not_null
       - name: net_revenue
+        description: "Order amount captured less item, shipping, and tax refunds."
         data_tests:
           - not_null
       - name: order_item_count
+        data_tests:
+          - not_null
+      - name: item_net_revenue_after_refunds
+        description: "Sum of item revenue after item-level refunds, excluding shipping and tax."
+        data_tests:
+          - not_null
+      - name: item_gross_margin_after_refunds
+        description: "Sum of refund-adjusted item gross margin, retaining original item costs."
         data_tests:
           - not_null
