@@ -736,7 +736,8 @@ An integrated Finance and Cloud Financial Operations (FinOps) analytics platform
 
 ### Tableau Deliverables
 
-- [Tableau workbook](docs/tableau/workbook/Puffy%20Enterprise%20Finance%20Finops.twb)
+- [View the published Tableau Public workbook](https://public.tableau.com/app/profile/abbas.ahmad/viz/PuffyEnterpriseFinanceFinops-Public/dashboard_VI_-_cloud_finopsallocation__optimization?publish=yes)
+- [Download the packaged Tableau workbook](workbook/Puffy%20Enterprise%20Finance%20Finops%20-%20Public.twbx)
 - [Dashboard screenshots](docs/tableau/screenshots/)
 - Tableau Hyper extracts: `docs/tableau/extracts/`
 
