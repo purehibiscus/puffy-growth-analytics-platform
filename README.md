@@ -737,7 +737,8 @@ An integrated Finance and Cloud Financial Operations (FinOps) analytics platform
 ### Tableau Deliverables
 
 - [View the published Tableau Public workbook](https://public.tableau.com/app/profile/abbas.ahmad/viz/PuffyEnterpriseFinanceFinops-Public/dashboard_VI_-_cloud_finopsallocation__optimization?publish=yes)
-- [Download the packaged Tableau workbook](workbook/Puffy%20Enterprise%20Finance%20Finops%20-%20Public.twbx)
+- [Download the packaged Tableau Public workbook](docs/tableau/workbook/Puffy_Enterprise_Finance_Finops_Public.twbx)
+- [Download the development workbook](docs/tableau/workbook/Puffy_Enterprise_Finance_Finops.twb)
 - [Dashboard screenshots](docs/tableau/screenshots/)
 - Tableau Hyper extracts: `docs/tableau/extracts/`
 
@@ -750,7 +751,7 @@ An integrated Finance and Cloud Financial Operations (FinOps) analytics platform
 - [05 – Cloud FinOps Executive Overview](docs/tableau/screenshots/dashboard-05-cloud%20finops%20executive%20overview.png)
 - [06 – Cloud FinOps Allocation & Optimization](docs/tableau/screenshots/dashboard-06-allocation%20and%20optimization.png)
 
-The workbook uses live Google BigQuery JDBC connections to the `puffy-platform` project. Access to the underlying BigQuery data and compatible Tableau connectivity is required to refresh the live data sources.
+The development workbook uses live Google BigQuery JDBC connections to the `puffy-platform` project and requires compatible Tableau connectivity and credentials to refresh. The packaged Tableau Public workbook uses embedded Hyper extracts and can be opened without a live BigQuery connection.
 
 ### Validation & Reconciliation
 
