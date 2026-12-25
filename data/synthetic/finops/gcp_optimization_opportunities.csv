@@ -1,0 +1,13 @@
+recommendation_id,recommendation_date,service_description,recommendation_name,priority,estimated_monthly_savings,currency,recommendation_status,description,data_type
+OPT-2026-001,2026-12-01,BigQuery,BigQuery query optimization,high,850,USD,open,Reduce scanned data through partitioning and clustering.,synthetic_estimate
+OPT-2026-002,2026-12-01,BigQuery,BigQuery storage lifecycle,medium,320,USD,open,Review long-term and inactive table storage.,synthetic_estimate
+OPT-2026-003,2026-12-01,Compute Engine,Compute rightsizing,high,1250,USD,open,Review underutilized compute instances.,synthetic_estimate
+OPT-2026-004,2026-12-01,Compute Engine,Compute scheduling,medium,680,USD,open,Schedule non-production workloads.,synthetic_estimate
+OPT-2026-005,2026-12-01,Cloud Storage,Cloud Storage lifecycle,medium,240,USD,open,Move eligible objects to lower-cost storage classes.,synthetic_estimate
+OPT-2026-006,2026-12-01,Networking,Network egress review,high,560,USD,open,Review avoidable cross-region and internet egress.,synthetic_estimate
+OPT-2026-007,2026-12-01,Cloud Run,Cloud Run concurrency,medium,190,USD,open,Review CPU and memory allocation.,synthetic_estimate
+OPT-2026-008,2026-12-01,Cloud Monitoring,Monitoring retention,low,95,USD,open,Review log retention and ingestion volume.,synthetic_estimate
+OPT-2026-009,2026-12-01,Compute Engine,Development environment shutdown,high,420,USD,open,Stop idle development resources outside working hours.,synthetic_estimate
+OPT-2026-010,2026-12-01,BigQuery,BigQuery reservation review,medium,510,USD,open,Evaluate workload capacity and reservation utilization.,synthetic_estimate
+OPT-2026-011,2026-12-01,Networking,Load balancer review,low,110,USD,open,Identify unused forwarding rules and load balancers.,synthetic_estimate
+OPT-2026-012,2026-12-01,Cloud Monitoring,Logging volume optimization,medium,145,USD,open,Reduce noisy or duplicated log ingestion.,synthetic_estimate

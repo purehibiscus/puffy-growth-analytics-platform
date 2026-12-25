@@ -1,0 +1,94 @@
+version: 2
+
+models:
+  - name: stg_finance__chart_of_accounts
+    columns:
+      - name: account_code
+        data_tests:
+          - unique
+          - not_null
+      - name: account_name
+        data_tests:
+          - not_null
+
+  - name: stg_finance__vendors
+    columns:
+      - name: vendor_id
+        data_tests:
+          - unique
+          - not_null
+      - name: vendor_name
+        data_tests:
+          - not_null
+
+  - name: stg_finance__gl_journal_entries
+    columns:
+      - name: journal_entry_id
+        data_tests:
+          - unique
+          - not_null
+      - name: journal_date
+        data_tests:
+          - not_null
+
+  - name: stg_finance__gl_journal_lines
+    columns:
+      - name: journal_line_id
+        data_tests:
+          - unique
+          - not_null
+      - name: journal_entry_id
+        data_tests:
+          - not_null
+      - name: account_code
+        data_tests:
+          - not_null
+
+  - name: stg_finance__ap_invoices
+    columns:
+      - name: invoice_id
+        data_tests:
+          - unique
+          - not_null
+      - name: vendor_id
+        data_tests:
+          - not_null
+      - name: invoice_amount
+        data_tests:
+          - not_null
+
+  - name: stg_finance__ap_invoice_lines
+    columns:
+      - name: invoice_line_id
+        data_tests:
+          - unique
+          - not_null
+      - name: invoice_id
+        data_tests:
+          - not_null
+      - name: line_amount
+        data_tests:
+          - not_null
+
+  - name: stg_finance__invoice_payments
+    columns:
+      - name: payment_id
+        data_tests:
+          - unique
+          - not_null
+      - name: invoice_id
+        data_tests:
+          - not_null
+      - name: payment_amount
+        data_tests:
+          - not_null
+
+  - name: stg_finance__budgets
+    columns:
+      - name: budget_id
+        data_tests:
+          - unique
+          - not_null
+      - name: budget_amount
+        data_tests:
+          - not_null

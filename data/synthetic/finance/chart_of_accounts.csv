@@ -1,0 +1,19 @@
+﻿account_code,account_name,account_type,normal_balance,account_group,is_active,currency
+1000,Operating Cash,asset,debit,Current Assets,true,USD
+1010,Merchant Clearing,asset,debit,Current Assets,true,USD
+1200,Inventory,asset,debit,Current Assets,true,USD
+2000,Accounts Payable,liability,credit,Current Liabilities,true,USD
+2100,Sales Tax Payable,liability,credit,Current Liabilities,true,USD
+3000,Retained Earnings,equity,credit,Equity,true,USD
+4000,Product Revenue,revenue,credit,Operating Revenue,true,USD
+4010,Shipping Revenue,revenue,credit,Operating Revenue,true,USD
+4020,Sales Discounts,contra_revenue,debit,Contra Revenue,true,USD
+4030,Sales Returns and Refunds,contra_revenue,debit,Contra Revenue,true,USD
+5000,Cost of Goods Sold,expense,debit,Cost of Sales,true,USD
+6100,Marketing and Advertising,expense,debit,Operating Expenses,true,USD
+6200,Software and SaaS,expense,debit,Operating Expenses,true,USD
+6300,Cloud Infrastructure,expense,debit,Operating Expenses,true,USD
+6400,Payroll and Contractors,expense,debit,Operating Expenses,true,USD
+6500,Logistics and Fulfilment,expense,debit,Operating Expenses,true,USD
+6600,Professional Services,expense,debit,Operating Expenses,true,USD
+6700,Payment Processing Fees,expense,debit,Operating Expenses,true,USD

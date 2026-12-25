@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: finops_raw
+    database: puffy-platform
+    schema: finops_raw
+    description: "Synthetic GCP billing export and FinOps reference data. Not actual Google Cloud billing."
+    tables:
+      - name: gcp_detailed_billing_export
+      - name: gcp_cloud_budgets
+      - name: gcp_cost_allocation_rules
+      - name: gcp_optimization_opportunities

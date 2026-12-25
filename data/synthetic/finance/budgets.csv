@@ -1,0 +1,73 @@
+﻿budget_id,budget_year,budget_month,period,department,account_code,account_name,currency,budget_amount,budget_version
+BUD-0001,2026,1,2026-01,Marketing,6100,Marketing and Advertising,USD,41600.79,approved_v1
+BUD-0002,2026,1,2026-01,Technology,6200,Software and SaaS,USD,23120.90,approved_v1
+BUD-0003,2026,1,2026-01,Technology,6300,Cloud Infrastructure,USD,18195.82,approved_v1
+BUD-0004,2026,1,2026-01,People,6400,Payroll and Contractors,USD,81325.92,approved_v1
+BUD-0005,2026,1,2026-01,Operations,6500,Logistics and Fulfilment,USD,35934.72,approved_v1
+BUD-0006,2026,1,2026-01,Corporate,6600,Professional Services,USD,17322.40,approved_v1
+BUD-0007,2026,2,2026-02,Marketing,6100,Marketing and Advertising,USD,41166.22,approved_v1
+BUD-0008,2026,2,2026-02,Technology,6200,Software and SaaS,USD,22009.30,approved_v1
+BUD-0009,2026,2,2026-02,Technology,6300,Cloud Infrastructure,USD,20070.30,approved_v1
+BUD-0010,2026,2,2026-02,People,6400,Payroll and Contractors,USD,84482.65,approved_v1
+BUD-0011,2026,2,2026-02,Operations,6500,Logistics and Fulfilment,USD,42511.21,approved_v1
+BUD-0012,2026,2,2026-02,Corporate,6600,Professional Services,USD,15099.26,approved_v1
+BUD-0013,2026,3,2026-03,Marketing,6100,Marketing and Advertising,USD,40666.58,approved_v1
+BUD-0014,2026,3,2026-03,Technology,6200,Software and SaaS,USD,23261.28,approved_v1
+BUD-0015,2026,3,2026-03,Technology,6300,Cloud Infrastructure,USD,18144.11,approved_v1
+BUD-0016,2026,3,2026-03,People,6400,Payroll and Contractors,USD,81602.71,approved_v1
+BUD-0017,2026,3,2026-03,Operations,6500,Logistics and Fulfilment,USD,36513.24,approved_v1
+BUD-0018,2026,3,2026-03,Corporate,6600,Professional Services,USD,15367.52,approved_v1
+BUD-0019,2026,4,2026-04,Marketing,6100,Marketing and Advertising,USD,41660.20,approved_v1
+BUD-0020,2026,4,2026-04,Technology,6200,Software and SaaS,USD,24602.42,approved_v1
+BUD-0021,2026,4,2026-04,Technology,6300,Cloud Infrastructure,USD,18104.66,approved_v1
+BUD-0022,2026,4,2026-04,People,6400,Payroll and Contractors,USD,77271.01,approved_v1
+BUD-0023,2026,4,2026-04,Operations,6500,Logistics and Fulfilment,USD,38627.28,approved_v1
+BUD-0024,2026,4,2026-04,Corporate,6600,Professional Services,USD,16605.89,approved_v1
+BUD-0025,2026,5,2026-05,Marketing,6100,Marketing and Advertising,USD,47775.63,approved_v1
+BUD-0026,2026,5,2026-05,Technology,6200,Software and SaaS,USD,22290.15,approved_v1
+BUD-0027,2026,5,2026-05,Technology,6300,Cloud Infrastructure,USD,17814.50,approved_v1
+BUD-0028,2026,5,2026-05,People,6400,Payroll and Contractors,USD,93213.19,approved_v1
+BUD-0029,2026,5,2026-05,Operations,6500,Logistics and Fulfilment,USD,39698.22,approved_v1
+BUD-0030,2026,5,2026-05,Corporate,6600,Professional Services,USD,17325.87,approved_v1
+BUD-0031,2026,6,2026-06,Marketing,6100,Marketing and Advertising,USD,48503.37,approved_v1
+BUD-0032,2026,6,2026-06,Technology,6200,Software and SaaS,USD,24225.98,approved_v1
+BUD-0033,2026,6,2026-06,Technology,6300,Cloud Infrastructure,USD,18288.47,approved_v1
+BUD-0034,2026,6,2026-06,People,6400,Payroll and Contractors,USD,79081.15,approved_v1
+BUD-0035,2026,6,2026-06,Operations,6500,Logistics and Fulfilment,USD,34665.84,approved_v1
+BUD-0036,2026,6,2026-06,Corporate,6600,Professional Services,USD,15944.95,approved_v1
+BUD-0037,2026,7,2026-07,Marketing,6100,Marketing and Advertising,USD,45427.92,approved_v1
+BUD-0038,2026,7,2026-07,Technology,6200,Software and SaaS,USD,20904.71,approved_v1
+BUD-0039,2026,7,2026-07,Technology,6300,Cloud Infrastructure,USD,17112.08,approved_v1
+BUD-0040,2026,7,2026-07,People,6400,Payroll and Contractors,USD,81476.14,approved_v1
+BUD-0041,2026,7,2026-07,Operations,6500,Logistics and Fulfilment,USD,39503.85,approved_v1
+BUD-0042,2026,7,2026-07,Corporate,6600,Professional Services,USD,16772.23,approved_v1
+BUD-0043,2026,8,2026-08,Marketing,6100,Marketing and Advertising,USD,44720.10,approved_v1
+BUD-0044,2026,8,2026-08,Technology,6200,Software and SaaS,USD,23617.17,approved_v1
+BUD-0045,2026,8,2026-08,Technology,6300,Cloud Infrastructure,USD,16847.58,approved_v1
+BUD-0046,2026,8,2026-08,People,6400,Payroll and Contractors,USD,81600.00,approved_v1
+BUD-0047,2026,8,2026-08,Operations,6500,Logistics and Fulfilment,USD,40272.29,approved_v1
+BUD-0048,2026,8,2026-08,Corporate,6600,Professional Services,USD,17207.37,approved_v1
+BUD-0049,2026,9,2026-09,Marketing,6100,Marketing and Advertising,USD,48175.68,approved_v1
+BUD-0050,2026,9,2026-09,Technology,6200,Software and SaaS,USD,24181.85,approved_v1
+BUD-0051,2026,9,2026-09,Technology,6300,Cloud Infrastructure,USD,19710.03,approved_v1
+BUD-0052,2026,9,2026-09,People,6400,Payroll and Contractors,USD,80274.67,approved_v1
+BUD-0053,2026,9,2026-09,Operations,6500,Logistics and Fulfilment,USD,38831.01,approved_v1
+BUD-0054,2026,9,2026-09,Corporate,6600,Professional Services,USD,15938.46,approved_v1
+BUD-0055,2026,10,2026-10,Marketing,6100,Marketing and Advertising,USD,48776.15,approved_v1
+BUD-0056,2026,10,2026-10,Technology,6200,Software and SaaS,USD,24387.69,approved_v1
+BUD-0057,2026,10,2026-10,Technology,6300,Cloud Infrastructure,USD,18957.98,approved_v1
+BUD-0058,2026,10,2026-10,People,6400,Payroll and Contractors,USD,85726.53,approved_v1
+BUD-0059,2026,10,2026-10,Operations,6500,Logistics and Fulfilment,USD,36165.52,approved_v1
+BUD-0060,2026,10,2026-10,Corporate,6600,Professional Services,USD,14587.22,approved_v1
+BUD-0061,2026,11,2026-11,Marketing,6100,Marketing and Advertising,USD,48839.55,approved_v1
+BUD-0062,2026,11,2026-11,Technology,6200,Software and SaaS,USD,20043.59,approved_v1
+BUD-0063,2026,11,2026-11,Technology,6300,Cloud Infrastructure,USD,18449.58,approved_v1
+BUD-0064,2026,11,2026-11,People,6400,Payroll and Contractors,USD,88079.58,approved_v1
+BUD-0065,2026,11,2026-11,Operations,6500,Logistics and Fulfilment,USD,39545.33,approved_v1
+BUD-0066,2026,11,2026-11,Corporate,6600,Professional Services,USD,17228.75,approved_v1
+BUD-0067,2026,12,2026-12,Marketing,6100,Marketing and Advertising,USD,43183.26,approved_v1
+BUD-0068,2026,12,2026-12,Technology,6200,Software and SaaS,USD,20929.21,approved_v1
+BUD-0069,2026,12,2026-12,Technology,6300,Cloud Infrastructure,USD,17444.27,approved_v1
+BUD-0070,2026,12,2026-12,People,6400,Payroll and Contractors,USD,89704.27,approved_v1
+BUD-0071,2026,12,2026-12,Operations,6500,Logistics and Fulfilment,USD,37706.48,approved_v1
+BUD-0072,2026,12,2026-12,Corporate,6600,Professional Services,USD,17105.87,approved_v1

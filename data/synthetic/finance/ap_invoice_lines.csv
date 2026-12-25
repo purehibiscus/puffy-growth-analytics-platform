@@ -1,0 +1,971 @@
+﻿invoice_line_id,invoice_id,line_number,account_code,account_name,department,description,quantity,unit_price,line_amount
+INV-00001-L01,INV-00001,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,412.23,412.23
+INV-00001-L02,INV-00001,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1537.77,1537.77
+INV-00002-L01,INV-00002,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,14623.00,14623.00
+INV-00003-L01,INV-00003,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,5705.00,5705.00
+INV-00004-L01,INV-00004,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1228.00,1228.00
+INV-00005-L01,INV-00005,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1909.13,1909.13
+INV-00005-L02,INV-00005,2,6600,Professional Services,Corporate,Professional Services service,1,2351.87,2351.87
+INV-00006-L01,INV-00006,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4645.22,4645.22
+INV-00006-L02,INV-00006,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3713.31,3713.31
+INV-00006-L03,INV-00006,3,6200,Software and SaaS,Technology,Software and SaaS service,1,8763.47,8763.47
+INV-00007-L01,INV-00007,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3312.68,3312.68
+INV-00007-L02,INV-00007,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,5716.32,5716.32
+INV-00008-L01,INV-00008,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,11054.00,11054.00
+INV-00009-L01,INV-00009,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,13910.00,13910.00
+INV-00010-L01,INV-00010,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,5854.98,5854.98
+INV-00010-L02,INV-00010,2,6600,Professional Services,Corporate,Professional Services service,1,5292.02,5292.02
+INV-00011-L01,INV-00011,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,570.88,570.88
+INV-00011-L02,INV-00011,2,6200,Software and SaaS,Technology,Software and SaaS service,1,428.45,428.45
+INV-00011-L03,INV-00011,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,345.67,345.67
+INV-00012-L01,INV-00012,1,6200,Software and SaaS,Technology,Software and SaaS service,1,14671.00,14671.00
+INV-00013-L01,INV-00013,1,6200,Software and SaaS,Technology,Software and SaaS service,1,9720.00,9720.00
+INV-00014-L01,INV-00014,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,7673.74,7673.74
+INV-00014-L02,INV-00014,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,2276.71,2276.71
+INV-00014-L03,INV-00014,3,6600,Professional Services,Corporate,Professional Services service,1,2175.55,2175.55
+INV-00015-L01,INV-00015,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2728.02,2728.02
+INV-00015-L02,INV-00015,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1937.54,1937.54
+INV-00015-L03,INV-00015,3,6200,Software and SaaS,Technology,Software and SaaS service,1,4225.44,4225.44
+INV-00016-L01,INV-00016,1,6600,Professional Services,Corporate,Professional Services service,1,11319.58,11319.58
+INV-00016-L02,INV-00016,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6484.42,6484.42
+INV-00017-L01,INV-00017,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,413.63,413.63
+INV-00017-L02,INV-00017,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,382.52,382.52
+INV-00017-L03,INV-00017,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,506.85,506.85
+INV-00018-L01,INV-00018,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2165.75,2165.75
+INV-00018-L02,INV-00018,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,918.95,918.95
+INV-00018-L03,INV-00018,3,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,2856.30,2856.30
+INV-00019-L01,INV-00019,1,6600,Professional Services,Corporate,Professional Services service,1,4971.00,4971.00
+INV-00020-L01,INV-00020,1,6600,Professional Services,Corporate,Professional Services service,1,13455.00,13455.00
+INV-00021-L01,INV-00021,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2314.43,2314.43
+INV-00021-L02,INV-00021,2,6200,Software and SaaS,Technology,Software and SaaS service,1,3422.57,3422.57
+INV-00022-L01,INV-00022,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,9723.33,9723.33
+INV-00022-L02,INV-00022,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2074.40,2074.40
+INV-00022-L03,INV-00022,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,5531.27,5531.27
+INV-00023-L01,INV-00023,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,10308.86,10308.86
+INV-00023-L02,INV-00023,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3886.51,3886.51
+INV-00023-L03,INV-00023,3,6600,Professional Services,Corporate,Professional Services service,1,3225.63,3225.63
+INV-00024-L01,INV-00024,1,6600,Professional Services,Corporate,Professional Services service,1,11264.00,11264.00
+INV-00025-L01,INV-00025,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,11170.00,11170.00
+INV-00026-L01,INV-00026,1,6200,Software and SaaS,Technology,Software and SaaS service,1,3259.00,3259.00
+INV-00027-L01,INV-00027,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2646.22,2646.22
+INV-00027-L02,INV-00027,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,9194.78,9194.78
+INV-00028-L01,INV-00028,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3875.75,3875.75
+INV-00028-L02,INV-00028,2,6200,Software and SaaS,Technology,Software and SaaS service,1,4961.52,4961.52
+INV-00028-L03,INV-00028,3,6600,Professional Services,Corporate,Professional Services service,1,2908.73,2908.73
+INV-00029-L01,INV-00029,1,6200,Software and SaaS,Technology,Software and SaaS service,1,2899.86,2899.86
+INV-00029-L02,INV-00029,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,3470.14,3470.14
+INV-00030-L01,INV-00030,1,6600,Professional Services,Corporate,Professional Services service,1,5524.00,5524.00
+INV-00031-L01,INV-00031,1,6200,Software and SaaS,Technology,Software and SaaS service,1,8040.00,8040.00
+INV-00032-L01,INV-00032,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3508.77,3508.77
+INV-00032-L02,INV-00032,2,6600,Professional Services,Corporate,Professional Services service,1,2927.23,2927.23
+INV-00033-L01,INV-00033,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,16267.00,16267.00
+INV-00034-L01,INV-00034,1,6200,Software and SaaS,Technology,Software and SaaS service,1,672.68,672.68
+INV-00034-L02,INV-00034,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,785.32,785.32
+INV-00035-L01,INV-00035,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,8223.11,8223.11
+INV-00035-L02,INV-00035,2,6600,Professional Services,Corporate,Professional Services service,1,2231.49,2231.49
+INV-00035-L03,INV-00035,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2452.40,2452.40
+INV-00036-L01,INV-00036,1,6600,Professional Services,Corporate,Professional Services service,1,7833.60,7833.60
+INV-00036-L02,INV-00036,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,9595.40,9595.40
+INV-00037-L01,INV-00037,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,8665.00,8665.00
+INV-00038-L01,INV-00038,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3561.42,3561.42
+INV-00038-L02,INV-00038,2,6200,Software and SaaS,Technology,Software and SaaS service,1,2446.18,2446.18
+INV-00038-L03,INV-00038,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3002.40,3002.40
+INV-00039-L01,INV-00039,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4170.35,4170.35
+INV-00039-L02,INV-00039,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1834.91,1834.91
+INV-00039-L03,INV-00039,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,4517.74,4517.74
+INV-00040-L01,INV-00040,1,6600,Professional Services,Corporate,Professional Services service,1,4097.55,4097.55
+INV-00040-L02,INV-00040,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,4552.45,4552.45
+INV-00041-L01,INV-00041,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1692.11,1692.11
+INV-00041-L02,INV-00041,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1419.52,1419.52
+INV-00041-L03,INV-00041,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1768.37,1768.37
+INV-00042-L01,INV-00042,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,8172.94,8172.94
+INV-00042-L02,INV-00042,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1243.27,1243.27
+INV-00042-L03,INV-00042,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4296.79,4296.79
+INV-00043-L01,INV-00043,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1129.44,1129.44
+INV-00043-L02,INV-00043,2,6200,Software and SaaS,Technology,Software and SaaS service,1,455.93,455.93
+INV-00043-L03,INV-00043,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,267.63,267.63
+INV-00044-L01,INV-00044,1,6600,Professional Services,Corporate,Professional Services service,1,987.93,987.93
+INV-00044-L02,INV-00044,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,562.83,562.83
+INV-00044-L03,INV-00044,3,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,2152.24,2152.24
+INV-00045-L01,INV-00045,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,5377.87,5377.87
+INV-00045-L02,INV-00045,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,6681.13,6681.13
+INV-00046-L01,INV-00046,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3384.79,3384.79
+INV-00046-L02,INV-00046,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,8989.21,8989.21
+INV-00047-L01,INV-00047,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4640.75,4640.75
+INV-00047-L02,INV-00047,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2567.91,2567.91
+INV-00047-L03,INV-00047,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2285.34,2285.34
+INV-00048-L01,INV-00048,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,10739.00,10739.00
+INV-00049-L01,INV-00049,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2266.82,2266.82
+INV-00049-L02,INV-00049,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1403.84,1403.84
+INV-00049-L03,INV-00049,3,6200,Software and SaaS,Technology,Software and SaaS service,1,1154.34,1154.34
+INV-00050-L01,INV-00050,1,6200,Software and SaaS,Technology,Software and SaaS service,1,2698.64,2698.64
+INV-00050-L02,INV-00050,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2926.34,2926.34
+INV-00050-L03,INV-00050,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2413.02,2413.02
+INV-00051-L01,INV-00051,1,6600,Professional Services,Corporate,Professional Services service,1,4696.42,4696.42
+INV-00051-L02,INV-00051,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3933.58,3933.58
+INV-00052-L01,INV-00052,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2046.08,2046.08
+INV-00052-L02,INV-00052,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2903.97,2903.97
+INV-00052-L03,INV-00052,3,6200,Software and SaaS,Technology,Software and SaaS service,1,3024.95,3024.95
+INV-00053-L01,INV-00053,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,9118.22,9118.22
+INV-00053-L02,INV-00053,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,7481.78,7481.78
+INV-00054-L01,INV-00054,1,6600,Professional Services,Corporate,Professional Services service,1,2602.48,2602.48
+INV-00054-L02,INV-00054,2,6200,Software and SaaS,Technology,Software and SaaS service,1,8798.52,8798.52
+INV-00055-L01,INV-00055,1,6200,Software and SaaS,Technology,Software and SaaS service,1,5238.45,5238.45
+INV-00055-L02,INV-00055,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3042.34,3042.34
+INV-00055-L03,INV-00055,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3561.21,3561.21
+INV-00056-L01,INV-00056,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,8290.00,8290.00
+INV-00057-L01,INV-00057,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,5922.62,5922.62
+INV-00057-L02,INV-00057,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,6137.74,6137.74
+INV-00057-L03,INV-00057,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4083.64,4083.64
+INV-00058-L01,INV-00058,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3007.05,3007.05
+INV-00058-L02,INV-00058,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,716.32,716.32
+INV-00058-L03,INV-00058,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1269.63,1269.63
+INV-00059-L01,INV-00059,1,6600,Professional Services,Corporate,Professional Services service,1,5851.00,5851.00
+INV-00060-L01,INV-00060,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4012.71,4012.71
+INV-00060-L02,INV-00060,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,3416.29,3416.29
+INV-00061-L01,INV-00061,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,6463.72,6463.72
+INV-00061-L02,INV-00061,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4305.58,4305.58
+INV-00061-L03,INV-00061,3,6200,Software and SaaS,Technology,Software and SaaS service,1,6878.70,6878.70
+INV-00062-L01,INV-00062,1,6600,Professional Services,Corporate,Professional Services service,1,4585.30,4585.30
+INV-00062-L02,INV-00062,2,6600,Professional Services,Corporate,Professional Services service,1,2765.69,2765.69
+INV-00062-L03,INV-00062,3,6600,Professional Services,Corporate,Professional Services service,1,7326.01,7326.01
+INV-00063-L01,INV-00063,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3809.10,3809.10
+INV-00063-L02,INV-00063,2,6600,Professional Services,Corporate,Professional Services service,1,1172.60,1172.60
+INV-00063-L03,INV-00063,3,6600,Professional Services,Corporate,Professional Services service,1,1342.30,1342.30
+INV-00064-L01,INV-00064,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,581.58,581.58
+INV-00064-L02,INV-00064,2,6200,Software and SaaS,Technology,Software and SaaS service,1,1427.42,1427.42
+INV-00065-L01,INV-00065,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2325.58,2325.58
+INV-00065-L02,INV-00065,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1415.16,1415.16
+INV-00065-L03,INV-00065,3,6200,Software and SaaS,Technology,Software and SaaS service,1,864.26,864.26
+INV-00066-L01,INV-00066,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4209.87,4209.87
+INV-00066-L02,INV-00066,2,6600,Professional Services,Corporate,Professional Services service,1,3519.13,3519.13
+INV-00067-L01,INV-00067,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1645.24,1645.24
+INV-00067-L02,INV-00067,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1025.64,1025.64
+INV-00067-L03,INV-00067,3,6600,Professional Services,Corporate,Professional Services service,1,1772.12,1772.12
+INV-00068-L01,INV-00068,1,6600,Professional Services,Corporate,Professional Services service,1,16346.00,16346.00
+INV-00069-L01,INV-00069,1,6600,Professional Services,Corporate,Professional Services service,1,9256.00,9256.00
+INV-00070-L01,INV-00070,1,6200,Software and SaaS,Technology,Software and SaaS service,1,4957.66,4957.66
+INV-00070-L02,INV-00070,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,2680.34,2680.34
+INV-00071-L01,INV-00071,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1716.61,1716.61
+INV-00071-L02,INV-00071,2,6600,Professional Services,Corporate,Professional Services service,1,778.18,778.18
+INV-00071-L03,INV-00071,3,6200,Software and SaaS,Technology,Software and SaaS service,1,429.21,429.21
+INV-00072-L01,INV-00072,1,6200,Software and SaaS,Technology,Software and SaaS service,1,6367.93,6367.93
+INV-00072-L02,INV-00072,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1579.81,1579.81
+INV-00072-L03,INV-00072,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2436.26,2436.26
+INV-00073-L01,INV-00073,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,13508.00,13508.00
+INV-00074-L01,INV-00074,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,8360.31,8360.31
+INV-00074-L02,INV-00074,2,6600,Professional Services,Corporate,Professional Services service,1,1964.59,1964.59
+INV-00074-L03,INV-00074,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,7200.10,7200.10
+INV-00075-L01,INV-00075,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4963.31,4963.31
+INV-00075-L02,INV-00075,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,2928.69,2928.69
+INV-00076-L01,INV-00076,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3911.00,3911.00
+INV-00077-L01,INV-00077,1,6600,Professional Services,Corporate,Professional Services service,1,8069.00,8069.00
+INV-00078-L01,INV-00078,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1987.82,1987.82
+INV-00078-L02,INV-00078,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1331.18,1331.18
+INV-00079-L01,INV-00079,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3771.56,3771.56
+INV-00079-L02,INV-00079,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,8135.44,8135.44
+INV-00080-L01,INV-00080,1,6600,Professional Services,Corporate,Professional Services service,1,3088.15,3088.15
+INV-00080-L02,INV-00080,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,9181.85,9181.85
+INV-00081-L01,INV-00081,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,5814.00,5814.00
+INV-00082-L01,INV-00082,1,6600,Professional Services,Corporate,Professional Services service,1,4536.53,4536.53
+INV-00082-L02,INV-00082,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,13080.47,13080.47
+INV-00083-L01,INV-00083,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6262.18,6262.18
+INV-00083-L02,INV-00083,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1661.54,1661.54
+INV-00083-L03,INV-00083,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,6319.28,6319.28
+INV-00084-L01,INV-00084,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3547.00,3547.00
+INV-00085-L01,INV-00085,1,6600,Professional Services,Corporate,Professional Services service,1,8218.20,8218.20
+INV-00085-L02,INV-00085,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,2704.18,2704.18
+INV-00085-L03,INV-00085,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,5083.62,5083.62
+INV-00086-L01,INV-00086,1,6600,Professional Services,Corporate,Professional Services service,1,8607.72,8607.72
+INV-00086-L02,INV-00086,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,8084.28,8084.28
+INV-00087-L01,INV-00087,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,15897.00,15897.00
+INV-00088-L01,INV-00088,1,6600,Professional Services,Corporate,Professional Services service,1,1587.22,1587.22
+INV-00088-L02,INV-00088,2,6600,Professional Services,Corporate,Professional Services service,1,4850.78,4850.78
+INV-00089-L01,INV-00089,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6049.34,6049.34
+INV-00089-L02,INV-00089,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1816.94,1816.94
+INV-00089-L03,INV-00089,3,6200,Software and SaaS,Technology,Software and SaaS service,1,3099.72,3099.72
+INV-00090-L01,INV-00090,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2008.93,2008.93
+INV-00090-L02,INV-00090,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,5458.07,5458.07
+INV-00091-L01,INV-00091,1,6200,Software and SaaS,Technology,Software and SaaS service,1,13451.00,13451.00
+INV-00092-L01,INV-00092,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2204.16,2204.16
+INV-00092-L02,INV-00092,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1729.46,1729.46
+INV-00092-L03,INV-00092,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4346.38,4346.38
+INV-00093-L01,INV-00093,1,6200,Software and SaaS,Technology,Software and SaaS service,1,2824.71,2824.71
+INV-00093-L02,INV-00093,2,6600,Professional Services,Corporate,Professional Services service,1,1633.60,1633.60
+INV-00093-L03,INV-00093,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1464.69,1464.69
+INV-00094-L01,INV-00094,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,5277.01,5277.01
+INV-00094-L02,INV-00094,2,6200,Software and SaaS,Technology,Software and SaaS service,1,11527.99,11527.99
+INV-00095-L01,INV-00095,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3921.00,3921.00
+INV-00096-L01,INV-00096,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2643.32,2643.32
+INV-00096-L02,INV-00096,2,6200,Software and SaaS,Technology,Software and SaaS service,1,1671.72,1671.72
+INV-00096-L03,INV-00096,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,5557.96,5557.96
+INV-00097-L01,INV-00097,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,4481.92,4481.92
+INV-00097-L02,INV-00097,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4147.66,4147.66
+INV-00097-L03,INV-00097,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,4240.42,4240.42
+INV-00098-L01,INV-00098,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,12399.00,12399.00
+INV-00099-L01,INV-00099,1,6200,Software and SaaS,Technology,Software and SaaS service,1,1171.10,1171.10
+INV-00099-L02,INV-00099,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,395.37,395.37
+INV-00099-L03,INV-00099,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,852.53,852.53
+INV-00100-L01,INV-00100,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,12207.00,12207.00
+INV-00101-L01,INV-00101,1,6200,Software and SaaS,Technology,Software and SaaS service,1,14112.00,14112.00
+INV-00102-L01,INV-00102,1,6200,Software and SaaS,Technology,Software and SaaS service,1,1261.00,1261.00
+INV-00103-L01,INV-00103,1,6600,Professional Services,Corporate,Professional Services service,1,351.78,351.78
+INV-00103-L02,INV-00103,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,447.31,447.31
+INV-00103-L03,INV-00103,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,401.91,401.91
+INV-00104-L01,INV-00104,1,6600,Professional Services,Corporate,Professional Services service,1,788.36,788.36
+INV-00104-L02,INV-00104,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2989.64,2989.64
+INV-00105-L01,INV-00105,1,6200,Software and SaaS,Technology,Software and SaaS service,1,2594.73,2594.73
+INV-00105-L02,INV-00105,2,6200,Software and SaaS,Technology,Software and SaaS service,1,1476.62,1476.62
+INV-00105-L03,INV-00105,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2014.65,2014.65
+INV-00106-L01,INV-00106,1,6200,Software and SaaS,Technology,Software and SaaS service,1,12296.00,12296.00
+INV-00107-L01,INV-00107,1,6600,Professional Services,Corporate,Professional Services service,1,6061.00,6061.00
+INV-00108-L01,INV-00108,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4756.00,4756.00
+INV-00109-L01,INV-00109,1,6600,Professional Services,Corporate,Professional Services service,1,1166.74,1166.74
+INV-00109-L02,INV-00109,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,239.55,239.55
+INV-00109-L03,INV-00109,3,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,519.71,519.71
+INV-00110-L01,INV-00110,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,12865.00,12865.00
+INV-00111-L01,INV-00111,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6667.60,6667.60
+INV-00111-L02,INV-00111,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,857.49,857.49
+INV-00111-L03,INV-00111,3,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,3226.91,3226.91
+INV-00112-L01,INV-00112,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4634.45,4634.45
+INV-00112-L02,INV-00112,2,6600,Professional Services,Corporate,Professional Services service,1,13245.55,13245.55
+INV-00113-L01,INV-00113,1,6600,Professional Services,Corporate,Professional Services service,1,7182.00,7182.00
+INV-00114-L01,INV-00114,1,6200,Software and SaaS,Technology,Software and SaaS service,1,2674.98,2674.98
+INV-00114-L02,INV-00114,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2469.98,2469.98
+INV-00114-L03,INV-00114,3,6600,Professional Services,Corporate,Professional Services service,1,4176.04,4176.04
+INV-00115-L01,INV-00115,1,6600,Professional Services,Corporate,Professional Services service,1,1874.42,1874.42
+INV-00115-L02,INV-00115,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2874.36,2874.36
+INV-00115-L03,INV-00115,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3006.22,3006.22
+INV-00116-L01,INV-00116,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4687.59,4687.59
+INV-00116-L02,INV-00116,2,6600,Professional Services,Corporate,Professional Services service,1,7119.41,7119.41
+INV-00117-L01,INV-00117,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4642.52,4642.52
+INV-00117-L02,INV-00117,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1472.20,1472.20
+INV-00117-L03,INV-00117,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3504.28,3504.28
+INV-00118-L01,INV-00118,1,6200,Software and SaaS,Technology,Software and SaaS service,1,2511.00,2511.00
+INV-00119-L01,INV-00119,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,4549.97,4549.97
+INV-00119-L02,INV-00119,2,6200,Software and SaaS,Technology,Software and SaaS service,1,3042.03,3042.03
+INV-00120-L01,INV-00120,1,6200,Software and SaaS,Technology,Software and SaaS service,1,1020.13,1020.13
+INV-00120-L02,INV-00120,2,6600,Professional Services,Corporate,Professional Services service,1,778.34,778.34
+INV-00120-L03,INV-00120,3,6200,Software and SaaS,Technology,Software and SaaS service,1,745.53,745.53
+INV-00121-L01,INV-00121,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6262.00,6262.00
+INV-00122-L01,INV-00122,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,5560.00,5560.00
+INV-00123-L01,INV-00123,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,13906.00,13906.00
+INV-00124-L01,INV-00124,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1075.55,1075.55
+INV-00124-L02,INV-00124,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1042.45,1042.45
+INV-00125-L01,INV-00125,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4152.87,4152.87
+INV-00125-L02,INV-00125,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,5377.41,5377.41
+INV-00125-L03,INV-00125,3,6200,Software and SaaS,Technology,Software and SaaS service,1,6389.72,6389.72
+INV-00126-L01,INV-00126,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,12346.00,12346.00
+INV-00127-L01,INV-00127,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,8770.18,8770.18
+INV-00127-L02,INV-00127,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,6668.82,6668.82
+INV-00128-L01,INV-00128,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,9047.00,9047.00
+INV-00129-L01,INV-00129,1,6200,Software and SaaS,Technology,Software and SaaS service,1,6028.65,6028.65
+INV-00129-L02,INV-00129,2,6200,Software and SaaS,Technology,Software and SaaS service,1,2634.55,2634.55
+INV-00129-L03,INV-00129,3,6600,Professional Services,Corporate,Professional Services service,1,5380.80,5380.80
+INV-00130-L01,INV-00130,1,6600,Professional Services,Corporate,Professional Services service,1,4223.77,4223.77
+INV-00130-L02,INV-00130,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,13149.23,13149.23
+INV-00131-L01,INV-00131,1,6200,Software and SaaS,Technology,Software and SaaS service,1,1023.85,1023.85
+INV-00131-L02,INV-00131,2,6600,Professional Services,Corporate,Professional Services service,1,1258.15,1258.15
+INV-00132-L01,INV-00132,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,3244.09,3244.09
+INV-00132-L02,INV-00132,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4042.91,4042.91
+INV-00133-L01,INV-00133,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,7684.32,7684.32
+INV-00133-L02,INV-00133,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4093.04,4093.04
+INV-00133-L03,INV-00133,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3453.64,3453.64
+INV-00134-L01,INV-00134,1,6200,Software and SaaS,Technology,Software and SaaS service,1,4153.37,4153.37
+INV-00134-L02,INV-00134,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6338.63,6338.63
+INV-00135-L01,INV-00135,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,15912.00,15912.00
+INV-00136-L01,INV-00136,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3297.86,3297.86
+INV-00136-L02,INV-00136,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,11820.14,11820.14
+INV-00137-L01,INV-00137,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3567.54,3567.54
+INV-00137-L02,INV-00137,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,6202.13,6202.13
+INV-00137-L03,INV-00137,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,8021.33,8021.33
+INV-00138-L01,INV-00138,1,6600,Professional Services,Corporate,Professional Services service,1,11090.42,11090.42
+INV-00138-L02,INV-00138,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3409.71,3409.71
+INV-00138-L03,INV-00138,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3403.87,3403.87
+INV-00139-L01,INV-00139,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3642.00,3642.00
+INV-00140-L01,INV-00140,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,4819.00,4819.00
+INV-00141-L01,INV-00141,1,6200,Software and SaaS,Technology,Software and SaaS service,1,7735.46,7735.46
+INV-00141-L02,INV-00141,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3120.66,3120.66
+INV-00141-L03,INV-00141,3,6600,Professional Services,Corporate,Professional Services service,1,4939.88,4939.88
+INV-00142-L01,INV-00142,1,6600,Professional Services,Corporate,Professional Services service,1,16165.00,16165.00
+INV-00143-L01,INV-00143,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,9627.00,9627.00
+INV-00144-L01,INV-00144,1,6600,Professional Services,Corporate,Professional Services service,1,4301.00,4301.00
+INV-00145-L01,INV-00145,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3453.02,3453.02
+INV-00145-L02,INV-00145,2,6600,Professional Services,Corporate,Professional Services service,1,10052.98,10052.98
+INV-00146-L01,INV-00146,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,5583.80,5583.80
+INV-00146-L02,INV-00146,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,3558.20,3558.20
+INV-00147-L01,INV-00147,1,6200,Software and SaaS,Technology,Software and SaaS service,1,9459.00,9459.00
+INV-00148-L01,INV-00148,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1460.10,1460.10
+INV-00148-L02,INV-00148,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1149.90,1149.90
+INV-00149-L01,INV-00149,1,6600,Professional Services,Corporate,Professional Services service,1,4460.51,4460.51
+INV-00149-L02,INV-00149,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,8575.49,8575.49
+INV-00150-L01,INV-00150,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4832.90,4832.90
+INV-00150-L02,INV-00150,2,6600,Professional Services,Corporate,Professional Services service,1,3803.66,3803.66
+INV-00150-L03,INV-00150,3,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,8283.44,8283.44
+INV-00151-L01,INV-00151,1,6200,Software and SaaS,Technology,Software and SaaS service,1,6422.32,6422.32
+INV-00151-L02,INV-00151,2,6600,Professional Services,Corporate,Professional Services service,1,4234.96,4234.96
+INV-00151-L03,INV-00151,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4695.72,4695.72
+INV-00152-L01,INV-00152,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,11307.00,11307.00
+INV-00153-L01,INV-00153,1,6200,Software and SaaS,Technology,Software and SaaS service,1,726.37,726.37
+INV-00153-L02,INV-00153,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,629.02,629.02
+INV-00153-L03,INV-00153,3,6600,Professional Services,Corporate,Professional Services service,1,2141.61,2141.61
+INV-00154-L01,INV-00154,1,6200,Software and SaaS,Technology,Software and SaaS service,1,16965.00,16965.00
+INV-00155-L01,INV-00155,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1148.10,1148.10
+INV-00155-L02,INV-00155,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,3275.90,3275.90
+INV-00156-L01,INV-00156,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2583.00,2583.00
+INV-00157-L01,INV-00157,1,6600,Professional Services,Corporate,Professional Services service,1,7275.14,7275.14
+INV-00157-L02,INV-00157,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,2169.70,2169.70
+INV-00157-L03,INV-00157,3,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,3563.16,3563.16
+INV-00158-L01,INV-00158,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1497.20,1497.20
+INV-00158-L02,INV-00158,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1336.80,1336.80
+INV-00159-L01,INV-00159,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,14515.00,14515.00
+INV-00160-L01,INV-00160,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3349.06,3349.06
+INV-00160-L02,INV-00160,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,5176.26,5176.26
+INV-00160-L03,INV-00160,3,6200,Software and SaaS,Technology,Software and SaaS service,1,7853.68,7853.68
+INV-00161-L01,INV-00161,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,10162.64,10162.64
+INV-00161-L02,INV-00161,2,6200,Software and SaaS,Technology,Software and SaaS service,1,6113.36,6113.36
+INV-00162-L01,INV-00162,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4215.60,4215.60
+INV-00162-L02,INV-00162,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,8603.40,8603.40
+INV-00163-L01,INV-00163,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,7796.63,7796.63
+INV-00163-L02,INV-00163,2,6600,Professional Services,Corporate,Professional Services service,1,2719.20,2719.20
+INV-00163-L03,INV-00163,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4182.17,4182.17
+INV-00164-L01,INV-00164,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2328.53,2328.53
+INV-00164-L02,INV-00164,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,6560.47,6560.47
+INV-00165-L01,INV-00165,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,5550.00,5550.00
+INV-00166-L01,INV-00166,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4814.00,4814.00
+INV-00167-L01,INV-00167,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,17193.00,17193.00
+INV-00168-L01,INV-00168,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1614.46,1614.46
+INV-00168-L02,INV-00168,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2155.54,2155.54
+INV-00169-L01,INV-00169,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2019.35,2019.35
+INV-00169-L02,INV-00169,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2162.65,2162.65
+INV-00170-L01,INV-00170,1,6600,Professional Services,Corporate,Professional Services service,1,4025.00,4025.00
+INV-00171-L01,INV-00171,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2585.28,2585.28
+INV-00171-L02,INV-00171,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2021.24,2021.24
+INV-00171-L03,INV-00171,3,6600,Professional Services,Corporate,Professional Services service,1,1502.48,1502.48
+INV-00172-L01,INV-00172,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,6119.00,6119.00
+INV-00173-L01,INV-00173,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,7795.52,7795.52
+INV-00173-L02,INV-00173,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,9905.48,9905.48
+INV-00174-L01,INV-00174,1,6200,Software and SaaS,Technology,Software and SaaS service,1,6346.83,6346.83
+INV-00174-L02,INV-00174,2,6200,Software and SaaS,Technology,Software and SaaS service,1,2868.71,2868.71
+INV-00174-L03,INV-00174,3,6200,Software and SaaS,Technology,Software and SaaS service,1,1636.46,1636.46
+INV-00175-L01,INV-00175,1,6200,Software and SaaS,Technology,Software and SaaS service,1,2085.00,2085.00
+INV-00176-L01,INV-00176,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3964.46,3964.46
+INV-00176-L02,INV-00176,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2909.82,2909.82
+INV-00176-L03,INV-00176,3,6600,Professional Services,Corporate,Professional Services service,1,8413.72,8413.72
+INV-00177-L01,INV-00177,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3685.00,3685.00
+INV-00178-L01,INV-00178,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,8329.00,8329.00
+INV-00179-L01,INV-00179,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,5173.52,5173.52
+INV-00179-L02,INV-00179,2,6200,Software and SaaS,Technology,Software and SaaS service,1,2095.30,2095.30
+INV-00179-L03,INV-00179,3,6200,Software and SaaS,Technology,Software and SaaS service,1,6789.18,6789.18
+INV-00180-L01,INV-00180,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,8001.09,8001.09
+INV-00180-L02,INV-00180,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,5417.91,5417.91
+INV-00181-L01,INV-00181,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,719.42,719.42
+INV-00181-L02,INV-00181,2,6200,Software and SaaS,Technology,Software and SaaS service,1,361.25,361.25
+INV-00181-L03,INV-00181,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,457.33,457.33
+INV-00182-L01,INV-00182,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,14737.00,14737.00
+INV-00183-L01,INV-00183,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,12644.00,12644.00
+INV-00184-L01,INV-00184,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,10959.26,10959.26
+INV-00184-L02,INV-00184,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,6169.74,6169.74
+INV-00185-L01,INV-00185,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1945.76,1945.76
+INV-00185-L02,INV-00185,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,881.10,881.10
+INV-00185-L03,INV-00185,3,6200,Software and SaaS,Technology,Software and SaaS service,1,3505.14,3505.14
+INV-00186-L01,INV-00186,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,12042.00,12042.00
+INV-00187-L01,INV-00187,1,6600,Professional Services,Corporate,Professional Services service,1,1354.46,1354.46
+INV-00187-L02,INV-00187,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1103.57,1103.57
+INV-00187-L03,INV-00187,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1090.97,1090.97
+INV-00188-L01,INV-00188,1,6600,Professional Services,Corporate,Professional Services service,1,6167.48,6167.48
+INV-00188-L02,INV-00188,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4944.52,4944.52
+INV-00189-L01,INV-00189,1,6600,Professional Services,Corporate,Professional Services service,1,2522.99,2522.99
+INV-00189-L02,INV-00189,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,964.09,964.09
+INV-00189-L03,INV-00189,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2384.92,2384.92
+INV-00190-L01,INV-00190,1,6600,Professional Services,Corporate,Professional Services service,1,14198.00,14198.00
+INV-00191-L01,INV-00191,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,10355.00,10355.00
+INV-00192-L01,INV-00192,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3184.09,3184.09
+INV-00192-L02,INV-00192,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3865.60,3865.60
+INV-00192-L03,INV-00192,3,6200,Software and SaaS,Technology,Software and SaaS service,1,5243.31,5243.31
+INV-00193-L01,INV-00193,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4075.75,4075.75
+INV-00193-L02,INV-00193,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,6446.25,6446.25
+INV-00194-L01,INV-00194,1,6600,Professional Services,Corporate,Professional Services service,1,8253.98,8253.98
+INV-00194-L02,INV-00194,2,6200,Software and SaaS,Technology,Software and SaaS service,1,4458.02,4458.02
+INV-00195-L01,INV-00195,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,8266.00,8266.00
+INV-00196-L01,INV-00196,1,6200,Software and SaaS,Technology,Software and SaaS service,1,1233.74,1233.74
+INV-00196-L02,INV-00196,2,6600,Professional Services,Corporate,Professional Services service,1,437.40,437.40
+INV-00196-L03,INV-00196,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,751.86,751.86
+INV-00197-L01,INV-00197,1,6600,Professional Services,Corporate,Professional Services service,1,1658.94,1658.94
+INV-00197-L02,INV-00197,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,3257.19,3257.19
+INV-00197-L03,INV-00197,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2534.87,2534.87
+INV-00198-L01,INV-00198,1,6600,Professional Services,Corporate,Professional Services service,1,3120.00,3120.00
+INV-00199-L01,INV-00199,1,6200,Software and SaaS,Technology,Software and SaaS service,1,3687.71,3687.71
+INV-00199-L02,INV-00199,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,734.00,734.00
+INV-00199-L03,INV-00199,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1459.29,1459.29
+INV-00200-L01,INV-00200,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1002.85,1002.85
+INV-00200-L02,INV-00200,2,6600,Professional Services,Corporate,Professional Services service,1,920.15,920.15
+INV-00201-L01,INV-00201,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3090.00,3090.00
+INV-00202-L01,INV-00202,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1034.71,1034.71
+INV-00202-L02,INV-00202,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,840.94,840.94
+INV-00202-L03,INV-00202,3,6200,Software and SaaS,Technology,Software and SaaS service,1,1355.35,1355.35
+INV-00203-L01,INV-00203,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,7357.74,7357.74
+INV-00203-L02,INV-00203,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,4021.26,4021.26
+INV-00204-L01,INV-00204,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1504.07,1504.07
+INV-00204-L02,INV-00204,2,6600,Professional Services,Corporate,Professional Services service,1,1315.03,1315.03
+INV-00204-L03,INV-00204,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3301.90,3301.90
+INV-00205-L01,INV-00205,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,2774.66,2774.66
+INV-00205-L02,INV-00205,2,6600,Professional Services,Corporate,Professional Services service,1,838.45,838.45
+INV-00205-L03,INV-00205,3,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1391.89,1391.89
+INV-00206-L01,INV-00206,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3473.34,3473.34
+INV-00206-L02,INV-00206,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,8897.66,8897.66
+INV-00207-L01,INV-00207,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,314.79,314.79
+INV-00207-L02,INV-00207,2,6600,Professional Services,Corporate,Professional Services service,1,1224.21,1224.21
+INV-00208-L01,INV-00208,1,6200,Software and SaaS,Technology,Software and SaaS service,1,7267.54,7267.54
+INV-00208-L02,INV-00208,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,3661.46,3661.46
+INV-00208-L03,INV-00208,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3581.00,3581.00
+INV-00209-L01,INV-00209,1,6200,Software and SaaS,Technology,Software and SaaS service,1,8222.83,8222.83
+INV-00209-L02,INV-00209,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,8863.17,8863.17
+INV-00210-L01,INV-00210,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2717.99,2717.99
+INV-00210-L02,INV-00210,2,6200,Software and SaaS,Technology,Software and SaaS service,1,7878.01,7878.01
+INV-00211-L01,INV-00211,1,6600,Professional Services,Corporate,Professional Services service,1,2626.00,2626.00
+INV-00212-L01,INV-00212,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,609.58,609.58
+INV-00212-L02,INV-00212,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2338.42,2338.42
+INV-00213-L01,INV-00213,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4955.51,4955.51
+INV-00213-L02,INV-00213,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6381.34,6381.34
+INV-00213-L03,INV-00213,3,6200,Software and SaaS,Technology,Software and SaaS service,1,5307.15,5307.15
+INV-00214-L01,INV-00214,1,6600,Professional Services,Corporate,Professional Services service,1,2570.74,2570.74
+INV-00214-L02,INV-00214,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1913.26,1913.26
+INV-00215-L01,INV-00215,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,6196.98,6196.98
+INV-00215-L02,INV-00215,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2640.93,2640.93
+INV-00215-L03,INV-00215,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2469.09,2469.09
+INV-00216-L01,INV-00216,1,6200,Software and SaaS,Technology,Software and SaaS service,1,5799.87,5799.87
+INV-00216-L02,INV-00216,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,8456.13,8456.13
+INV-00217-L01,INV-00217,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,6289.00,6289.00
+INV-00218-L01,INV-00218,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3011.35,3011.35
+INV-00218-L02,INV-00218,2,6200,Software and SaaS,Technology,Software and SaaS service,1,2184.26,2184.26
+INV-00218-L03,INV-00218,3,6200,Software and SaaS,Technology,Software and SaaS service,1,4149.39,4149.39
+INV-00219-L01,INV-00219,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1866.00,1866.00
+INV-00220-L01,INV-00220,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,11552.00,11552.00
+INV-00221-L01,INV-00221,1,6600,Professional Services,Corporate,Professional Services service,1,1121.80,1121.80
+INV-00221-L02,INV-00221,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1290.20,1290.20
+INV-00222-L01,INV-00222,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2392.10,2392.10
+INV-00222-L02,INV-00222,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1649.90,1649.90
+INV-00223-L01,INV-00223,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,6405.00,6405.00
+INV-00224-L01,INV-00224,1,6200,Software and SaaS,Technology,Software and SaaS service,1,9174.63,9174.63
+INV-00224-L02,INV-00224,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4248.41,4248.41
+INV-00224-L03,INV-00224,3,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,3656.96,3656.96
+INV-00225-L01,INV-00225,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,6980.30,6980.30
+INV-00225-L02,INV-00225,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4081.67,4081.67
+INV-00225-L03,INV-00225,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,6642.03,6642.03
+INV-00226-L01,INV-00226,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2113.00,2113.00
+INV-00227-L01,INV-00227,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,10853.00,10853.00
+INV-00228-L01,INV-00228,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,13028.00,13028.00
+INV-00229-L01,INV-00229,1,6600,Professional Services,Corporate,Professional Services service,1,6261.00,6261.00
+INV-00230-L01,INV-00230,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,13617.00,13617.00
+INV-00231-L01,INV-00231,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,8291.34,8291.34
+INV-00231-L02,INV-00231,2,6200,Software and SaaS,Technology,Software and SaaS service,1,4614.66,4614.66
+INV-00232-L01,INV-00232,1,6600,Professional Services,Corporate,Professional Services service,1,1098.26,1098.26
+INV-00232-L02,INV-00232,2,6600,Professional Services,Corporate,Professional Services service,1,3916.74,3916.74
+INV-00233-L01,INV-00233,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2812.00,2812.00
+INV-00234-L01,INV-00234,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,16774.00,16774.00
+INV-00235-L01,INV-00235,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,15306.00,15306.00
+INV-00236-L01,INV-00236,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2335.90,2335.90
+INV-00236-L02,INV-00236,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6409.10,6409.10
+INV-00237-L01,INV-00237,1,6200,Software and SaaS,Technology,Software and SaaS service,1,4273.44,4273.44
+INV-00237-L02,INV-00237,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1718.08,1718.08
+INV-00237-L03,INV-00237,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4768.48,4768.48
+INV-00238-L01,INV-00238,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,2367.25,2367.25
+INV-00238-L02,INV-00238,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,467.92,467.92
+INV-00238-L03,INV-00238,3,6600,Professional Services,Corporate,Professional Services service,1,956.83,956.83
+INV-00239-L01,INV-00239,1,6200,Software and SaaS,Technology,Software and SaaS service,1,5891.39,5891.39
+INV-00239-L02,INV-00239,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1890.12,1890.12
+INV-00239-L03,INV-00239,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4211.49,4211.49
+INV-00240-L01,INV-00240,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,5791.37,5791.37
+INV-00240-L02,INV-00240,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2090.14,2090.14
+INV-00240-L03,INV-00240,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1204.49,1204.49
+INV-00241-L01,INV-00241,1,6200,Software and SaaS,Technology,Software and SaaS service,1,15755.00,15755.00
+INV-00242-L01,INV-00242,1,6600,Professional Services,Corporate,Professional Services service,1,958.52,958.52
+INV-00242-L02,INV-00242,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,214.44,214.44
+INV-00242-L03,INV-00242,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,817.04,817.04
+INV-00243-L01,INV-00243,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,6229.31,6229.31
+INV-00243-L02,INV-00243,2,6200,Software and SaaS,Technology,Software and SaaS service,1,2602.96,2602.96
+INV-00243-L03,INV-00243,3,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4780.73,4780.73
+INV-00244-L01,INV-00244,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2884.99,2884.99
+INV-00244-L02,INV-00244,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3999.01,3999.01
+INV-00245-L01,INV-00245,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,7704.00,7704.00
+INV-00246-L01,INV-00246,1,6600,Professional Services,Corporate,Professional Services service,1,10028.00,10028.00
+INV-00247-L01,INV-00247,1,6600,Professional Services,Corporate,Professional Services service,1,4696.00,4696.00
+INV-00248-L01,INV-00248,1,6600,Professional Services,Corporate,Professional Services service,1,1964.03,1964.03
+INV-00248-L02,INV-00248,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2558.19,2558.19
+INV-00248-L03,INV-00248,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3487.78,3487.78
+INV-00249-L01,INV-00249,1,6200,Software and SaaS,Technology,Software and SaaS service,1,7557.77,7557.77
+INV-00249-L02,INV-00249,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1612.90,1612.90
+INV-00249-L03,INV-00249,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,5855.33,5855.33
+INV-00250-L01,INV-00250,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3874.69,3874.69
+INV-00250-L02,INV-00250,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3922.59,3922.59
+INV-00250-L03,INV-00250,3,6600,Professional Services,Corporate,Professional Services service,1,2932.72,2932.72
+INV-00251-L01,INV-00251,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,528.37,528.37
+INV-00251-L02,INV-00251,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,203.84,203.84
+INV-00251-L03,INV-00251,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,551.79,551.79
+INV-00252-L01,INV-00252,1,6200,Software and SaaS,Technology,Software and SaaS service,1,2704.97,2704.97
+INV-00252-L02,INV-00252,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,539.92,539.92
+INV-00252-L03,INV-00252,3,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1307.11,1307.11
+INV-00253-L01,INV-00253,1,6600,Professional Services,Corporate,Professional Services service,1,6538.00,6538.00
+INV-00254-L01,INV-00254,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6829.72,6829.72
+INV-00254-L02,INV-00254,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3118.93,3118.93
+INV-00254-L03,INV-00254,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2212.35,2212.35
+INV-00255-L01,INV-00255,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1183.75,1183.75
+INV-00255-L02,INV-00255,2,6600,Professional Services,Corporate,Professional Services service,1,3397.25,3397.25
+INV-00256-L01,INV-00256,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,8446.00,8446.00
+INV-00257-L01,INV-00257,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,2506.77,2506.77
+INV-00257-L02,INV-00257,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3335.23,3335.23
+INV-00258-L01,INV-00258,1,6200,Software and SaaS,Technology,Software and SaaS service,1,1846.00,1846.00
+INV-00259-L01,INV-00259,1,6600,Professional Services,Corporate,Professional Services service,1,16289.00,16289.00
+INV-00260-L01,INV-00260,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,6362.86,6362.86
+INV-00260-L02,INV-00260,2,6600,Professional Services,Corporate,Professional Services service,1,3890.06,3890.06
+INV-00260-L03,INV-00260,3,6600,Professional Services,Corporate,Professional Services service,1,3729.08,3729.08
+INV-00261-L01,INV-00261,1,6200,Software and SaaS,Technology,Software and SaaS service,1,2101.70,2101.70
+INV-00261-L02,INV-00261,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2197.68,2197.68
+INV-00261-L03,INV-00261,3,6200,Software and SaaS,Technology,Software and SaaS service,1,2715.62,2715.62
+INV-00262-L01,INV-00262,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2737.68,2737.68
+INV-00262-L02,INV-00262,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4540.32,4540.32
+INV-00263-L01,INV-00263,1,6600,Professional Services,Corporate,Professional Services service,1,1049.44,1049.44
+INV-00263-L02,INV-00263,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,418.81,418.81
+INV-00263-L03,INV-00263,3,6200,Software and SaaS,Technology,Software and SaaS service,1,350.75,350.75
+INV-00264-L01,INV-00264,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,11767.00,11767.00
+INV-00265-L01,INV-00265,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,7838.49,7838.49
+INV-00265-L02,INV-00265,2,6600,Professional Services,Corporate,Professional Services service,1,3269.13,3269.13
+INV-00265-L03,INV-00265,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,5989.38,5989.38
+INV-00266-L01,INV-00266,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,2336.76,2336.76
+INV-00266-L02,INV-00266,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4907.24,4907.24
+INV-00267-L01,INV-00267,1,6200,Software and SaaS,Technology,Software and SaaS service,1,1237.31,1237.31
+INV-00267-L02,INV-00267,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1425.81,1425.81
+INV-00267-L03,INV-00267,3,6600,Professional Services,Corporate,Professional Services service,1,2532.88,2532.88
+INV-00268-L01,INV-00268,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1136.18,1136.18
+INV-00268-L02,INV-00268,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,981.89,981.89
+INV-00268-L03,INV-00268,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2548.93,2548.93
+INV-00269-L01,INV-00269,1,6600,Professional Services,Corporate,Professional Services service,1,904.31,904.31
+INV-00269-L02,INV-00269,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1899.69,1899.69
+INV-00270-L01,INV-00270,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2578.46,2578.46
+INV-00270-L02,INV-00270,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1136.29,1136.29
+INV-00270-L03,INV-00270,3,6600,Professional Services,Corporate,Professional Services service,1,3598.25,3598.25
+INV-00271-L01,INV-00271,1,6600,Professional Services,Corporate,Professional Services service,1,7110.00,7110.00
+INV-00272-L01,INV-00272,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,16351.00,16351.00
+INV-00273-L01,INV-00273,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4430.99,4430.99
+INV-00273-L02,INV-00273,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2979.01,2979.01
+INV-00274-L01,INV-00274,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1141.40,1141.40
+INV-00274-L02,INV-00274,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,410.79,410.79
+INV-00274-L03,INV-00274,3,6600,Professional Services,Corporate,Professional Services service,1,598.81,598.81
+INV-00275-L01,INV-00275,1,6200,Software and SaaS,Technology,Software and SaaS service,1,708.63,708.63
+INV-00275-L02,INV-00275,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,675.87,675.87
+INV-00275-L03,INV-00275,3,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,513.50,513.50
+INV-00276-L01,INV-00276,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,10240.61,10240.61
+INV-00276-L02,INV-00276,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3287.28,3287.28
+INV-00276-L03,INV-00276,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2494.11,2494.11
+INV-00277-L01,INV-00277,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,7334.29,7334.29
+INV-00277-L02,INV-00277,2,6600,Professional Services,Corporate,Professional Services service,1,6091.71,6091.71
+INV-00278-L01,INV-00278,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,6610.56,6610.56
+INV-00278-L02,INV-00278,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2415.73,2415.73
+INV-00278-L03,INV-00278,3,6200,Software and SaaS,Technology,Software and SaaS service,1,2123.71,2123.71
+INV-00279-L01,INV-00279,1,6600,Professional Services,Corporate,Professional Services service,1,5337.00,5337.00
+INV-00280-L01,INV-00280,1,6200,Software and SaaS,Technology,Software and SaaS service,1,2120.34,2120.34
+INV-00280-L02,INV-00280,2,6600,Professional Services,Corporate,Professional Services service,1,1213.44,1213.44
+INV-00280-L03,INV-00280,3,6200,Software and SaaS,Technology,Software and SaaS service,1,3190.22,3190.22
+INV-00281-L01,INV-00281,1,6200,Software and SaaS,Technology,Software and SaaS service,1,2483.00,2483.00
+INV-00282-L01,INV-00282,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,12257.00,12257.00
+INV-00283-L01,INV-00283,1,6600,Professional Services,Corporate,Professional Services service,1,1434.00,1434.00
+INV-00284-L01,INV-00284,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1271.41,1271.41
+INV-00284-L02,INV-00284,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1003.59,1003.59
+INV-00285-L01,INV-00285,1,6200,Software and SaaS,Technology,Software and SaaS service,1,17802.00,17802.00
+INV-00286-L01,INV-00286,1,6600,Professional Services,Corporate,Professional Services service,1,15489.00,15489.00
+INV-00287-L01,INV-00287,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4091.20,4091.20
+INV-00287-L02,INV-00287,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3345.80,3345.80
+INV-00288-L01,INV-00288,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,767.55,767.55
+INV-00288-L02,INV-00288,2,6600,Professional Services,Corporate,Professional Services service,1,1056.40,1056.40
+INV-00288-L03,INV-00288,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1454.05,1454.05
+INV-00289-L01,INV-00289,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1400.00,1400.00
+INV-00290-L01,INV-00290,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2018.96,2018.96
+INV-00290-L02,INV-00290,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1004.63,1004.63
+INV-00290-L03,INV-00290,3,6600,Professional Services,Corporate,Professional Services service,1,611.41,611.41
+INV-00291-L01,INV-00291,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,8777.00,8777.00
+INV-00292-L01,INV-00292,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,8746.38,8746.38
+INV-00292-L02,INV-00292,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,7485.62,7485.62
+INV-00293-L01,INV-00293,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6680.00,6680.00
+INV-00294-L01,INV-00294,1,6200,Software and SaaS,Technology,Software and SaaS service,1,4887.12,4887.12
+INV-00294-L02,INV-00294,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,5747.88,5747.88
+INV-00295-L01,INV-00295,1,6600,Professional Services,Corporate,Professional Services service,1,9530.00,9530.00
+INV-00296-L01,INV-00296,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,2095.00,2095.00
+INV-00297-L01,INV-00297,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,6022.41,6022.41
+INV-00297-L02,INV-00297,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3340.44,3340.44
+INV-00297-L03,INV-00297,3,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4731.15,4731.15
+INV-00298-L01,INV-00298,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,5320.86,5320.86
+INV-00298-L02,INV-00298,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,5679.14,5679.14
+INV-00299-L01,INV-00299,1,6600,Professional Services,Corporate,Professional Services service,1,2658.00,2658.00
+INV-00299-L02,INV-00299,2,6600,Professional Services,Corporate,Professional Services service,1,2141.00,2141.00
+INV-00300-L01,INV-00300,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1883.82,1883.82
+INV-00300-L02,INV-00300,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4164.18,4164.18
+INV-00301-L01,INV-00301,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1136.06,1136.06
+INV-00301-L02,INV-00301,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2406.94,2406.94
+INV-00302-L01,INV-00302,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1371.38,1371.38
+INV-00302-L02,INV-00302,2,6600,Professional Services,Corporate,Professional Services service,1,1512.90,1512.90
+INV-00302-L03,INV-00302,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2221.72,2221.72
+INV-00303-L01,INV-00303,1,6200,Software and SaaS,Technology,Software and SaaS service,1,751.83,751.83
+INV-00303-L02,INV-00303,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,462.66,462.66
+INV-00303-L03,INV-00303,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,807.51,807.51
+INV-00304-L01,INV-00304,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,2960.65,2960.65
+INV-00304-L02,INV-00304,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1051.11,1051.11
+INV-00304-L03,INV-00304,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1290.24,1290.24
+INV-00305-L01,INV-00305,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,6391.56,6391.56
+INV-00305-L02,INV-00305,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,6431.44,6431.44
+INV-00306-L01,INV-00306,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,7384.77,7384.77
+INV-00306-L02,INV-00306,2,6600,Professional Services,Corporate,Professional Services service,1,1959.11,1959.11
+INV-00306-L03,INV-00306,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3138.12,3138.12
+INV-00307-L01,INV-00307,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4523.85,4523.85
+INV-00307-L02,INV-00307,2,6600,Professional Services,Corporate,Professional Services service,1,13043.15,13043.15
+INV-00308-L01,INV-00308,1,6600,Professional Services,Corporate,Professional Services service,1,5643.49,5643.49
+INV-00308-L02,INV-00308,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4178.51,4178.51
+INV-00309-L01,INV-00309,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,5534.68,5534.68
+INV-00309-L02,INV-00309,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6263.28,6263.28
+INV-00309-L03,INV-00309,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,5025.04,5025.04
+INV-00310-L01,INV-00310,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4458.39,4458.39
+INV-00310-L02,INV-00310,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,9422.61,9422.61
+INV-00311-L01,INV-00311,1,6600,Professional Services,Corporate,Professional Services service,1,6909.40,6909.40
+INV-00311-L02,INV-00311,2,6200,Software and SaaS,Technology,Software and SaaS service,1,8499.60,8499.60
+INV-00312-L01,INV-00312,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2785.60,2785.60
+INV-00312-L02,INV-00312,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4498.40,4498.40
+INV-00313-L01,INV-00313,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3202.27,3202.27
+INV-00313-L02,INV-00313,2,6600,Professional Services,Corporate,Professional Services service,1,2115.44,2115.44
+INV-00313-L03,INV-00313,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2261.29,2261.29
+INV-00314-L01,INV-00314,1,6600,Professional Services,Corporate,Professional Services service,1,1247.12,1247.12
+INV-00314-L02,INV-00314,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,755.71,755.71
+INV-00314-L03,INV-00314,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1902.17,1902.17
+INV-00315-L01,INV-00315,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,16964.00,16964.00
+INV-00316-L01,INV-00316,1,6600,Professional Services,Corporate,Professional Services service,1,17543.00,17543.00
+INV-00317-L01,INV-00317,1,6600,Professional Services,Corporate,Professional Services service,1,4449.09,4449.09
+INV-00317-L02,INV-00317,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,7038.24,7038.24
+INV-00317-L03,INV-00317,3,6600,Professional Services,Corporate,Professional Services service,1,5946.67,5946.67
+INV-00318-L01,INV-00318,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,565.36,565.36
+INV-00318-L02,INV-00318,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1161.33,1161.33
+INV-00318-L03,INV-00318,3,6600,Professional Services,Corporate,Professional Services service,1,810.31,810.31
+INV-00319-L01,INV-00319,1,6200,Software and SaaS,Technology,Software and SaaS service,1,5600.51,5600.51
+INV-00319-L02,INV-00319,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,2636.72,2636.72
+INV-00319-L03,INV-00319,3,6200,Software and SaaS,Technology,Software and SaaS service,1,2925.77,2925.77
+INV-00320-L01,INV-00320,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4806.19,4806.19
+INV-00320-L02,INV-00320,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1991.04,1991.04
+INV-00320-L03,INV-00320,3,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,2056.77,2056.77
+INV-00321-L01,INV-00321,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,16153.00,16153.00
+INV-00322-L01,INV-00322,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4769.96,4769.96
+INV-00322-L02,INV-00322,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,10430.04,10430.04
+INV-00323-L01,INV-00323,1,6200,Software and SaaS,Technology,Software and SaaS service,1,2255.82,2255.82
+INV-00323-L02,INV-00323,2,6200,Software and SaaS,Technology,Software and SaaS service,1,3826.18,3826.18
+INV-00324-L01,INV-00324,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2140.98,2140.98
+INV-00324-L02,INV-00324,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,7268.02,7268.02
+INV-00325-L01,INV-00325,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4093.00,4093.00
+INV-00326-L01,INV-00326,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4573.00,4573.00
+INV-00327-L01,INV-00327,1,6600,Professional Services,Corporate,Professional Services service,1,2830.18,2830.18
+INV-00327-L02,INV-00327,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4568.92,4568.92
+INV-00327-L03,INV-00327,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4394.90,4394.90
+INV-00328-L01,INV-00328,1,6600,Professional Services,Corporate,Professional Services service,1,1614.20,1614.20
+INV-00328-L02,INV-00328,2,6200,Software and SaaS,Technology,Software and SaaS service,1,1173.80,1173.80
+INV-00329-L01,INV-00329,1,6600,Professional Services,Corporate,Professional Services service,1,3566.56,3566.56
+INV-00329-L02,INV-00329,2,6200,Software and SaaS,Technology,Software and SaaS service,1,5877.07,5877.07
+INV-00329-L03,INV-00329,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6569.37,6569.37
+INV-00330-L01,INV-00330,1,6200,Software and SaaS,Technology,Software and SaaS service,1,3047.31,3047.31
+INV-00330-L02,INV-00330,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4175.32,4175.32
+INV-00330-L03,INV-00330,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4433.37,4433.37
+INV-00331-L01,INV-00331,1,6200,Software and SaaS,Technology,Software and SaaS service,1,15936.00,15936.00
+INV-00332-L01,INV-00332,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,4476.57,4476.57
+INV-00332-L02,INV-00332,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,11293.43,11293.43
+INV-00333-L01,INV-00333,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,16784.00,16784.00
+INV-00334-L01,INV-00334,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,4682.00,4682.00
+INV-00335-L01,INV-00335,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,8682.87,8682.87
+INV-00335-L02,INV-00335,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,4002.01,4002.01
+INV-00335-L03,INV-00335,3,6600,Professional Services,Corporate,Professional Services service,1,3428.12,3428.12
+INV-00336-L01,INV-00336,1,6600,Professional Services,Corporate,Professional Services service,1,3917.13,3917.13
+INV-00336-L02,INV-00336,2,6200,Software and SaaS,Technology,Software and SaaS service,1,12916.87,12916.87
+INV-00337-L01,INV-00337,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,5453.00,5453.00
+INV-00338-L01,INV-00338,1,6200,Software and SaaS,Technology,Software and SaaS service,1,8716.52,8716.52
+INV-00338-L02,INV-00338,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,7047.48,7047.48
+INV-00339-L01,INV-00339,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,527.16,527.16
+INV-00339-L02,INV-00339,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,444.00,444.00
+INV-00339-L03,INV-00339,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,566.84,566.84
+INV-00340-L01,INV-00340,1,6600,Professional Services,Corporate,Professional Services service,1,8282.00,8282.00
+INV-00341-L01,INV-00341,1,6600,Professional Services,Corporate,Professional Services service,1,8978.48,8978.48
+INV-00341-L02,INV-00341,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4924.52,4924.52
+INV-00342-L01,INV-00342,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4975.61,4975.61
+INV-00342-L02,INV-00342,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6404.81,6404.81
+INV-00342-L03,INV-00342,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4480.58,4480.58
+INV-00343-L01,INV-00343,1,6600,Professional Services,Corporate,Professional Services service,1,496.08,496.08
+INV-00343-L02,INV-00343,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,201.76,201.76
+INV-00343-L03,INV-00343,3,6600,Professional Services,Corporate,Professional Services service,1,558.16,558.16
+INV-00344-L01,INV-00344,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6698.24,6698.24
+INV-00344-L02,INV-00344,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,5796.56,5796.56
+INV-00344-L03,INV-00344,3,6600,Professional Services,Corporate,Professional Services service,1,4804.20,4804.20
+INV-00345-L01,INV-00345,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4695.00,4695.00
+INV-00346-L01,INV-00346,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,7136.00,7136.00
+INV-00346-L02,INV-00346,2,6200,Software and SaaS,Technology,Software and SaaS service,1,1987.84,1987.84
+INV-00346-L03,INV-00346,3,6200,Software and SaaS,Technology,Software and SaaS service,1,4461.16,4461.16
+INV-00347-L01,INV-00347,1,6200,Software and SaaS,Technology,Software and SaaS service,1,5973.00,5973.00
+INV-00348-L01,INV-00348,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2497.41,2497.41
+INV-00348-L02,INV-00348,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1641.36,1641.36
+INV-00348-L03,INV-00348,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1466.23,1466.23
+INV-00349-L01,INV-00349,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,7729.75,7729.75
+INV-00349-L02,INV-00349,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,6230.25,6230.25
+INV-00350-L01,INV-00350,1,6200,Software and SaaS,Technology,Software and SaaS service,1,5143.25,5143.25
+INV-00350-L02,INV-00350,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3895.93,3895.93
+INV-00350-L03,INV-00350,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,5696.82,5696.82
+INV-00351-L01,INV-00351,1,6600,Professional Services,Corporate,Professional Services service,1,3480.54,3480.54
+INV-00351-L02,INV-00351,2,6600,Professional Services,Corporate,Professional Services service,1,1513.48,1513.48
+INV-00351-L03,INV-00351,3,6600,Professional Services,Corporate,Professional Services service,1,1558.98,1558.98
+INV-00352-L01,INV-00352,1,6200,Software and SaaS,Technology,Software and SaaS service,1,17185.00,17185.00
+INV-00353-L01,INV-00353,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,3934.23,3934.23
+INV-00353-L02,INV-00353,2,6200,Software and SaaS,Technology,Software and SaaS service,1,5564.77,5564.77
+INV-00354-L01,INV-00354,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,799.89,799.89
+INV-00354-L02,INV-00354,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1763.11,1763.11
+INV-00355-L01,INV-00355,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3168.37,3168.37
+INV-00355-L02,INV-00355,2,6200,Software and SaaS,Technology,Software and SaaS service,1,3346.05,3346.05
+INV-00355-L03,INV-00355,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2336.58,2336.58
+INV-00356-L01,INV-00356,1,6200,Software and SaaS,Technology,Software and SaaS service,1,4698.11,4698.11
+INV-00356-L02,INV-00356,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1741.52,1741.52
+INV-00356-L03,INV-00356,3,6200,Software and SaaS,Technology,Software and SaaS service,1,2742.37,2742.37
+INV-00357-L01,INV-00357,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,5033.53,5033.53
+INV-00357-L02,INV-00357,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,3349.47,3349.47
+INV-00358-L01,INV-00358,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6239.00,6239.00
+INV-00359-L01,INV-00359,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,8642.76,8642.76
+INV-00359-L02,INV-00359,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2009.47,2009.47
+INV-00359-L03,INV-00359,3,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,3965.77,3965.77
+INV-00360-L01,INV-00360,1,6600,Professional Services,Corporate,Professional Services service,1,8670.54,8670.54
+INV-00360-L02,INV-00360,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,6696.46,6696.46
+INV-00361-L01,INV-00361,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,17170.00,17170.00
+INV-00362-L01,INV-00362,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,9583.00,9583.00
+INV-00363-L01,INV-00363,1,6600,Professional Services,Corporate,Professional Services service,1,17784.00,17784.00
+INV-00364-L01,INV-00364,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1108.49,1108.49
+INV-00364-L02,INV-00364,2,6200,Software and SaaS,Technology,Software and SaaS service,1,398.49,398.49
+INV-00364-L03,INV-00364,3,6200,Software and SaaS,Technology,Software and SaaS service,1,477.02,477.02
+INV-00365-L01,INV-00365,1,6600,Professional Services,Corporate,Professional Services service,1,7866.00,7866.00
+INV-00366-L01,INV-00366,1,6200,Software and SaaS,Technology,Software and SaaS service,1,1698.66,1698.66
+INV-00366-L02,INV-00366,2,6600,Professional Services,Corporate,Professional Services service,1,1656.34,1656.34
+INV-00367-L01,INV-00367,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2089.52,2089.52
+INV-00367-L02,INV-00367,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,670.93,670.93
+INV-00367-L03,INV-00367,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1525.55,1525.55
+INV-00368-L01,INV-00368,1,6600,Professional Services,Corporate,Professional Services service,1,6836.00,6836.00
+INV-00369-L01,INV-00369,1,6600,Professional Services,Corporate,Professional Services service,1,9115.02,9115.02
+INV-00369-L02,INV-00369,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,2002.30,2002.30
+INV-00369-L03,INV-00369,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3020.68,3020.68
+INV-00370-L01,INV-00370,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,10315.00,10315.00
+INV-00371-L01,INV-00371,1,6600,Professional Services,Corporate,Professional Services service,1,720.91,720.91
+INV-00371-L02,INV-00371,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,479.09,479.09
+INV-00372-L01,INV-00372,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4034.00,4034.00
+INV-00373-L01,INV-00373,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4724.99,4724.99
+INV-00373-L02,INV-00373,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,10194.01,10194.01
+INV-00374-L01,INV-00374,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4011.80,4011.80
+INV-00374-L02,INV-00374,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1763.36,1763.36
+INV-00374-L03,INV-00374,3,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4641.84,4641.84
+INV-00375-L01,INV-00375,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3436.11,3436.11
+INV-00375-L02,INV-00375,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1738.58,1738.58
+INV-00375-L03,INV-00375,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1556.31,1556.31
+INV-00376-L01,INV-00376,1,6200,Software and SaaS,Technology,Software and SaaS service,1,6177.00,6177.00
+INV-00377-L01,INV-00377,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2693.35,2693.35
+INV-00377-L02,INV-00377,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3825.49,3825.49
+INV-00377-L03,INV-00377,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,4177.16,4177.16
+INV-00378-L01,INV-00378,1,6600,Professional Services,Corporate,Professional Services service,1,6854.16,6854.16
+INV-00378-L02,INV-00378,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,6435.84,6435.84
+INV-00379-L01,INV-00379,1,6600,Professional Services,Corporate,Professional Services service,1,3014.33,3014.33
+INV-00379-L02,INV-00379,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1647.91,1647.91
+INV-00379-L03,INV-00379,3,6200,Software and SaaS,Technology,Software and SaaS service,1,4019.76,4019.76
+INV-00380-L01,INV-00380,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,8418.70,8418.70
+INV-00380-L02,INV-00380,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4106.88,4106.88
+INV-00380-L03,INV-00380,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3907.42,3907.42
+INV-00381-L01,INV-00381,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2102.06,2102.06
+INV-00381-L02,INV-00381,2,6600,Professional Services,Corporate,Professional Services service,1,1051.77,1051.77
+INV-00381-L03,INV-00381,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2390.17,2390.17
+INV-00382-L01,INV-00382,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,15718.00,15718.00
+INV-00383-L01,INV-00383,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,5878.00,5878.00
+INV-00384-L01,INV-00384,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,9410.00,9410.00
+INV-00385-L01,INV-00385,1,6600,Professional Services,Corporate,Professional Services service,1,2768.34,2768.34
+INV-00385-L02,INV-00385,2,6600,Professional Services,Corporate,Professional Services service,1,3240.66,3240.66
+INV-00386-L01,INV-00386,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,5659.55,5659.55
+INV-00386-L02,INV-00386,2,6600,Professional Services,Corporate,Professional Services service,1,3814.45,3814.45
+INV-00387-L01,INV-00387,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1600.00,1600.00
+INV-00388-L01,INV-00388,1,6600,Professional Services,Corporate,Professional Services service,1,17707.00,17707.00
+INV-00389-L01,INV-00389,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,5613.15,5613.15
+INV-00389-L02,INV-00389,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,3729.25,3729.25
+INV-00389-L03,INV-00389,3,6600,Professional Services,Corporate,Professional Services service,1,6656.60,6656.60
+INV-00390-L01,INV-00390,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1167.92,1167.92
+INV-00390-L02,INV-00390,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,670.08,670.08
+INV-00391-L01,INV-00391,1,6200,Software and SaaS,Technology,Software and SaaS service,1,3014.28,3014.28
+INV-00391-L02,INV-00391,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,9342.72,9342.72
+INV-00392-L01,INV-00392,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,5838.42,5838.42
+INV-00392-L02,INV-00392,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,7512.58,7512.58
+INV-00393-L01,INV-00393,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,15323.00,15323.00
+INV-00394-L01,INV-00394,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2956.26,2956.26
+INV-00394-L02,INV-00394,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,829.89,829.89
+INV-00394-L03,INV-00394,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2887.85,2887.85
+INV-00395-L01,INV-00395,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,5367.87,5367.87
+INV-00395-L02,INV-00395,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2734.63,2734.63
+INV-00395-L03,INV-00395,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2203.50,2203.50
+INV-00396-L01,INV-00396,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1355.88,1355.88
+INV-00396-L02,INV-00396,2,6200,Software and SaaS,Technology,Software and SaaS service,1,3074.12,3074.12
+INV-00397-L01,INV-00397,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1662.43,1662.43
+INV-00397-L02,INV-00397,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3578.57,3578.57
+INV-00398-L01,INV-00398,1,6600,Professional Services,Corporate,Professional Services service,1,3375.98,3375.98
+INV-00398-L02,INV-00398,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,7911.02,7911.02
+INV-00399-L01,INV-00399,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3589.23,3589.23
+INV-00399-L02,INV-00399,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,12477.77,12477.77
+INV-00400-L01,INV-00400,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,625.96,625.96
+INV-00400-L02,INV-00400,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1215.04,1215.04
+INV-00401-L01,INV-00401,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2489.80,2489.80
+INV-00401-L02,INV-00401,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3901.20,3901.20
+INV-00402-L01,INV-00402,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,12010.00,12010.00
+INV-00403-L01,INV-00403,1,6600,Professional Services,Corporate,Professional Services service,1,7277.59,7277.59
+INV-00403-L02,INV-00403,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,10101.41,10101.41
+INV-00404-L01,INV-00404,1,6600,Professional Services,Corporate,Professional Services service,1,1995.40,1995.40
+INV-00404-L02,INV-00404,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6144.60,6144.60
+INV-00405-L01,INV-00405,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6056.73,6056.73
+INV-00405-L02,INV-00405,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2516.89,2516.89
+INV-00405-L03,INV-00405,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2672.38,2672.38
+INV-00406-L01,INV-00406,1,6600,Professional Services,Corporate,Professional Services service,1,2584.44,2584.44
+INV-00406-L02,INV-00406,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2072.56,2072.56
+INV-00407-L01,INV-00407,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,5837.39,5837.39
+INV-00407-L02,INV-00407,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,3750.64,3750.64
+INV-00407-L03,INV-00407,3,6600,Professional Services,Corporate,Professional Services service,1,2472.97,2472.97
+INV-00408-L01,INV-00408,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,4135.88,4135.88
+INV-00408-L02,INV-00408,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,799.74,799.74
+INV-00408-L03,INV-00408,3,6600,Professional Services,Corporate,Professional Services service,1,1819.38,1819.38
+INV-00409-L01,INV-00409,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,7405.48,7405.48
+INV-00409-L02,INV-00409,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4441.31,4441.31
+INV-00409-L03,INV-00409,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4019.21,4019.21
+INV-00410-L01,INV-00410,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,12869.00,12869.00
+INV-00411-L01,INV-00411,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1081.46,1081.46
+INV-00411-L02,INV-00411,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,990.95,990.95
+INV-00411-L03,INV-00411,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,714.59,714.59
+INV-00412-L01,INV-00412,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,10125.00,10125.00
+INV-00413-L01,INV-00413,1,6600,Professional Services,Corporate,Professional Services service,1,10521.00,10521.00
+INV-00414-L01,INV-00414,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,3576.06,3576.06
+INV-00414-L02,INV-00414,2,6600,Professional Services,Corporate,Professional Services service,1,2892.42,2892.42
+INV-00414-L03,INV-00414,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3919.52,3919.52
+INV-00415-L01,INV-00415,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,7340.00,7340.00
+INV-00416-L01,INV-00416,1,6200,Software and SaaS,Technology,Software and SaaS service,1,2587.00,2587.00
+INV-00417-L01,INV-00417,1,6200,Software and SaaS,Technology,Software and SaaS service,1,4608.06,4608.06
+INV-00417-L02,INV-00417,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2728.80,2728.80
+INV-00417-L03,INV-00417,3,6600,Professional Services,Corporate,Professional Services service,1,1582.14,1582.14
+INV-00418-L01,INV-00418,1,6200,Software and SaaS,Technology,Software and SaaS service,1,4340.14,4340.14
+INV-00418-L02,INV-00418,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1007.22,1007.22
+INV-00418-L03,INV-00418,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2698.64,2698.64
+INV-00419-L01,INV-00419,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6689.98,6689.98
+INV-00419-L02,INV-00419,2,6200,Software and SaaS,Technology,Software and SaaS service,1,6304.02,6304.02
+INV-00420-L01,INV-00420,1,6200,Software and SaaS,Technology,Software and SaaS service,1,2652.00,2652.00
+INV-00420-L02,INV-00420,2,6200,Software and SaaS,Technology,Software and SaaS service,1,3500.01,3500.01
+INV-00420-L03,INV-00420,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2762.99,2762.99
+INV-00421-L01,INV-00421,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,2759.43,2759.43
+INV-00421-L02,INV-00421,2,6600,Professional Services,Corporate,Professional Services service,1,1882.62,1882.62
+INV-00421-L03,INV-00421,3,6600,Professional Services,Corporate,Professional Services service,1,2657.95,2657.95
+INV-00422-L01,INV-00422,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,13539.00,13539.00
+INV-00423-L01,INV-00423,1,6600,Professional Services,Corporate,Professional Services service,1,17720.00,17720.00
+INV-00424-L01,INV-00424,1,6200,Software and SaaS,Technology,Software and SaaS service,1,8188.89,8188.89
+INV-00424-L02,INV-00424,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,5153.11,5153.11
+INV-00425-L01,INV-00425,1,6600,Professional Services,Corporate,Professional Services service,1,2062.16,2062.16
+INV-00425-L02,INV-00425,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1059.58,1059.58
+INV-00425-L03,INV-00425,3,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1320.26,1320.26
+INV-00426-L01,INV-00426,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,4941.59,4941.59
+INV-00426-L02,INV-00426,2,6600,Professional Services,Corporate,Professional Services service,1,3588.91,3588.91
+INV-00426-L03,INV-00426,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,8257.50,8257.50
+INV-00427-L01,INV-00427,1,6600,Professional Services,Corporate,Professional Services service,1,13015.00,13015.00
+INV-00428-L01,INV-00428,1,6600,Professional Services,Corporate,Professional Services service,1,1738.51,1738.51
+INV-00428-L02,INV-00428,2,6200,Software and SaaS,Technology,Software and SaaS service,1,6206.49,6206.49
+INV-00429-L01,INV-00429,1,6600,Professional Services,Corporate,Professional Services service,1,8110.00,8110.00
+INV-00430-L01,INV-00430,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,7100.00,7100.00
+INV-00431-L01,INV-00431,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,13205.00,13205.00
+INV-00432-L01,INV-00432,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6042.94,6042.94
+INV-00432-L02,INV-00432,2,6200,Software and SaaS,Technology,Software and SaaS service,1,10033.06,10033.06
+INV-00433-L01,INV-00433,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,9997.05,9997.05
+INV-00433-L02,INV-00433,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6173.95,6173.95
+INV-00434-L01,INV-00434,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,7985.00,7985.00
+INV-00435-L01,INV-00435,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,10841.28,10841.28
+INV-00435-L02,INV-00435,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,2524.91,2524.91
+INV-00435-L03,INV-00435,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,4301.81,4301.81
+INV-00436-L01,INV-00436,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1320.12,1320.12
+INV-00436-L02,INV-00436,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1994.88,1994.88
+INV-00437-L01,INV-00437,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,5159.04,5159.04
+INV-00437-L02,INV-00437,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,5674.96,5674.96
+INV-00438-L01,INV-00438,1,6200,Software and SaaS,Technology,Software and SaaS service,1,3522.18,3522.18
+INV-00438-L02,INV-00438,2,6600,Professional Services,Corporate,Professional Services service,1,12684.82,12684.82
+INV-00439-L01,INV-00439,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,7090.94,7090.94
+INV-00439-L02,INV-00439,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,10685.06,10685.06
+INV-00440-L01,INV-00440,1,6200,Software and SaaS,Technology,Software and SaaS service,1,2817.00,2817.00
+INV-00441-L01,INV-00441,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,634.90,634.90
+INV-00441-L02,INV-00441,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,379.51,379.51
+INV-00441-L03,INV-00441,3,6600,Professional Services,Corporate,Professional Services service,1,1126.59,1126.59
+INV-00442-L01,INV-00442,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,5274.00,5274.00
+INV-00443-L01,INV-00443,1,6200,Software and SaaS,Technology,Software and SaaS service,1,4784.11,4784.11
+INV-00443-L02,INV-00443,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,9166.89,9166.89
+INV-00444-L01,INV-00444,1,6600,Professional Services,Corporate,Professional Services service,1,10677.00,10677.00
+INV-00445-L01,INV-00445,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,7306.00,7306.00
+INV-00446-L01,INV-00446,1,6200,Software and SaaS,Technology,Software and SaaS service,1,483.69,483.69
+INV-00446-L02,INV-00446,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1112.31,1112.31
+INV-00447-L01,INV-00447,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3748.43,3748.43
+INV-00447-L02,INV-00447,2,6200,Software and SaaS,Technology,Software and SaaS service,1,2508.85,2508.85
+INV-00447-L03,INV-00447,3,6200,Software and SaaS,Technology,Software and SaaS service,1,1380.72,1380.72
+INV-00448-L01,INV-00448,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,6184.95,6184.95
+INV-00448-L02,INV-00448,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1991.75,1991.75
+INV-00448-L03,INV-00448,3,6200,Software and SaaS,Technology,Software and SaaS service,1,4980.30,4980.30
+INV-00449-L01,INV-00449,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3497.86,3497.86
+INV-00449-L02,INV-00449,2,6600,Professional Services,Corporate,Professional Services service,1,1640.57,1640.57
+INV-00449-L03,INV-00449,3,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3186.57,3186.57
+INV-00450-L01,INV-00450,1,6200,Software and SaaS,Technology,Software and SaaS service,1,2928.00,2928.00
+INV-00451-L01,INV-00451,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,12841.00,12841.00
+INV-00452-L01,INV-00452,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1245.71,1245.71
+INV-00452-L02,INV-00452,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1023.39,1023.39
+INV-00452-L03,INV-00452,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,613.90,613.90
+INV-00453-L01,INV-00453,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,10331.68,10331.68
+INV-00453-L02,INV-00453,2,6600,Professional Services,Corporate,Professional Services service,1,6631.32,6631.32
+INV-00454-L01,INV-00454,1,6600,Professional Services,Corporate,Professional Services service,1,1396.77,1396.77
+INV-00454-L02,INV-00454,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,832.22,832.22
+INV-00454-L03,INV-00454,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1685.01,1685.01
+INV-00455-L01,INV-00455,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1557.43,1557.43
+INV-00455-L02,INV-00455,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4188.57,4188.57
+INV-00456-L01,INV-00456,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2429.93,2429.93
+INV-00456-L02,INV-00456,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,823.08,823.08
+INV-00456-L03,INV-00456,3,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1361.99,1361.99
+INV-00457-L01,INV-00457,1,6600,Professional Services,Corporate,Professional Services service,1,3409.00,3409.00
+INV-00458-L01,INV-00458,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,6655.95,6655.95
+INV-00458-L02,INV-00458,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,6962.05,6962.05
+INV-00459-L01,INV-00459,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,732.85,732.85
+INV-00459-L02,INV-00459,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,633.40,633.40
+INV-00459-L03,INV-00459,3,6200,Software and SaaS,Technology,Software and SaaS service,1,1340.75,1340.75
+INV-00460-L01,INV-00460,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,6525.44,6525.44
+INV-00460-L02,INV-00460,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2528.38,2528.38
+INV-00460-L03,INV-00460,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,7000.18,7000.18
+INV-00461-L01,INV-00461,1,6200,Software and SaaS,Technology,Software and SaaS service,1,4529.75,4529.75
+INV-00461-L02,INV-00461,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,3633.25,3633.25
+INV-00462-L01,INV-00462,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,7715.76,7715.76
+INV-00462-L02,INV-00462,2,6600,Professional Services,Corporate,Professional Services service,1,8505.24,8505.24
+INV-00463-L01,INV-00463,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,9798.00,9798.00
+INV-00464-L01,INV-00464,1,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,14816.00,14816.00
+INV-00465-L01,INV-00465,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1868.00,1868.00
+INV-00465-L02,INV-00465,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1954.14,1954.14
+INV-00465-L03,INV-00465,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1276.86,1276.86
+INV-00466-L01,INV-00466,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,3800.69,3800.69
+INV-00466-L02,INV-00466,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2236.31,2236.31
+INV-00467-L01,INV-00467,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,5370.41,5370.41
+INV-00467-L02,INV-00467,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,863.06,863.06
+INV-00467-L03,INV-00467,3,6600,Professional Services,Corporate,Professional Services service,1,2500.53,2500.53
+INV-00468-L01,INV-00468,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,3884.19,3884.19
+INV-00468-L02,INV-00468,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,1891.66,1891.66
+INV-00468-L03,INV-00468,3,6200,Software and SaaS,Technology,Software and SaaS service,1,1636.15,1636.15
+INV-00469-L01,INV-00469,1,6200,Software and SaaS,Technology,Software and SaaS service,1,10136.35,10136.35
+INV-00469-L02,INV-00469,2,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,1280.11,1280.11
+INV-00469-L03,INV-00469,3,6400,Payroll and Contractors,People,Payroll and Contractors service,1,4558.54,4558.54
+INV-00470-L01,INV-00470,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,2439.21,2439.21
+INV-00470-L02,INV-00470,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,7589.79,7589.79
+INV-00471-L01,INV-00471,1,6600,Professional Services,Corporate,Professional Services service,1,16058.00,16058.00
+INV-00472-L01,INV-00472,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,1251.00,1251.00
+INV-00473-L01,INV-00473,1,6600,Professional Services,Corporate,Professional Services service,1,821.17,821.17
+INV-00473-L02,INV-00473,2,6200,Software and SaaS,Technology,Software and SaaS service,1,319.30,319.30
+INV-00473-L03,INV-00473,3,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,308.53,308.53
+INV-00474-L01,INV-00474,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,14224.00,14224.00
+INV-00475-L01,INV-00475,1,6600,Professional Services,Corporate,Professional Services service,1,8996.91,8996.91
+INV-00475-L02,INV-00475,2,6400,Payroll and Contractors,People,Payroll and Contractors service,1,7623.09,7623.09
+INV-00476-L01,INV-00476,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,6498.00,6498.00
+INV-00477-L01,INV-00477,1,6300,Cloud Infrastructure,Technology,Cloud Infrastructure service,1,691.97,691.97
+INV-00477-L02,INV-00477,2,6500,Logistics and Fulfilment,Operations,Logistics and Fulfilment service,1,583.03,583.03
+INV-00478-L01,INV-00478,1,6600,Professional Services,Corporate,Professional Services service,1,7886.00,7886.00
+INV-00479-L01,INV-00479,1,6400,Payroll and Contractors,People,Payroll and Contractors service,1,2453.18,2453.18
+INV-00479-L02,INV-00479,2,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,1747.82,1747.82
+INV-00480-L01,INV-00480,1,6100,Marketing and Advertising,Marketing,Marketing and Advertising service,1,11647.00,11647.00

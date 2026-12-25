@@ -1,0 +1,928 @@
+﻿journal_entry_id,journal_date,period,source_system,source_document_id,description,status,currency
+JE-SALES-202601,2026-01-31,2026-01,synthetic_commerce_scenario,COMMERCE-2026-01,Synthetic monthly commerce revenue summary for 2026-01,posted,USD
+JE-COGS-202601,2026-01-31,2026-01,synthetic_commerce_scenario,COGS-2026-01,Synthetic monthly cost of goods sold for 2026-01,posted,USD
+JE-FEES-202601,2026-01-31,2026-01,synthetic_commerce_scenario,FEES-2026-01,Synthetic payment processing fees for 2026-01,posted,USD
+JE-SETTLEMENT-202601,2026-01-31,2026-01,synthetic_merchant_settlement,SETTLEMENT-2026-01,Synthetic merchant settlement to operating cash for 2026-01,posted,USD
+JE-SALES-202602,2026-02-28,2026-02,synthetic_commerce_scenario,COMMERCE-2026-02,Synthetic monthly commerce revenue summary for 2026-02,posted,USD
+JE-COGS-202602,2026-02-28,2026-02,synthetic_commerce_scenario,COGS-2026-02,Synthetic monthly cost of goods sold for 2026-02,posted,USD
+JE-FEES-202602,2026-02-28,2026-02,synthetic_commerce_scenario,FEES-2026-02,Synthetic payment processing fees for 2026-02,posted,USD
+JE-SETTLEMENT-202602,2026-02-28,2026-02,synthetic_merchant_settlement,SETTLEMENT-2026-02,Synthetic merchant settlement to operating cash for 2026-02,posted,USD
+JE-SALES-202603,2026-03-31,2026-03,synthetic_commerce_scenario,COMMERCE-2026-03,Synthetic monthly commerce revenue summary for 2026-03,posted,USD
+JE-COGS-202603,2026-03-31,2026-03,synthetic_commerce_scenario,COGS-2026-03,Synthetic monthly cost of goods sold for 2026-03,posted,USD
+JE-FEES-202603,2026-03-31,2026-03,synthetic_commerce_scenario,FEES-2026-03,Synthetic payment processing fees for 2026-03,posted,USD
+JE-SETTLEMENT-202603,2026-03-31,2026-03,synthetic_merchant_settlement,SETTLEMENT-2026-03,Synthetic merchant settlement to operating cash for 2026-03,posted,USD
+JE-SALES-202604,2026-04-30,2026-04,synthetic_commerce_scenario,COMMERCE-2026-04,Synthetic monthly commerce revenue summary for 2026-04,posted,USD
+JE-COGS-202604,2026-04-30,2026-04,synthetic_commerce_scenario,COGS-2026-04,Synthetic monthly cost of goods sold for 2026-04,posted,USD
+JE-FEES-202604,2026-04-30,2026-04,synthetic_commerce_scenario,FEES-2026-04,Synthetic payment processing fees for 2026-04,posted,USD
+JE-SETTLEMENT-202604,2026-04-30,2026-04,synthetic_merchant_settlement,SETTLEMENT-2026-04,Synthetic merchant settlement to operating cash for 2026-04,posted,USD
+JE-SALES-202605,2026-05-31,2026-05,synthetic_commerce_scenario,COMMERCE-2026-05,Synthetic monthly commerce revenue summary for 2026-05,posted,USD
+JE-COGS-202605,2026-05-31,2026-05,synthetic_commerce_scenario,COGS-2026-05,Synthetic monthly cost of goods sold for 2026-05,posted,USD
+JE-FEES-202605,2026-05-31,2026-05,synthetic_commerce_scenario,FEES-2026-05,Synthetic payment processing fees for 2026-05,posted,USD
+JE-SETTLEMENT-202605,2026-05-31,2026-05,synthetic_merchant_settlement,SETTLEMENT-2026-05,Synthetic merchant settlement to operating cash for 2026-05,posted,USD
+JE-SALES-202606,2026-06-30,2026-06,synthetic_commerce_scenario,COMMERCE-2026-06,Synthetic monthly commerce revenue summary for 2026-06,posted,USD
+JE-COGS-202606,2026-06-30,2026-06,synthetic_commerce_scenario,COGS-2026-06,Synthetic monthly cost of goods sold for 2026-06,posted,USD
+JE-FEES-202606,2026-06-30,2026-06,synthetic_commerce_scenario,FEES-2026-06,Synthetic payment processing fees for 2026-06,posted,USD
+JE-SETTLEMENT-202606,2026-06-30,2026-06,synthetic_merchant_settlement,SETTLEMENT-2026-06,Synthetic merchant settlement to operating cash for 2026-06,posted,USD
+JE-SALES-202607,2026-07-31,2026-07,synthetic_commerce_scenario,COMMERCE-2026-07,Synthetic monthly commerce revenue summary for 2026-07,posted,USD
+JE-COGS-202607,2026-07-31,2026-07,synthetic_commerce_scenario,COGS-2026-07,Synthetic monthly cost of goods sold for 2026-07,posted,USD
+JE-FEES-202607,2026-07-31,2026-07,synthetic_commerce_scenario,FEES-2026-07,Synthetic payment processing fees for 2026-07,posted,USD
+JE-SETTLEMENT-202607,2026-07-31,2026-07,synthetic_merchant_settlement,SETTLEMENT-2026-07,Synthetic merchant settlement to operating cash for 2026-07,posted,USD
+JE-SALES-202608,2026-08-31,2026-08,synthetic_commerce_scenario,COMMERCE-2026-08,Synthetic monthly commerce revenue summary for 2026-08,posted,USD
+JE-COGS-202608,2026-08-31,2026-08,synthetic_commerce_scenario,COGS-2026-08,Synthetic monthly cost of goods sold for 2026-08,posted,USD
+JE-FEES-202608,2026-08-31,2026-08,synthetic_commerce_scenario,FEES-2026-08,Synthetic payment processing fees for 2026-08,posted,USD
+JE-SETTLEMENT-202608,2026-08-31,2026-08,synthetic_merchant_settlement,SETTLEMENT-2026-08,Synthetic merchant settlement to operating cash for 2026-08,posted,USD
+JE-SALES-202609,2026-09-30,2026-09,synthetic_commerce_scenario,COMMERCE-2026-09,Synthetic monthly commerce revenue summary for 2026-09,posted,USD
+JE-COGS-202609,2026-09-30,2026-09,synthetic_commerce_scenario,COGS-2026-09,Synthetic monthly cost of goods sold for 2026-09,posted,USD
+JE-FEES-202609,2026-09-30,2026-09,synthetic_commerce_scenario,FEES-2026-09,Synthetic payment processing fees for 2026-09,posted,USD
+JE-SETTLEMENT-202609,2026-09-30,2026-09,synthetic_merchant_settlement,SETTLEMENT-2026-09,Synthetic merchant settlement to operating cash for 2026-09,posted,USD
+JE-SALES-202610,2026-10-31,2026-10,synthetic_commerce_scenario,COMMERCE-2026-10,Synthetic monthly commerce revenue summary for 2026-10,posted,USD
+JE-COGS-202610,2026-10-31,2026-10,synthetic_commerce_scenario,COGS-2026-10,Synthetic monthly cost of goods sold for 2026-10,posted,USD
+JE-FEES-202610,2026-10-31,2026-10,synthetic_commerce_scenario,FEES-2026-10,Synthetic payment processing fees for 2026-10,posted,USD
+JE-SETTLEMENT-202610,2026-10-31,2026-10,synthetic_merchant_settlement,SETTLEMENT-2026-10,Synthetic merchant settlement to operating cash for 2026-10,posted,USD
+JE-SALES-202611,2026-11-30,2026-11,synthetic_commerce_scenario,COMMERCE-2026-11,Synthetic monthly commerce revenue summary for 2026-11,posted,USD
+JE-COGS-202611,2026-11-30,2026-11,synthetic_commerce_scenario,COGS-2026-11,Synthetic monthly cost of goods sold for 2026-11,posted,USD
+JE-FEES-202611,2026-11-30,2026-11,synthetic_commerce_scenario,FEES-2026-11,Synthetic payment processing fees for 2026-11,posted,USD
+JE-SETTLEMENT-202611,2026-11-30,2026-11,synthetic_merchant_settlement,SETTLEMENT-2026-11,Synthetic merchant settlement to operating cash for 2026-11,posted,USD
+JE-SALES-202612,2026-12-31,2026-12,synthetic_commerce_scenario,COMMERCE-2026-12,Synthetic monthly commerce revenue summary for 2026-12,posted,USD
+JE-COGS-202612,2026-12-31,2026-12,synthetic_commerce_scenario,COGS-2026-12,Synthetic monthly cost of goods sold for 2026-12,posted,USD
+JE-FEES-202612,2026-12-31,2026-12,synthetic_commerce_scenario,FEES-2026-12,Synthetic payment processing fees for 2026-12,posted,USD
+JE-SETTLEMENT-202612,2026-12-31,2026-12,synthetic_merchant_settlement,SETTLEMENT-2026-12,Synthetic merchant settlement to operating cash for 2026-12,posted,USD
+JE-AP-00001,2026-01-23,2026-01,synthetic_accounts_payable,INV-00001,Vendor invoice INV-00001,posted,USD
+JE-PAY-00001,2026-02-19,2026-02,synthetic_accounts_payable,PAY-00001,Payment against vendor invoice INV-00001,posted,USD
+JE-AP-00002,2026-01-25,2026-01,synthetic_accounts_payable,INV-00002,Vendor invoice INV-00002,posted,USD
+JE-PAY-00002,2026-02-02,2026-02,synthetic_accounts_payable,PAY-00002,Payment against vendor invoice INV-00002,posted,USD
+JE-AP-00003,2026-01-20,2026-01,synthetic_accounts_payable,INV-00003,Vendor invoice INV-00003,posted,USD
+JE-PAY-00003,2026-02-08,2026-02,synthetic_accounts_payable,PAY-00003,Payment against vendor invoice INV-00003,posted,USD
+JE-AP-00004,2026-01-06,2026-01,synthetic_accounts_payable,INV-00004,Vendor invoice INV-00004,posted,USD
+JE-PAY-00004,2026-01-11,2026-01,synthetic_accounts_payable,PAY-00004,Payment against vendor invoice INV-00004,posted,USD
+JE-AP-00005,2026-01-03,2026-01,synthetic_accounts_payable,INV-00005,Vendor invoice INV-00005,posted,USD
+JE-AP-00006,2026-01-29,2026-01,synthetic_accounts_payable,INV-00006,Vendor invoice INV-00006,posted,USD
+JE-AP-00007,2026-01-04,2026-01,synthetic_accounts_payable,INV-00007,Vendor invoice INV-00007,posted,USD
+JE-PAY-00005,2026-01-04,2026-01,synthetic_accounts_payable,PAY-00005,Payment against vendor invoice INV-00007,posted,USD
+JE-AP-00008,2026-01-29,2026-01,synthetic_accounts_payable,INV-00008,Vendor invoice INV-00008,posted,USD
+JE-PAY-00006,2026-02-18,2026-02,synthetic_accounts_payable,PAY-00006,Payment against vendor invoice INV-00008,posted,USD
+JE-AP-00009,2026-01-05,2026-01,synthetic_accounts_payable,INV-00009,Vendor invoice INV-00009,posted,USD
+JE-PAY-00007,2026-01-25,2026-01,synthetic_accounts_payable,PAY-00007,Payment against vendor invoice INV-00009,posted,USD
+JE-AP-00010,2026-01-03,2026-01,synthetic_accounts_payable,INV-00010,Vendor invoice INV-00010,posted,USD
+JE-PAY-00008,2026-01-21,2026-01,synthetic_accounts_payable,PAY-00008,Payment against vendor invoice INV-00010,posted,USD
+JE-AP-00011,2026-01-24,2026-01,synthetic_accounts_payable,INV-00011,Vendor invoice INV-00011,posted,USD
+JE-PAY-00009,2026-01-31,2026-01,synthetic_accounts_payable,PAY-00009,Payment against vendor invoice INV-00011,posted,USD
+JE-AP-00012,2026-01-15,2026-01,synthetic_accounts_payable,INV-00012,Vendor invoice INV-00012,posted,USD
+JE-PAY-00010,2026-02-07,2026-02,synthetic_accounts_payable,PAY-00010,Payment against vendor invoice INV-00012,posted,USD
+JE-AP-00013,2026-01-10,2026-01,synthetic_accounts_payable,INV-00013,Vendor invoice INV-00013,posted,USD
+JE-AP-00014,2026-01-19,2026-01,synthetic_accounts_payable,INV-00014,Vendor invoice INV-00014,posted,USD
+JE-PAY-00011,2026-02-08,2026-02,synthetic_accounts_payable,PAY-00011,Payment against vendor invoice INV-00014,posted,USD
+JE-AP-00015,2026-01-20,2026-01,synthetic_accounts_payable,INV-00015,Vendor invoice INV-00015,posted,USD
+JE-PAY-00012,2026-02-15,2026-02,synthetic_accounts_payable,PAY-00012,Payment against vendor invoice INV-00015,posted,USD
+JE-AP-00016,2026-01-08,2026-01,synthetic_accounts_payable,INV-00016,Vendor invoice INV-00016,posted,USD
+JE-AP-00017,2026-01-03,2026-01,synthetic_accounts_payable,INV-00017,Vendor invoice INV-00017,posted,USD
+JE-PAY-00013,2026-02-08,2026-02,synthetic_accounts_payable,PAY-00013,Payment against vendor invoice INV-00017,posted,USD
+JE-AP-00018,2026-01-06,2026-01,synthetic_accounts_payable,INV-00018,Vendor invoice INV-00018,posted,USD
+JE-AP-00019,2026-01-20,2026-01,synthetic_accounts_payable,INV-00019,Vendor invoice INV-00019,posted,USD
+JE-AP-00020,2026-01-01,2026-01,synthetic_accounts_payable,INV-00020,Vendor invoice INV-00020,posted,USD
+JE-PAY-00014,2026-01-06,2026-01,synthetic_accounts_payable,PAY-00014,Payment against vendor invoice INV-00020,posted,USD
+JE-AP-00021,2026-01-30,2026-01,synthetic_accounts_payable,INV-00021,Vendor invoice INV-00021,posted,USD
+JE-AP-00022,2026-01-26,2026-01,synthetic_accounts_payable,INV-00022,Vendor invoice INV-00022,posted,USD
+JE-PAY-00015,2026-02-06,2026-02,synthetic_accounts_payable,PAY-00015,Payment against vendor invoice INV-00022,posted,USD
+JE-AP-00023,2026-01-17,2026-01,synthetic_accounts_payable,INV-00023,Vendor invoice INV-00023,posted,USD
+JE-AP-00024,2026-01-23,2026-01,synthetic_accounts_payable,INV-00024,Vendor invoice INV-00024,posted,USD
+JE-AP-00025,2026-01-20,2026-01,synthetic_accounts_payable,INV-00025,Vendor invoice INV-00025,posted,USD
+JE-PAY-00016,2026-02-13,2026-02,synthetic_accounts_payable,PAY-00016,Payment against vendor invoice INV-00025,posted,USD
+JE-AP-00026,2026-01-16,2026-01,synthetic_accounts_payable,INV-00026,Vendor invoice INV-00026,posted,USD
+JE-PAY-00017,2026-01-24,2026-01,synthetic_accounts_payable,PAY-00017,Payment against vendor invoice INV-00026,posted,USD
+JE-AP-00027,2026-01-31,2026-01,synthetic_accounts_payable,INV-00027,Vendor invoice INV-00027,posted,USD
+JE-AP-00028,2026-01-22,2026-01,synthetic_accounts_payable,INV-00028,Vendor invoice INV-00028,posted,USD
+JE-PAY-00018,2026-02-02,2026-02,synthetic_accounts_payable,PAY-00018,Payment against vendor invoice INV-00028,posted,USD
+JE-AP-00029,2026-01-23,2026-01,synthetic_accounts_payable,INV-00029,Vendor invoice INV-00029,posted,USD
+JE-AP-00030,2026-01-01,2026-01,synthetic_accounts_payable,INV-00030,Vendor invoice INV-00030,posted,USD
+JE-PAY-00019,2026-01-17,2026-01,synthetic_accounts_payable,PAY-00019,Payment against vendor invoice INV-00030,posted,USD
+JE-AP-00031,2026-01-04,2026-01,synthetic_accounts_payable,INV-00031,Vendor invoice INV-00031,posted,USD
+JE-PAY-00020,2026-01-04,2026-01,synthetic_accounts_payable,PAY-00020,Payment against vendor invoice INV-00031,posted,USD
+JE-AP-00032,2026-01-18,2026-01,synthetic_accounts_payable,INV-00032,Vendor invoice INV-00032,posted,USD
+JE-PAY-00021,2026-02-04,2026-02,synthetic_accounts_payable,PAY-00021,Payment against vendor invoice INV-00032,posted,USD
+JE-AP-00033,2026-01-20,2026-01,synthetic_accounts_payable,INV-00033,Vendor invoice INV-00033,posted,USD
+JE-PAY-00022,2026-01-24,2026-01,synthetic_accounts_payable,PAY-00022,Payment against vendor invoice INV-00033,posted,USD
+JE-AP-00034,2026-01-21,2026-01,synthetic_accounts_payable,INV-00034,Vendor invoice INV-00034,posted,USD
+JE-PAY-00023,2026-02-24,2026-02,synthetic_accounts_payable,PAY-00023,Payment against vendor invoice INV-00034,posted,USD
+JE-AP-00035,2026-01-15,2026-01,synthetic_accounts_payable,INV-00035,Vendor invoice INV-00035,posted,USD
+JE-PAY-00024,2026-01-21,2026-01,synthetic_accounts_payable,PAY-00024,Payment against vendor invoice INV-00035,posted,USD
+JE-AP-00036,2026-01-15,2026-01,synthetic_accounts_payable,INV-00036,Vendor invoice INV-00036,posted,USD
+JE-PAY-00025,2026-02-17,2026-02,synthetic_accounts_payable,PAY-00025,Payment against vendor invoice INV-00036,posted,USD
+JE-AP-00037,2026-01-17,2026-01,synthetic_accounts_payable,INV-00037,Vendor invoice INV-00037,posted,USD
+JE-PAY-00026,2026-02-08,2026-02,synthetic_accounts_payable,PAY-00026,Payment against vendor invoice INV-00037,posted,USD
+JE-AP-00038,2026-01-22,2026-01,synthetic_accounts_payable,INV-00038,Vendor invoice INV-00038,posted,USD
+JE-PAY-00027,2026-01-28,2026-01,synthetic_accounts_payable,PAY-00027,Payment against vendor invoice INV-00038,posted,USD
+JE-AP-00039,2026-01-27,2026-01,synthetic_accounts_payable,INV-00039,Vendor invoice INV-00039,posted,USD
+JE-AP-00040,2026-01-23,2026-01,synthetic_accounts_payable,INV-00040,Vendor invoice INV-00040,posted,USD
+JE-PAY-00028,2026-03-22,2026-03,synthetic_accounts_payable,PAY-00028,Payment against vendor invoice INV-00040,posted,USD
+JE-AP-00041,2026-02-05,2026-02,synthetic_accounts_payable,INV-00041,Vendor invoice INV-00041,posted,USD
+JE-PAY-00029,2026-02-28,2026-02,synthetic_accounts_payable,PAY-00029,Payment against vendor invoice INV-00041,posted,USD
+JE-AP-00042,2026-02-08,2026-02,synthetic_accounts_payable,INV-00042,Vendor invoice INV-00042,posted,USD
+JE-PAY-00030,2026-04-19,2026-04,synthetic_accounts_payable,PAY-00030,Payment against vendor invoice INV-00042,posted,USD
+JE-AP-00043,2026-02-13,2026-02,synthetic_accounts_payable,INV-00043,Vendor invoice INV-00043,posted,USD
+JE-PAY-00031,2026-03-26,2026-03,synthetic_accounts_payable,PAY-00031,Payment against vendor invoice INV-00043,posted,USD
+JE-AP-00044,2026-02-01,2026-02,synthetic_accounts_payable,INV-00044,Vendor invoice INV-00044,posted,USD
+JE-PAY-00032,2026-02-28,2026-02,synthetic_accounts_payable,PAY-00032,Payment against vendor invoice INV-00044,posted,USD
+JE-AP-00045,2026-02-22,2026-02,synthetic_accounts_payable,INV-00045,Vendor invoice INV-00045,posted,USD
+JE-AP-00046,2026-02-14,2026-02,synthetic_accounts_payable,INV-00046,Vendor invoice INV-00046,posted,USD
+JE-PAY-00033,2026-04-06,2026-04,synthetic_accounts_payable,PAY-00033,Payment against vendor invoice INV-00046,posted,USD
+JE-AP-00047,2026-02-01,2026-02,synthetic_accounts_payable,INV-00047,Vendor invoice INV-00047,posted,USD
+JE-PAY-00034,2026-02-25,2026-02,synthetic_accounts_payable,PAY-00034,Payment against vendor invoice INV-00047,posted,USD
+JE-AP-00048,2026-02-18,2026-02,synthetic_accounts_payable,INV-00048,Vendor invoice INV-00048,posted,USD
+JE-AP-00049,2026-02-12,2026-02,synthetic_accounts_payable,INV-00049,Vendor invoice INV-00049,posted,USD
+JE-PAY-00035,2026-03-04,2026-03,synthetic_accounts_payable,PAY-00035,Payment against vendor invoice INV-00049,posted,USD
+JE-AP-00050,2026-02-03,2026-02,synthetic_accounts_payable,INV-00050,Vendor invoice INV-00050,posted,USD
+JE-PAY-00036,2026-03-10,2026-03,synthetic_accounts_payable,PAY-00036,Payment against vendor invoice INV-00050,posted,USD
+JE-AP-00051,2026-02-15,2026-02,synthetic_accounts_payable,INV-00051,Vendor invoice INV-00051,posted,USD
+JE-PAY-00037,2026-02-28,2026-02,synthetic_accounts_payable,PAY-00037,Payment against vendor invoice INV-00051,posted,USD
+JE-AP-00052,2026-02-18,2026-02,synthetic_accounts_payable,INV-00052,Vendor invoice INV-00052,posted,USD
+JE-PAY-00038,2026-03-12,2026-03,synthetic_accounts_payable,PAY-00038,Payment against vendor invoice INV-00052,posted,USD
+JE-AP-00053,2026-02-26,2026-02,synthetic_accounts_payable,INV-00053,Vendor invoice INV-00053,posted,USD
+JE-PAY-00039,2026-03-13,2026-03,synthetic_accounts_payable,PAY-00039,Payment against vendor invoice INV-00053,posted,USD
+JE-AP-00054,2026-02-02,2026-02,synthetic_accounts_payable,INV-00054,Vendor invoice INV-00054,posted,USD
+JE-PAY-00040,2026-03-18,2026-03,synthetic_accounts_payable,PAY-00040,Payment against vendor invoice INV-00054,posted,USD
+JE-AP-00055,2026-02-28,2026-02,synthetic_accounts_payable,INV-00055,Vendor invoice INV-00055,posted,USD
+JE-PAY-00041,2026-04-19,2026-04,synthetic_accounts_payable,PAY-00041,Payment against vendor invoice INV-00055,posted,USD
+JE-AP-00056,2026-02-04,2026-02,synthetic_accounts_payable,INV-00056,Vendor invoice INV-00056,posted,USD
+JE-PAY-00042,2026-02-05,2026-02,synthetic_accounts_payable,PAY-00042,Payment against vendor invoice INV-00056,posted,USD
+JE-AP-00057,2026-02-18,2026-02,synthetic_accounts_payable,INV-00057,Vendor invoice INV-00057,posted,USD
+JE-PAY-00043,2026-03-29,2026-03,synthetic_accounts_payable,PAY-00043,Payment against vendor invoice INV-00057,posted,USD
+JE-AP-00058,2026-02-07,2026-02,synthetic_accounts_payable,INV-00058,Vendor invoice INV-00058,posted,USD
+JE-PAY-00044,2026-02-23,2026-02,synthetic_accounts_payable,PAY-00044,Payment against vendor invoice INV-00058,posted,USD
+JE-AP-00059,2026-02-28,2026-02,synthetic_accounts_payable,INV-00059,Vendor invoice INV-00059,posted,USD
+JE-PAY-00045,2026-03-14,2026-03,synthetic_accounts_payable,PAY-00045,Payment against vendor invoice INV-00059,posted,USD
+JE-AP-00060,2026-02-01,2026-02,synthetic_accounts_payable,INV-00060,Vendor invoice INV-00060,posted,USD
+JE-PAY-00046,2026-03-10,2026-03,synthetic_accounts_payable,PAY-00046,Payment against vendor invoice INV-00060,posted,USD
+JE-AP-00061,2026-02-03,2026-02,synthetic_accounts_payable,INV-00061,Vendor invoice INV-00061,posted,USD
+JE-PAY-00047,2026-02-14,2026-02,synthetic_accounts_payable,PAY-00047,Payment against vendor invoice INV-00061,posted,USD
+JE-AP-00062,2026-02-03,2026-02,synthetic_accounts_payable,INV-00062,Vendor invoice INV-00062,posted,USD
+JE-PAY-00048,2026-02-22,2026-02,synthetic_accounts_payable,PAY-00048,Payment against vendor invoice INV-00062,posted,USD
+JE-AP-00063,2026-02-25,2026-02,synthetic_accounts_payable,INV-00063,Vendor invoice INV-00063,posted,USD
+JE-PAY-00049,2026-03-18,2026-03,synthetic_accounts_payable,PAY-00049,Payment against vendor invoice INV-00063,posted,USD
+JE-AP-00064,2026-02-11,2026-02,synthetic_accounts_payable,INV-00064,Vendor invoice INV-00064,posted,USD
+JE-PAY-00050,2026-03-01,2026-03,synthetic_accounts_payable,PAY-00050,Payment against vendor invoice INV-00064,posted,USD
+JE-AP-00065,2026-02-09,2026-02,synthetic_accounts_payable,INV-00065,Vendor invoice INV-00065,posted,USD
+JE-PAY-00051,2026-03-01,2026-03,synthetic_accounts_payable,PAY-00051,Payment against vendor invoice INV-00065,posted,USD
+JE-AP-00066,2026-02-04,2026-02,synthetic_accounts_payable,INV-00066,Vendor invoice INV-00066,posted,USD
+JE-PAY-00052,2026-02-18,2026-02,synthetic_accounts_payable,PAY-00052,Payment against vendor invoice INV-00066,posted,USD
+JE-AP-00067,2026-02-01,2026-02,synthetic_accounts_payable,INV-00067,Vendor invoice INV-00067,posted,USD
+JE-PAY-00053,2026-02-27,2026-02,synthetic_accounts_payable,PAY-00053,Payment against vendor invoice INV-00067,posted,USD
+JE-AP-00068,2026-02-23,2026-02,synthetic_accounts_payable,INV-00068,Vendor invoice INV-00068,posted,USD
+JE-AP-00069,2026-02-12,2026-02,synthetic_accounts_payable,INV-00069,Vendor invoice INV-00069,posted,USD
+JE-PAY-00054,2026-03-13,2026-03,synthetic_accounts_payable,PAY-00054,Payment against vendor invoice INV-00069,posted,USD
+JE-AP-00070,2026-02-23,2026-02,synthetic_accounts_payable,INV-00070,Vendor invoice INV-00070,posted,USD
+JE-PAY-00055,2026-03-16,2026-03,synthetic_accounts_payable,PAY-00055,Payment against vendor invoice INV-00070,posted,USD
+JE-AP-00071,2026-02-21,2026-02,synthetic_accounts_payable,INV-00071,Vendor invoice INV-00071,posted,USD
+JE-PAY-00056,2026-03-23,2026-03,synthetic_accounts_payable,PAY-00056,Payment against vendor invoice INV-00071,posted,USD
+JE-AP-00072,2026-02-23,2026-02,synthetic_accounts_payable,INV-00072,Vendor invoice INV-00072,posted,USD
+JE-PAY-00057,2026-04-15,2026-04,synthetic_accounts_payable,PAY-00057,Payment against vendor invoice INV-00072,posted,USD
+JE-AP-00073,2026-02-15,2026-02,synthetic_accounts_payable,INV-00073,Vendor invoice INV-00073,posted,USD
+JE-PAY-00058,2026-03-16,2026-03,synthetic_accounts_payable,PAY-00058,Payment against vendor invoice INV-00073,posted,USD
+JE-AP-00074,2026-02-25,2026-02,synthetic_accounts_payable,INV-00074,Vendor invoice INV-00074,posted,USD
+JE-PAY-00059,2026-03-03,2026-03,synthetic_accounts_payable,PAY-00059,Payment against vendor invoice INV-00074,posted,USD
+JE-AP-00075,2026-02-14,2026-02,synthetic_accounts_payable,INV-00075,Vendor invoice INV-00075,posted,USD
+JE-AP-00076,2026-02-11,2026-02,synthetic_accounts_payable,INV-00076,Vendor invoice INV-00076,posted,USD
+JE-AP-00077,2026-02-19,2026-02,synthetic_accounts_payable,INV-00077,Vendor invoice INV-00077,posted,USD
+JE-AP-00078,2026-02-14,2026-02,synthetic_accounts_payable,INV-00078,Vendor invoice INV-00078,posted,USD
+JE-AP-00079,2026-02-04,2026-02,synthetic_accounts_payable,INV-00079,Vendor invoice INV-00079,posted,USD
+JE-PAY-00060,2026-02-04,2026-02,synthetic_accounts_payable,PAY-00060,Payment against vendor invoice INV-00079,posted,USD
+JE-AP-00080,2026-02-09,2026-02,synthetic_accounts_payable,INV-00080,Vendor invoice INV-00080,posted,USD
+JE-PAY-00061,2026-02-28,2026-02,synthetic_accounts_payable,PAY-00061,Payment against vendor invoice INV-00080,posted,USD
+JE-AP-00081,2026-03-26,2026-03,synthetic_accounts_payable,INV-00081,Vendor invoice INV-00081,posted,USD
+JE-PAY-00062,2026-04-26,2026-04,synthetic_accounts_payable,PAY-00062,Payment against vendor invoice INV-00081,posted,USD
+JE-AP-00082,2026-03-09,2026-03,synthetic_accounts_payable,INV-00082,Vendor invoice INV-00082,posted,USD
+JE-PAY-00063,2026-03-14,2026-03,synthetic_accounts_payable,PAY-00063,Payment against vendor invoice INV-00082,posted,USD
+JE-AP-00083,2026-03-06,2026-03,synthetic_accounts_payable,INV-00083,Vendor invoice INV-00083,posted,USD
+JE-PAY-00064,2026-04-05,2026-04,synthetic_accounts_payable,PAY-00064,Payment against vendor invoice INV-00083,posted,USD
+JE-AP-00084,2026-03-03,2026-03,synthetic_accounts_payable,INV-00084,Vendor invoice INV-00084,posted,USD
+JE-PAY-00065,2026-03-29,2026-03,synthetic_accounts_payable,PAY-00065,Payment against vendor invoice INV-00084,posted,USD
+JE-AP-00085,2026-03-28,2026-03,synthetic_accounts_payable,INV-00085,Vendor invoice INV-00085,posted,USD
+JE-AP-00086,2026-03-08,2026-03,synthetic_accounts_payable,INV-00086,Vendor invoice INV-00086,posted,USD
+JE-PAY-00066,2026-03-13,2026-03,synthetic_accounts_payable,PAY-00066,Payment against vendor invoice INV-00086,posted,USD
+JE-AP-00087,2026-03-28,2026-03,synthetic_accounts_payable,INV-00087,Vendor invoice INV-00087,posted,USD
+JE-AP-00088,2026-03-26,2026-03,synthetic_accounts_payable,INV-00088,Vendor invoice INV-00088,posted,USD
+JE-PAY-00067,2026-04-13,2026-04,synthetic_accounts_payable,PAY-00067,Payment against vendor invoice INV-00088,posted,USD
+JE-AP-00089,2026-03-22,2026-03,synthetic_accounts_payable,INV-00089,Vendor invoice INV-00089,posted,USD
+JE-PAY-00068,2026-04-20,2026-04,synthetic_accounts_payable,PAY-00068,Payment against vendor invoice INV-00089,posted,USD
+JE-AP-00090,2026-03-11,2026-03,synthetic_accounts_payable,INV-00090,Vendor invoice INV-00090,posted,USD
+JE-PAY-00069,2026-03-28,2026-03,synthetic_accounts_payable,PAY-00069,Payment against vendor invoice INV-00090,posted,USD
+JE-AP-00091,2026-03-04,2026-03,synthetic_accounts_payable,INV-00091,Vendor invoice INV-00091,posted,USD
+JE-AP-00092,2026-03-25,2026-03,synthetic_accounts_payable,INV-00092,Vendor invoice INV-00092,posted,USD
+JE-PAY-00070,2026-05-01,2026-05,synthetic_accounts_payable,PAY-00070,Payment against vendor invoice INV-00092,posted,USD
+JE-AP-00093,2026-03-09,2026-03,synthetic_accounts_payable,INV-00093,Vendor invoice INV-00093,posted,USD
+JE-PAY-00071,2026-04-08,2026-04,synthetic_accounts_payable,PAY-00071,Payment against vendor invoice INV-00093,posted,USD
+JE-AP-00094,2026-03-18,2026-03,synthetic_accounts_payable,INV-00094,Vendor invoice INV-00094,posted,USD
+JE-PAY-00072,2026-03-19,2026-03,synthetic_accounts_payable,PAY-00072,Payment against vendor invoice INV-00094,posted,USD
+JE-AP-00095,2026-03-29,2026-03,synthetic_accounts_payable,INV-00095,Vendor invoice INV-00095,posted,USD
+JE-PAY-00073,2026-05-25,2026-05,synthetic_accounts_payable,PAY-00073,Payment against vendor invoice INV-00095,posted,USD
+JE-AP-00096,2026-03-24,2026-03,synthetic_accounts_payable,INV-00096,Vendor invoice INV-00096,posted,USD
+JE-PAY-00074,2026-03-31,2026-03,synthetic_accounts_payable,PAY-00074,Payment against vendor invoice INV-00096,posted,USD
+JE-AP-00097,2026-03-04,2026-03,synthetic_accounts_payable,INV-00097,Vendor invoice INV-00097,posted,USD
+JE-PAY-00075,2026-04-11,2026-04,synthetic_accounts_payable,PAY-00075,Payment against vendor invoice INV-00097,posted,USD
+JE-AP-00098,2026-03-09,2026-03,synthetic_accounts_payable,INV-00098,Vendor invoice INV-00098,posted,USD
+JE-PAY-00076,2026-03-10,2026-03,synthetic_accounts_payable,PAY-00076,Payment against vendor invoice INV-00098,posted,USD
+JE-AP-00099,2026-03-07,2026-03,synthetic_accounts_payable,INV-00099,Vendor invoice INV-00099,posted,USD
+JE-PAY-00077,2026-04-16,2026-04,synthetic_accounts_payable,PAY-00077,Payment against vendor invoice INV-00099,posted,USD
+JE-AP-00100,2026-03-20,2026-03,synthetic_accounts_payable,INV-00100,Vendor invoice INV-00100,posted,USD
+JE-PAY-00078,2026-04-06,2026-04,synthetic_accounts_payable,PAY-00078,Payment against vendor invoice INV-00100,posted,USD
+JE-AP-00101,2026-03-07,2026-03,synthetic_accounts_payable,INV-00101,Vendor invoice INV-00101,posted,USD
+JE-PAY-00079,2026-04-04,2026-04,synthetic_accounts_payable,PAY-00079,Payment against vendor invoice INV-00101,posted,USD
+JE-AP-00102,2026-03-19,2026-03,synthetic_accounts_payable,INV-00102,Vendor invoice INV-00102,posted,USD
+JE-PAY-00080,2026-05-12,2026-05,synthetic_accounts_payable,PAY-00080,Payment against vendor invoice INV-00102,posted,USD
+JE-AP-00103,2026-03-14,2026-03,synthetic_accounts_payable,INV-00103,Vendor invoice INV-00103,posted,USD
+JE-PAY-00081,2026-03-18,2026-03,synthetic_accounts_payable,PAY-00081,Payment against vendor invoice INV-00103,posted,USD
+JE-AP-00104,2026-03-29,2026-03,synthetic_accounts_payable,INV-00104,Vendor invoice INV-00104,posted,USD
+JE-PAY-00082,2026-05-18,2026-05,synthetic_accounts_payable,PAY-00082,Payment against vendor invoice INV-00104,posted,USD
+JE-AP-00105,2026-03-26,2026-03,synthetic_accounts_payable,INV-00105,Vendor invoice INV-00105,posted,USD
+JE-PAY-00083,2026-05-05,2026-05,synthetic_accounts_payable,PAY-00083,Payment against vendor invoice INV-00105,posted,USD
+JE-AP-00106,2026-03-06,2026-03,synthetic_accounts_payable,INV-00106,Vendor invoice INV-00106,posted,USD
+JE-PAY-00084,2026-04-03,2026-04,synthetic_accounts_payable,PAY-00084,Payment against vendor invoice INV-00106,posted,USD
+JE-AP-00107,2026-03-21,2026-03,synthetic_accounts_payable,INV-00107,Vendor invoice INV-00107,posted,USD
+JE-PAY-00085,2026-04-17,2026-04,synthetic_accounts_payable,PAY-00085,Payment against vendor invoice INV-00107,posted,USD
+JE-AP-00108,2026-03-24,2026-03,synthetic_accounts_payable,INV-00108,Vendor invoice INV-00108,posted,USD
+JE-PAY-00086,2026-03-30,2026-03,synthetic_accounts_payable,PAY-00086,Payment against vendor invoice INV-00108,posted,USD
+JE-AP-00109,2026-03-16,2026-03,synthetic_accounts_payable,INV-00109,Vendor invoice INV-00109,posted,USD
+JE-PAY-00087,2026-03-22,2026-03,synthetic_accounts_payable,PAY-00087,Payment against vendor invoice INV-00109,posted,USD
+JE-AP-00110,2026-03-08,2026-03,synthetic_accounts_payable,INV-00110,Vendor invoice INV-00110,posted,USD
+JE-PAY-00088,2026-05-15,2026-05,synthetic_accounts_payable,PAY-00088,Payment against vendor invoice INV-00110,posted,USD
+JE-AP-00111,2026-03-05,2026-03,synthetic_accounts_payable,INV-00111,Vendor invoice INV-00111,posted,USD
+JE-PAY-00089,2026-04-25,2026-04,synthetic_accounts_payable,PAY-00089,Payment against vendor invoice INV-00111,posted,USD
+JE-AP-00112,2026-03-25,2026-03,synthetic_accounts_payable,INV-00112,Vendor invoice INV-00112,posted,USD
+JE-PAY-00090,2026-04-18,2026-04,synthetic_accounts_payable,PAY-00090,Payment against vendor invoice INV-00112,posted,USD
+JE-AP-00113,2026-03-10,2026-03,synthetic_accounts_payable,INV-00113,Vendor invoice INV-00113,posted,USD
+JE-PAY-00091,2026-03-28,2026-03,synthetic_accounts_payable,PAY-00091,Payment against vendor invoice INV-00113,posted,USD
+JE-AP-00114,2026-03-21,2026-03,synthetic_accounts_payable,INV-00114,Vendor invoice INV-00114,posted,USD
+JE-PAY-00092,2026-04-12,2026-04,synthetic_accounts_payable,PAY-00092,Payment against vendor invoice INV-00114,posted,USD
+JE-AP-00115,2026-03-02,2026-03,synthetic_accounts_payable,INV-00115,Vendor invoice INV-00115,posted,USD
+JE-PAY-00093,2026-03-27,2026-03,synthetic_accounts_payable,PAY-00093,Payment against vendor invoice INV-00115,posted,USD
+JE-AP-00116,2026-03-12,2026-03,synthetic_accounts_payable,INV-00116,Vendor invoice INV-00116,posted,USD
+JE-PAY-00094,2026-03-22,2026-03,synthetic_accounts_payable,PAY-00094,Payment against vendor invoice INV-00116,posted,USD
+JE-AP-00117,2026-03-04,2026-03,synthetic_accounts_payable,INV-00117,Vendor invoice INV-00117,posted,USD
+JE-PAY-00095,2026-04-30,2026-04,synthetic_accounts_payable,PAY-00095,Payment against vendor invoice INV-00117,posted,USD
+JE-AP-00118,2026-03-20,2026-03,synthetic_accounts_payable,INV-00118,Vendor invoice INV-00118,posted,USD
+JE-PAY-00096,2026-04-21,2026-04,synthetic_accounts_payable,PAY-00096,Payment against vendor invoice INV-00118,posted,USD
+JE-AP-00119,2026-03-12,2026-03,synthetic_accounts_payable,INV-00119,Vendor invoice INV-00119,posted,USD
+JE-AP-00120,2026-03-22,2026-03,synthetic_accounts_payable,INV-00120,Vendor invoice INV-00120,posted,USD
+JE-PAY-00097,2026-03-26,2026-03,synthetic_accounts_payable,PAY-00097,Payment against vendor invoice INV-00120,posted,USD
+JE-AP-00121,2026-04-29,2026-04,synthetic_accounts_payable,INV-00121,Vendor invoice INV-00121,posted,USD
+JE-PAY-00098,2026-05-22,2026-05,synthetic_accounts_payable,PAY-00098,Payment against vendor invoice INV-00121,posted,USD
+JE-AP-00122,2026-04-17,2026-04,synthetic_accounts_payable,INV-00122,Vendor invoice INV-00122,posted,USD
+JE-PAY-00099,2026-05-02,2026-05,synthetic_accounts_payable,PAY-00099,Payment against vendor invoice INV-00122,posted,USD
+JE-AP-00123,2026-04-17,2026-04,synthetic_accounts_payable,INV-00123,Vendor invoice INV-00123,posted,USD
+JE-AP-00124,2026-04-11,2026-04,synthetic_accounts_payable,INV-00124,Vendor invoice INV-00124,posted,USD
+JE-PAY-00100,2026-04-24,2026-04,synthetic_accounts_payable,PAY-00100,Payment against vendor invoice INV-00124,posted,USD
+JE-AP-00125,2026-04-30,2026-04,synthetic_accounts_payable,INV-00125,Vendor invoice INV-00125,posted,USD
+JE-PAY-00101,2026-05-28,2026-05,synthetic_accounts_payable,PAY-00101,Payment against vendor invoice INV-00125,posted,USD
+JE-AP-00126,2026-04-15,2026-04,synthetic_accounts_payable,INV-00126,Vendor invoice INV-00126,posted,USD
+JE-PAY-00102,2026-05-30,2026-05,synthetic_accounts_payable,PAY-00102,Payment against vendor invoice INV-00126,posted,USD
+JE-AP-00127,2026-04-19,2026-04,synthetic_accounts_payable,INV-00127,Vendor invoice INV-00127,posted,USD
+JE-PAY-00103,2026-05-11,2026-05,synthetic_accounts_payable,PAY-00103,Payment against vendor invoice INV-00127,posted,USD
+JE-AP-00128,2026-04-03,2026-04,synthetic_accounts_payable,INV-00128,Vendor invoice INV-00128,posted,USD
+JE-AP-00129,2026-04-21,2026-04,synthetic_accounts_payable,INV-00129,Vendor invoice INV-00129,posted,USD
+JE-PAY-00104,2026-04-26,2026-04,synthetic_accounts_payable,PAY-00104,Payment against vendor invoice INV-00129,posted,USD
+JE-AP-00130,2026-04-18,2026-04,synthetic_accounts_payable,INV-00130,Vendor invoice INV-00130,posted,USD
+JE-PAY-00105,2026-05-03,2026-05,synthetic_accounts_payable,PAY-00105,Payment against vendor invoice INV-00130,posted,USD
+JE-AP-00131,2026-04-02,2026-04,synthetic_accounts_payable,INV-00131,Vendor invoice INV-00131,posted,USD
+JE-PAY-00106,2026-05-23,2026-05,synthetic_accounts_payable,PAY-00106,Payment against vendor invoice INV-00131,posted,USD
+JE-AP-00132,2026-04-22,2026-04,synthetic_accounts_payable,INV-00132,Vendor invoice INV-00132,posted,USD
+JE-PAY-00107,2026-06-01,2026-06,synthetic_accounts_payable,PAY-00107,Payment against vendor invoice INV-00132,posted,USD
+JE-AP-00133,2026-04-11,2026-04,synthetic_accounts_payable,INV-00133,Vendor invoice INV-00133,posted,USD
+JE-PAY-00108,2026-04-21,2026-04,synthetic_accounts_payable,PAY-00108,Payment against vendor invoice INV-00133,posted,USD
+JE-AP-00134,2026-04-09,2026-04,synthetic_accounts_payable,INV-00134,Vendor invoice INV-00134,posted,USD
+JE-PAY-00109,2026-04-27,2026-04,synthetic_accounts_payable,PAY-00109,Payment against vendor invoice INV-00134,posted,USD
+JE-AP-00135,2026-04-18,2026-04,synthetic_accounts_payable,INV-00135,Vendor invoice INV-00135,posted,USD
+JE-AP-00136,2026-04-02,2026-04,synthetic_accounts_payable,INV-00136,Vendor invoice INV-00136,posted,USD
+JE-PAY-00110,2026-05-14,2026-05,synthetic_accounts_payable,PAY-00110,Payment against vendor invoice INV-00136,posted,USD
+JE-AP-00137,2026-04-25,2026-04,synthetic_accounts_payable,INV-00137,Vendor invoice INV-00137,posted,USD
+JE-PAY-00111,2026-06-27,2026-06,synthetic_accounts_payable,PAY-00111,Payment against vendor invoice INV-00137,posted,USD
+JE-AP-00138,2026-04-06,2026-04,synthetic_accounts_payable,INV-00138,Vendor invoice INV-00138,posted,USD
+JE-PAY-00112,2026-05-12,2026-05,synthetic_accounts_payable,PAY-00112,Payment against vendor invoice INV-00138,posted,USD
+JE-AP-00139,2026-04-19,2026-04,synthetic_accounts_payable,INV-00139,Vendor invoice INV-00139,posted,USD
+JE-PAY-00113,2026-05-27,2026-05,synthetic_accounts_payable,PAY-00113,Payment against vendor invoice INV-00139,posted,USD
+JE-AP-00140,2026-04-05,2026-04,synthetic_accounts_payable,INV-00140,Vendor invoice INV-00140,posted,USD
+JE-PAY-00114,2026-04-16,2026-04,synthetic_accounts_payable,PAY-00114,Payment against vendor invoice INV-00140,posted,USD
+JE-AP-00141,2026-04-10,2026-04,synthetic_accounts_payable,INV-00141,Vendor invoice INV-00141,posted,USD
+JE-PAY-00115,2026-05-29,2026-05,synthetic_accounts_payable,PAY-00115,Payment against vendor invoice INV-00141,posted,USD
+JE-AP-00142,2026-04-26,2026-04,synthetic_accounts_payable,INV-00142,Vendor invoice INV-00142,posted,USD
+JE-PAY-00116,2026-05-11,2026-05,synthetic_accounts_payable,PAY-00116,Payment against vendor invoice INV-00142,posted,USD
+JE-AP-00143,2026-04-23,2026-04,synthetic_accounts_payable,INV-00143,Vendor invoice INV-00143,posted,USD
+JE-PAY-00117,2026-06-03,2026-06,synthetic_accounts_payable,PAY-00117,Payment against vendor invoice INV-00143,posted,USD
+JE-AP-00144,2026-04-28,2026-04,synthetic_accounts_payable,INV-00144,Vendor invoice INV-00144,posted,USD
+JE-AP-00145,2026-04-29,2026-04,synthetic_accounts_payable,INV-00145,Vendor invoice INV-00145,posted,USD
+JE-PAY-00118,2026-05-10,2026-05,synthetic_accounts_payable,PAY-00118,Payment against vendor invoice INV-00145,posted,USD
+JE-AP-00146,2026-04-14,2026-04,synthetic_accounts_payable,INV-00146,Vendor invoice INV-00146,posted,USD
+JE-AP-00147,2026-04-24,2026-04,synthetic_accounts_payable,INV-00147,Vendor invoice INV-00147,posted,USD
+JE-PAY-00119,2026-05-06,2026-05,synthetic_accounts_payable,PAY-00119,Payment against vendor invoice INV-00147,posted,USD
+JE-AP-00148,2026-04-28,2026-04,synthetic_accounts_payable,INV-00148,Vendor invoice INV-00148,posted,USD
+JE-PAY-00120,2026-05-02,2026-05,synthetic_accounts_payable,PAY-00120,Payment against vendor invoice INV-00148,posted,USD
+JE-AP-00149,2026-04-11,2026-04,synthetic_accounts_payable,INV-00149,Vendor invoice INV-00149,posted,USD
+JE-PAY-00121,2026-05-08,2026-05,synthetic_accounts_payable,PAY-00121,Payment against vendor invoice INV-00149,posted,USD
+JE-AP-00150,2026-04-16,2026-04,synthetic_accounts_payable,INV-00150,Vendor invoice INV-00150,posted,USD
+JE-PAY-00122,2026-04-23,2026-04,synthetic_accounts_payable,PAY-00122,Payment against vendor invoice INV-00150,posted,USD
+JE-AP-00151,2026-04-17,2026-04,synthetic_accounts_payable,INV-00151,Vendor invoice INV-00151,posted,USD
+JE-AP-00152,2026-04-03,2026-04,synthetic_accounts_payable,INV-00152,Vendor invoice INV-00152,posted,USD
+JE-PAY-00123,2026-04-11,2026-04,synthetic_accounts_payable,PAY-00123,Payment against vendor invoice INV-00152,posted,USD
+JE-AP-00153,2026-04-27,2026-04,synthetic_accounts_payable,INV-00153,Vendor invoice INV-00153,posted,USD
+JE-PAY-00124,2026-07-04,2026-07,synthetic_accounts_payable,PAY-00124,Payment against vendor invoice INV-00153,posted,USD
+JE-AP-00154,2026-04-04,2026-04,synthetic_accounts_payable,INV-00154,Vendor invoice INV-00154,posted,USD
+JE-PAY-00125,2026-05-08,2026-05,synthetic_accounts_payable,PAY-00125,Payment against vendor invoice INV-00154,posted,USD
+JE-AP-00155,2026-04-25,2026-04,synthetic_accounts_payable,INV-00155,Vendor invoice INV-00155,posted,USD
+JE-PAY-00126,2026-05-13,2026-05,synthetic_accounts_payable,PAY-00126,Payment against vendor invoice INV-00155,posted,USD
+JE-AP-00156,2026-04-06,2026-04,synthetic_accounts_payable,INV-00156,Vendor invoice INV-00156,posted,USD
+JE-PAY-00127,2026-04-07,2026-04,synthetic_accounts_payable,PAY-00127,Payment against vendor invoice INV-00156,posted,USD
+JE-AP-00157,2026-04-18,2026-04,synthetic_accounts_payable,INV-00157,Vendor invoice INV-00157,posted,USD
+JE-PAY-00128,2026-04-21,2026-04,synthetic_accounts_payable,PAY-00128,Payment against vendor invoice INV-00157,posted,USD
+JE-AP-00158,2026-04-20,2026-04,synthetic_accounts_payable,INV-00158,Vendor invoice INV-00158,posted,USD
+JE-PAY-00129,2026-05-03,2026-05,synthetic_accounts_payable,PAY-00129,Payment against vendor invoice INV-00158,posted,USD
+JE-AP-00159,2026-04-05,2026-04,synthetic_accounts_payable,INV-00159,Vendor invoice INV-00159,posted,USD
+JE-AP-00160,2026-04-09,2026-04,synthetic_accounts_payable,INV-00160,Vendor invoice INV-00160,posted,USD
+JE-PAY-00130,2026-04-27,2026-04,synthetic_accounts_payable,PAY-00130,Payment against vendor invoice INV-00160,posted,USD
+JE-AP-00161,2026-05-16,2026-05,synthetic_accounts_payable,INV-00161,Vendor invoice INV-00161,posted,USD
+JE-PAY-00131,2026-07-29,2026-07,synthetic_accounts_payable,PAY-00131,Payment against vendor invoice INV-00161,posted,USD
+JE-AP-00162,2026-05-19,2026-05,synthetic_accounts_payable,INV-00162,Vendor invoice INV-00162,posted,USD
+JE-PAY-00132,2026-06-11,2026-06,synthetic_accounts_payable,PAY-00132,Payment against vendor invoice INV-00162,posted,USD
+JE-AP-00163,2026-05-22,2026-05,synthetic_accounts_payable,INV-00163,Vendor invoice INV-00163,posted,USD
+JE-PAY-00133,2026-06-11,2026-06,synthetic_accounts_payable,PAY-00133,Payment against vendor invoice INV-00163,posted,USD
+JE-AP-00164,2026-05-14,2026-05,synthetic_accounts_payable,INV-00164,Vendor invoice INV-00164,posted,USD
+JE-PAY-00134,2026-05-14,2026-05,synthetic_accounts_payable,PAY-00134,Payment against vendor invoice INV-00164,posted,USD
+JE-AP-00165,2026-05-02,2026-05,synthetic_accounts_payable,INV-00165,Vendor invoice INV-00165,posted,USD
+JE-PAY-00135,2026-06-14,2026-06,synthetic_accounts_payable,PAY-00135,Payment against vendor invoice INV-00165,posted,USD
+JE-AP-00166,2026-05-08,2026-05,synthetic_accounts_payable,INV-00166,Vendor invoice INV-00166,posted,USD
+JE-PAY-00136,2026-05-22,2026-05,synthetic_accounts_payable,PAY-00136,Payment against vendor invoice INV-00166,posted,USD
+JE-AP-00167,2026-05-12,2026-05,synthetic_accounts_payable,INV-00167,Vendor invoice INV-00167,posted,USD
+JE-PAY-00137,2026-06-11,2026-06,synthetic_accounts_payable,PAY-00137,Payment against vendor invoice INV-00167,posted,USD
+JE-AP-00168,2026-05-24,2026-05,synthetic_accounts_payable,INV-00168,Vendor invoice INV-00168,posted,USD
+JE-PAY-00138,2026-05-29,2026-05,synthetic_accounts_payable,PAY-00138,Payment against vendor invoice INV-00168,posted,USD
+JE-AP-00169,2026-05-19,2026-05,synthetic_accounts_payable,INV-00169,Vendor invoice INV-00169,posted,USD
+JE-PAY-00139,2026-06-06,2026-06,synthetic_accounts_payable,PAY-00139,Payment against vendor invoice INV-00169,posted,USD
+JE-AP-00170,2026-05-15,2026-05,synthetic_accounts_payable,INV-00170,Vendor invoice INV-00170,posted,USD
+JE-PAY-00140,2026-06-28,2026-06,synthetic_accounts_payable,PAY-00140,Payment against vendor invoice INV-00170,posted,USD
+JE-AP-00171,2026-05-18,2026-05,synthetic_accounts_payable,INV-00171,Vendor invoice INV-00171,posted,USD
+JE-PAY-00141,2026-06-05,2026-06,synthetic_accounts_payable,PAY-00141,Payment against vendor invoice INV-00171,posted,USD
+JE-AP-00172,2026-05-17,2026-05,synthetic_accounts_payable,INV-00172,Vendor invoice INV-00172,posted,USD
+JE-PAY-00142,2026-06-01,2026-06,synthetic_accounts_payable,PAY-00142,Payment against vendor invoice INV-00172,posted,USD
+JE-AP-00173,2026-05-22,2026-05,synthetic_accounts_payable,INV-00173,Vendor invoice INV-00173,posted,USD
+JE-PAY-00143,2026-06-19,2026-06,synthetic_accounts_payable,PAY-00143,Payment against vendor invoice INV-00173,posted,USD
+JE-AP-00174,2026-05-19,2026-05,synthetic_accounts_payable,INV-00174,Vendor invoice INV-00174,posted,USD
+JE-AP-00175,2026-05-20,2026-05,synthetic_accounts_payable,INV-00175,Vendor invoice INV-00175,posted,USD
+JE-PAY-00144,2026-07-17,2026-07,synthetic_accounts_payable,PAY-00144,Payment against vendor invoice INV-00175,posted,USD
+JE-AP-00176,2026-05-19,2026-05,synthetic_accounts_payable,INV-00176,Vendor invoice INV-00176,posted,USD
+JE-PAY-00145,2026-05-21,2026-05,synthetic_accounts_payable,PAY-00145,Payment against vendor invoice INV-00176,posted,USD
+JE-AP-00177,2026-05-21,2026-05,synthetic_accounts_payable,INV-00177,Vendor invoice INV-00177,posted,USD
+JE-PAY-00146,2026-06-18,2026-06,synthetic_accounts_payable,PAY-00146,Payment against vendor invoice INV-00177,posted,USD
+JE-AP-00178,2026-05-25,2026-05,synthetic_accounts_payable,INV-00178,Vendor invoice INV-00178,posted,USD
+JE-PAY-00147,2026-06-18,2026-06,synthetic_accounts_payable,PAY-00147,Payment against vendor invoice INV-00178,posted,USD
+JE-AP-00179,2026-05-06,2026-05,synthetic_accounts_payable,INV-00179,Vendor invoice INV-00179,posted,USD
+JE-PAY-00148,2026-05-19,2026-05,synthetic_accounts_payable,PAY-00148,Payment against vendor invoice INV-00179,posted,USD
+JE-AP-00180,2026-05-24,2026-05,synthetic_accounts_payable,INV-00180,Vendor invoice INV-00180,posted,USD
+JE-PAY-00149,2026-06-27,2026-06,synthetic_accounts_payable,PAY-00149,Payment against vendor invoice INV-00180,posted,USD
+JE-AP-00181,2026-05-05,2026-05,synthetic_accounts_payable,INV-00181,Vendor invoice INV-00181,posted,USD
+JE-PAY-00150,2026-05-09,2026-05,synthetic_accounts_payable,PAY-00150,Payment against vendor invoice INV-00181,posted,USD
+JE-AP-00182,2026-05-26,2026-05,synthetic_accounts_payable,INV-00182,Vendor invoice INV-00182,posted,USD
+JE-AP-00183,2026-05-28,2026-05,synthetic_accounts_payable,INV-00183,Vendor invoice INV-00183,posted,USD
+JE-AP-00184,2026-05-29,2026-05,synthetic_accounts_payable,INV-00184,Vendor invoice INV-00184,posted,USD
+JE-AP-00185,2026-05-06,2026-05,synthetic_accounts_payable,INV-00185,Vendor invoice INV-00185,posted,USD
+JE-PAY-00151,2026-07-09,2026-07,synthetic_accounts_payable,PAY-00151,Payment against vendor invoice INV-00185,posted,USD
+JE-AP-00186,2026-05-05,2026-05,synthetic_accounts_payable,INV-00186,Vendor invoice INV-00186,posted,USD
+JE-PAY-00152,2026-05-21,2026-05,synthetic_accounts_payable,PAY-00152,Payment against vendor invoice INV-00186,posted,USD
+JE-AP-00187,2026-05-04,2026-05,synthetic_accounts_payable,INV-00187,Vendor invoice INV-00187,posted,USD
+JE-AP-00188,2026-05-30,2026-05,synthetic_accounts_payable,INV-00188,Vendor invoice INV-00188,posted,USD
+JE-PAY-00153,2026-06-16,2026-06,synthetic_accounts_payable,PAY-00153,Payment against vendor invoice INV-00188,posted,USD
+JE-AP-00189,2026-05-21,2026-05,synthetic_accounts_payable,INV-00189,Vendor invoice INV-00189,posted,USD
+JE-PAY-00154,2026-07-10,2026-07,synthetic_accounts_payable,PAY-00154,Payment against vendor invoice INV-00189,posted,USD
+JE-AP-00190,2026-05-05,2026-05,synthetic_accounts_payable,INV-00190,Vendor invoice INV-00190,posted,USD
+JE-AP-00191,2026-05-29,2026-05,synthetic_accounts_payable,INV-00191,Vendor invoice INV-00191,posted,USD
+JE-PAY-00155,2026-06-29,2026-06,synthetic_accounts_payable,PAY-00155,Payment against vendor invoice INV-00191,posted,USD
+JE-AP-00192,2026-05-02,2026-05,synthetic_accounts_payable,INV-00192,Vendor invoice INV-00192,posted,USD
+JE-PAY-00156,2026-05-19,2026-05,synthetic_accounts_payable,PAY-00156,Payment against vendor invoice INV-00192,posted,USD
+JE-AP-00193,2026-05-19,2026-05,synthetic_accounts_payable,INV-00193,Vendor invoice INV-00193,posted,USD
+JE-PAY-00157,2026-06-12,2026-06,synthetic_accounts_payable,PAY-00157,Payment against vendor invoice INV-00193,posted,USD
+JE-AP-00194,2026-05-03,2026-05,synthetic_accounts_payable,INV-00194,Vendor invoice INV-00194,posted,USD
+JE-AP-00195,2026-05-09,2026-05,synthetic_accounts_payable,INV-00195,Vendor invoice INV-00195,posted,USD
+JE-PAY-00158,2026-06-08,2026-06,synthetic_accounts_payable,PAY-00158,Payment against vendor invoice INV-00195,posted,USD
+JE-AP-00196,2026-05-10,2026-05,synthetic_accounts_payable,INV-00196,Vendor invoice INV-00196,posted,USD
+JE-PAY-00159,2026-05-23,2026-05,synthetic_accounts_payable,PAY-00159,Payment against vendor invoice INV-00196,posted,USD
+JE-AP-00197,2026-05-26,2026-05,synthetic_accounts_payable,INV-00197,Vendor invoice INV-00197,posted,USD
+JE-PAY-00160,2026-06-14,2026-06,synthetic_accounts_payable,PAY-00160,Payment against vendor invoice INV-00197,posted,USD
+JE-AP-00198,2026-05-14,2026-05,synthetic_accounts_payable,INV-00198,Vendor invoice INV-00198,posted,USD
+JE-PAY-00161,2026-06-07,2026-06,synthetic_accounts_payable,PAY-00161,Payment against vendor invoice INV-00198,posted,USD
+JE-AP-00199,2026-05-25,2026-05,synthetic_accounts_payable,INV-00199,Vendor invoice INV-00199,posted,USD
+JE-PAY-00162,2026-06-22,2026-06,synthetic_accounts_payable,PAY-00162,Payment against vendor invoice INV-00199,posted,USD
+JE-AP-00200,2026-05-15,2026-05,synthetic_accounts_payable,INV-00200,Vendor invoice INV-00200,posted,USD
+JE-AP-00201,2026-06-04,2026-06,synthetic_accounts_payable,INV-00201,Vendor invoice INV-00201,posted,USD
+JE-PAY-00163,2026-07-18,2026-07,synthetic_accounts_payable,PAY-00163,Payment against vendor invoice INV-00201,posted,USD
+JE-AP-00202,2026-06-22,2026-06,synthetic_accounts_payable,INV-00202,Vendor invoice INV-00202,posted,USD
+JE-PAY-00164,2026-07-16,2026-07,synthetic_accounts_payable,PAY-00164,Payment against vendor invoice INV-00202,posted,USD
+JE-AP-00203,2026-06-30,2026-06,synthetic_accounts_payable,INV-00203,Vendor invoice INV-00203,posted,USD
+JE-PAY-00165,2026-07-20,2026-07,synthetic_accounts_payable,PAY-00165,Payment against vendor invoice INV-00203,posted,USD
+JE-AP-00204,2026-06-16,2026-06,synthetic_accounts_payable,INV-00204,Vendor invoice INV-00204,posted,USD
+JE-PAY-00166,2026-07-03,2026-07,synthetic_accounts_payable,PAY-00166,Payment against vendor invoice INV-00204,posted,USD
+JE-AP-00205,2026-06-24,2026-06,synthetic_accounts_payable,INV-00205,Vendor invoice INV-00205,posted,USD
+JE-PAY-00167,2026-06-27,2026-06,synthetic_accounts_payable,PAY-00167,Payment against vendor invoice INV-00205,posted,USD
+JE-AP-00206,2026-06-10,2026-06,synthetic_accounts_payable,INV-00206,Vendor invoice INV-00206,posted,USD
+JE-PAY-00168,2026-07-12,2026-07,synthetic_accounts_payable,PAY-00168,Payment against vendor invoice INV-00206,posted,USD
+JE-AP-00207,2026-06-19,2026-06,synthetic_accounts_payable,INV-00207,Vendor invoice INV-00207,posted,USD
+JE-PAY-00169,2026-06-23,2026-06,synthetic_accounts_payable,PAY-00169,Payment against vendor invoice INV-00207,posted,USD
+JE-AP-00208,2026-06-16,2026-06,synthetic_accounts_payable,INV-00208,Vendor invoice INV-00208,posted,USD
+JE-PAY-00170,2026-08-21,2026-08,synthetic_accounts_payable,PAY-00170,Payment against vendor invoice INV-00208,posted,USD
+JE-AP-00209,2026-06-26,2026-06,synthetic_accounts_payable,INV-00209,Vendor invoice INV-00209,posted,USD
+JE-AP-00210,2026-06-06,2026-06,synthetic_accounts_payable,INV-00210,Vendor invoice INV-00210,posted,USD
+JE-PAY-00171,2026-07-11,2026-07,synthetic_accounts_payable,PAY-00171,Payment against vendor invoice INV-00210,posted,USD
+JE-AP-00211,2026-06-29,2026-06,synthetic_accounts_payable,INV-00211,Vendor invoice INV-00211,posted,USD
+JE-PAY-00172,2026-07-12,2026-07,synthetic_accounts_payable,PAY-00172,Payment against vendor invoice INV-00211,posted,USD
+JE-AP-00212,2026-06-30,2026-06,synthetic_accounts_payable,INV-00212,Vendor invoice INV-00212,posted,USD
+JE-AP-00213,2026-06-20,2026-06,synthetic_accounts_payable,INV-00213,Vendor invoice INV-00213,posted,USD
+JE-PAY-00173,2026-06-25,2026-06,synthetic_accounts_payable,PAY-00173,Payment against vendor invoice INV-00213,posted,USD
+JE-AP-00214,2026-06-21,2026-06,synthetic_accounts_payable,INV-00214,Vendor invoice INV-00214,posted,USD
+JE-PAY-00174,2026-07-03,2026-07,synthetic_accounts_payable,PAY-00174,Payment against vendor invoice INV-00214,posted,USD
+JE-AP-00215,2026-06-05,2026-06,synthetic_accounts_payable,INV-00215,Vendor invoice INV-00215,posted,USD
+JE-PAY-00175,2026-06-26,2026-06,synthetic_accounts_payable,PAY-00175,Payment against vendor invoice INV-00215,posted,USD
+JE-AP-00216,2026-06-17,2026-06,synthetic_accounts_payable,INV-00216,Vendor invoice INV-00216,posted,USD
+JE-PAY-00176,2026-06-20,2026-06,synthetic_accounts_payable,PAY-00176,Payment against vendor invoice INV-00216,posted,USD
+JE-AP-00217,2026-06-14,2026-06,synthetic_accounts_payable,INV-00217,Vendor invoice INV-00217,posted,USD
+JE-AP-00218,2026-06-18,2026-06,synthetic_accounts_payable,INV-00218,Vendor invoice INV-00218,posted,USD
+JE-PAY-00177,2026-06-30,2026-06,synthetic_accounts_payable,PAY-00177,Payment against vendor invoice INV-00218,posted,USD
+JE-AP-00219,2026-06-24,2026-06,synthetic_accounts_payable,INV-00219,Vendor invoice INV-00219,posted,USD
+JE-PAY-00178,2026-07-17,2026-07,synthetic_accounts_payable,PAY-00178,Payment against vendor invoice INV-00219,posted,USD
+JE-AP-00220,2026-06-09,2026-06,synthetic_accounts_payable,INV-00220,Vendor invoice INV-00220,posted,USD
+JE-PAY-00179,2026-07-01,2026-07,synthetic_accounts_payable,PAY-00179,Payment against vendor invoice INV-00220,posted,USD
+JE-AP-00221,2026-06-15,2026-06,synthetic_accounts_payable,INV-00221,Vendor invoice INV-00221,posted,USD
+JE-PAY-00180,2026-08-10,2026-08,synthetic_accounts_payable,PAY-00180,Payment against vendor invoice INV-00221,posted,USD
+JE-AP-00222,2026-06-17,2026-06,synthetic_accounts_payable,INV-00222,Vendor invoice INV-00222,posted,USD
+JE-PAY-00181,2026-06-20,2026-06,synthetic_accounts_payable,PAY-00181,Payment against vendor invoice INV-00222,posted,USD
+JE-AP-00223,2026-06-22,2026-06,synthetic_accounts_payable,INV-00223,Vendor invoice INV-00223,posted,USD
+JE-PAY-00182,2026-07-17,2026-07,synthetic_accounts_payable,PAY-00182,Payment against vendor invoice INV-00223,posted,USD
+JE-AP-00224,2026-06-02,2026-06,synthetic_accounts_payable,INV-00224,Vendor invoice INV-00224,posted,USD
+JE-PAY-00183,2026-08-13,2026-08,synthetic_accounts_payable,PAY-00183,Payment against vendor invoice INV-00224,posted,USD
+JE-AP-00225,2026-06-05,2026-06,synthetic_accounts_payable,INV-00225,Vendor invoice INV-00225,posted,USD
+JE-PAY-00184,2026-06-22,2026-06,synthetic_accounts_payable,PAY-00184,Payment against vendor invoice INV-00225,posted,USD
+JE-AP-00226,2026-06-16,2026-06,synthetic_accounts_payable,INV-00226,Vendor invoice INV-00226,posted,USD
+JE-PAY-00185,2026-07-14,2026-07,synthetic_accounts_payable,PAY-00185,Payment against vendor invoice INV-00226,posted,USD
+JE-AP-00227,2026-06-06,2026-06,synthetic_accounts_payable,INV-00227,Vendor invoice INV-00227,posted,USD
+JE-PAY-00186,2026-06-16,2026-06,synthetic_accounts_payable,PAY-00186,Payment against vendor invoice INV-00227,posted,USD
+JE-AP-00228,2026-06-05,2026-06,synthetic_accounts_payable,INV-00228,Vendor invoice INV-00228,posted,USD
+JE-AP-00229,2026-06-19,2026-06,synthetic_accounts_payable,INV-00229,Vendor invoice INV-00229,posted,USD
+JE-PAY-00187,2026-07-08,2026-07,synthetic_accounts_payable,PAY-00187,Payment against vendor invoice INV-00229,posted,USD
+JE-AP-00230,2026-06-01,2026-06,synthetic_accounts_payable,INV-00230,Vendor invoice INV-00230,posted,USD
+JE-PAY-00188,2026-07-02,2026-07,synthetic_accounts_payable,PAY-00188,Payment against vendor invoice INV-00230,posted,USD
+JE-AP-00231,2026-06-04,2026-06,synthetic_accounts_payable,INV-00231,Vendor invoice INV-00231,posted,USD
+JE-PAY-00189,2026-07-19,2026-07,synthetic_accounts_payable,PAY-00189,Payment against vendor invoice INV-00231,posted,USD
+JE-AP-00232,2026-06-20,2026-06,synthetic_accounts_payable,INV-00232,Vendor invoice INV-00232,posted,USD
+JE-PAY-00190,2026-07-12,2026-07,synthetic_accounts_payable,PAY-00190,Payment against vendor invoice INV-00232,posted,USD
+JE-AP-00233,2026-06-10,2026-06,synthetic_accounts_payable,INV-00233,Vendor invoice INV-00233,posted,USD
+JE-PAY-00191,2026-07-05,2026-07,synthetic_accounts_payable,PAY-00191,Payment against vendor invoice INV-00233,posted,USD
+JE-AP-00234,2026-06-16,2026-06,synthetic_accounts_payable,INV-00234,Vendor invoice INV-00234,posted,USD
+JE-PAY-00192,2026-07-14,2026-07,synthetic_accounts_payable,PAY-00192,Payment against vendor invoice INV-00234,posted,USD
+JE-AP-00235,2026-06-18,2026-06,synthetic_accounts_payable,INV-00235,Vendor invoice INV-00235,posted,USD
+JE-PAY-00193,2026-06-23,2026-06,synthetic_accounts_payable,PAY-00193,Payment against vendor invoice INV-00235,posted,USD
+JE-AP-00236,2026-06-08,2026-06,synthetic_accounts_payable,INV-00236,Vendor invoice INV-00236,posted,USD
+JE-PAY-00194,2026-06-10,2026-06,synthetic_accounts_payable,PAY-00194,Payment against vendor invoice INV-00236,posted,USD
+JE-AP-00237,2026-06-30,2026-06,synthetic_accounts_payable,INV-00237,Vendor invoice INV-00237,posted,USD
+JE-PAY-00195,2026-07-23,2026-07,synthetic_accounts_payable,PAY-00195,Payment against vendor invoice INV-00237,posted,USD
+JE-AP-00238,2026-06-08,2026-06,synthetic_accounts_payable,INV-00238,Vendor invoice INV-00238,posted,USD
+JE-PAY-00196,2026-07-02,2026-07,synthetic_accounts_payable,PAY-00196,Payment against vendor invoice INV-00238,posted,USD
+JE-AP-00239,2026-06-22,2026-06,synthetic_accounts_payable,INV-00239,Vendor invoice INV-00239,posted,USD
+JE-PAY-00197,2026-07-22,2026-07,synthetic_accounts_payable,PAY-00197,Payment against vendor invoice INV-00239,posted,USD
+JE-AP-00240,2026-06-03,2026-06,synthetic_accounts_payable,INV-00240,Vendor invoice INV-00240,posted,USD
+JE-PAY-00198,2026-06-17,2026-06,synthetic_accounts_payable,PAY-00198,Payment against vendor invoice INV-00240,posted,USD
+JE-AP-00241,2026-07-22,2026-07,synthetic_accounts_payable,INV-00241,Vendor invoice INV-00241,posted,USD
+JE-PAY-00199,2026-07-27,2026-07,synthetic_accounts_payable,PAY-00199,Payment against vendor invoice INV-00241,posted,USD
+JE-AP-00242,2026-07-23,2026-07,synthetic_accounts_payable,INV-00242,Vendor invoice INV-00242,posted,USD
+JE-PAY-00200,2026-08-07,2026-08,synthetic_accounts_payable,PAY-00200,Payment against vendor invoice INV-00242,posted,USD
+JE-AP-00243,2026-07-31,2026-07,synthetic_accounts_payable,INV-00243,Vendor invoice INV-00243,posted,USD
+JE-PAY-00201,2026-08-14,2026-08,synthetic_accounts_payable,PAY-00201,Payment against vendor invoice INV-00243,posted,USD
+JE-AP-00244,2026-07-29,2026-07,synthetic_accounts_payable,INV-00244,Vendor invoice INV-00244,posted,USD
+JE-PAY-00202,2026-08-21,2026-08,synthetic_accounts_payable,PAY-00202,Payment against vendor invoice INV-00244,posted,USD
+JE-AP-00245,2026-07-22,2026-07,synthetic_accounts_payable,INV-00245,Vendor invoice INV-00245,posted,USD
+JE-PAY-00203,2026-08-02,2026-08,synthetic_accounts_payable,PAY-00203,Payment against vendor invoice INV-00245,posted,USD
+JE-AP-00246,2026-07-18,2026-07,synthetic_accounts_payable,INV-00246,Vendor invoice INV-00246,posted,USD
+JE-PAY-00204,2026-07-24,2026-07,synthetic_accounts_payable,PAY-00204,Payment against vendor invoice INV-00246,posted,USD
+JE-AP-00247,2026-07-03,2026-07,synthetic_accounts_payable,INV-00247,Vendor invoice INV-00247,posted,USD
+JE-PAY-00205,2026-07-23,2026-07,synthetic_accounts_payable,PAY-00205,Payment against vendor invoice INV-00247,posted,USD
+JE-AP-00248,2026-07-03,2026-07,synthetic_accounts_payable,INV-00248,Vendor invoice INV-00248,posted,USD
+JE-AP-00249,2026-07-07,2026-07,synthetic_accounts_payable,INV-00249,Vendor invoice INV-00249,posted,USD
+JE-AP-00250,2026-07-25,2026-07,synthetic_accounts_payable,INV-00250,Vendor invoice INV-00250,posted,USD
+JE-PAY-00206,2026-08-20,2026-08,synthetic_accounts_payable,PAY-00206,Payment against vendor invoice INV-00250,posted,USD
+JE-AP-00251,2026-07-25,2026-07,synthetic_accounts_payable,INV-00251,Vendor invoice INV-00251,posted,USD
+JE-PAY-00207,2026-07-26,2026-07,synthetic_accounts_payable,PAY-00207,Payment against vendor invoice INV-00251,posted,USD
+JE-AP-00252,2026-07-21,2026-07,synthetic_accounts_payable,INV-00252,Vendor invoice INV-00252,posted,USD
+JE-PAY-00208,2026-08-14,2026-08,synthetic_accounts_payable,PAY-00208,Payment against vendor invoice INV-00252,posted,USD
+JE-AP-00253,2026-07-19,2026-07,synthetic_accounts_payable,INV-00253,Vendor invoice INV-00253,posted,USD
+JE-PAY-00209,2026-07-28,2026-07,synthetic_accounts_payable,PAY-00209,Payment against vendor invoice INV-00253,posted,USD
+JE-AP-00254,2026-07-24,2026-07,synthetic_accounts_payable,INV-00254,Vendor invoice INV-00254,posted,USD
+JE-PAY-00210,2026-08-07,2026-08,synthetic_accounts_payable,PAY-00210,Payment against vendor invoice INV-00254,posted,USD
+JE-AP-00255,2026-07-26,2026-07,synthetic_accounts_payable,INV-00255,Vendor invoice INV-00255,posted,USD
+JE-PAY-00211,2026-08-11,2026-08,synthetic_accounts_payable,PAY-00211,Payment against vendor invoice INV-00255,posted,USD
+JE-AP-00256,2026-07-30,2026-07,synthetic_accounts_payable,INV-00256,Vendor invoice INV-00256,posted,USD
+JE-PAY-00212,2026-08-13,2026-08,synthetic_accounts_payable,PAY-00212,Payment against vendor invoice INV-00256,posted,USD
+JE-AP-00257,2026-07-18,2026-07,synthetic_accounts_payable,INV-00257,Vendor invoice INV-00257,posted,USD
+JE-AP-00258,2026-07-26,2026-07,synthetic_accounts_payable,INV-00258,Vendor invoice INV-00258,posted,USD
+JE-PAY-00213,2026-07-29,2026-07,synthetic_accounts_payable,PAY-00213,Payment against vendor invoice INV-00258,posted,USD
+JE-AP-00259,2026-07-17,2026-07,synthetic_accounts_payable,INV-00259,Vendor invoice INV-00259,posted,USD
+JE-PAY-00214,2026-08-26,2026-08,synthetic_accounts_payable,PAY-00214,Payment against vendor invoice INV-00259,posted,USD
+JE-AP-00260,2026-07-24,2026-07,synthetic_accounts_payable,INV-00260,Vendor invoice INV-00260,posted,USD
+JE-PAY-00215,2026-08-09,2026-08,synthetic_accounts_payable,PAY-00215,Payment against vendor invoice INV-00260,posted,USD
+JE-AP-00261,2026-07-10,2026-07,synthetic_accounts_payable,INV-00261,Vendor invoice INV-00261,posted,USD
+JE-PAY-00216,2026-07-18,2026-07,synthetic_accounts_payable,PAY-00216,Payment against vendor invoice INV-00261,posted,USD
+JE-AP-00262,2026-07-03,2026-07,synthetic_accounts_payable,INV-00262,Vendor invoice INV-00262,posted,USD
+JE-PAY-00217,2026-08-16,2026-08,synthetic_accounts_payable,PAY-00217,Payment against vendor invoice INV-00262,posted,USD
+JE-AP-00263,2026-07-06,2026-07,synthetic_accounts_payable,INV-00263,Vendor invoice INV-00263,posted,USD
+JE-PAY-00218,2026-07-31,2026-07,synthetic_accounts_payable,PAY-00218,Payment against vendor invoice INV-00263,posted,USD
+JE-AP-00264,2026-07-10,2026-07,synthetic_accounts_payable,INV-00264,Vendor invoice INV-00264,posted,USD
+JE-PAY-00219,2026-07-19,2026-07,synthetic_accounts_payable,PAY-00219,Payment against vendor invoice INV-00264,posted,USD
+JE-AP-00265,2026-07-21,2026-07,synthetic_accounts_payable,INV-00265,Vendor invoice INV-00265,posted,USD
+JE-PAY-00220,2026-07-30,2026-07,synthetic_accounts_payable,PAY-00220,Payment against vendor invoice INV-00265,posted,USD
+JE-AP-00266,2026-07-27,2026-07,synthetic_accounts_payable,INV-00266,Vendor invoice INV-00266,posted,USD
+JE-PAY-00221,2026-08-05,2026-08,synthetic_accounts_payable,PAY-00221,Payment against vendor invoice INV-00266,posted,USD
+JE-AP-00267,2026-07-11,2026-07,synthetic_accounts_payable,INV-00267,Vendor invoice INV-00267,posted,USD
+JE-PAY-00222,2026-08-23,2026-08,synthetic_accounts_payable,PAY-00222,Payment against vendor invoice INV-00267,posted,USD
+JE-AP-00268,2026-07-05,2026-07,synthetic_accounts_payable,INV-00268,Vendor invoice INV-00268,posted,USD
+JE-PAY-00223,2026-07-28,2026-07,synthetic_accounts_payable,PAY-00223,Payment against vendor invoice INV-00268,posted,USD
+JE-AP-00269,2026-07-27,2026-07,synthetic_accounts_payable,INV-00269,Vendor invoice INV-00269,posted,USD
+JE-PAY-00224,2026-08-22,2026-08,synthetic_accounts_payable,PAY-00224,Payment against vendor invoice INV-00269,posted,USD
+JE-AP-00270,2026-07-01,2026-07,synthetic_accounts_payable,INV-00270,Vendor invoice INV-00270,posted,USD
+JE-PAY-00225,2026-09-07,2026-09,synthetic_accounts_payable,PAY-00225,Payment against vendor invoice INV-00270,posted,USD
+JE-AP-00271,2026-07-14,2026-07,synthetic_accounts_payable,INV-00271,Vendor invoice INV-00271,posted,USD
+JE-PAY-00226,2026-08-24,2026-08,synthetic_accounts_payable,PAY-00226,Payment against vendor invoice INV-00271,posted,USD
+JE-AP-00272,2026-07-12,2026-07,synthetic_accounts_payable,INV-00272,Vendor invoice INV-00272,posted,USD
+JE-PAY-00227,2026-09-09,2026-09,synthetic_accounts_payable,PAY-00227,Payment against vendor invoice INV-00272,posted,USD
+JE-AP-00273,2026-07-02,2026-07,synthetic_accounts_payable,INV-00273,Vendor invoice INV-00273,posted,USD
+JE-PAY-00228,2026-07-09,2026-07,synthetic_accounts_payable,PAY-00228,Payment against vendor invoice INV-00273,posted,USD
+JE-AP-00274,2026-07-14,2026-07,synthetic_accounts_payable,INV-00274,Vendor invoice INV-00274,posted,USD
+JE-PAY-00229,2026-07-21,2026-07,synthetic_accounts_payable,PAY-00229,Payment against vendor invoice INV-00274,posted,USD
+JE-AP-00275,2026-07-02,2026-07,synthetic_accounts_payable,INV-00275,Vendor invoice INV-00275,posted,USD
+JE-PAY-00230,2026-07-30,2026-07,synthetic_accounts_payable,PAY-00230,Payment against vendor invoice INV-00275,posted,USD
+JE-AP-00276,2026-07-06,2026-07,synthetic_accounts_payable,INV-00276,Vendor invoice INV-00276,posted,USD
+JE-PAY-00231,2026-07-27,2026-07,synthetic_accounts_payable,PAY-00231,Payment against vendor invoice INV-00276,posted,USD
+JE-AP-00277,2026-07-31,2026-07,synthetic_accounts_payable,INV-00277,Vendor invoice INV-00277,posted,USD
+JE-AP-00278,2026-07-03,2026-07,synthetic_accounts_payable,INV-00278,Vendor invoice INV-00278,posted,USD
+JE-PAY-00232,2026-08-15,2026-08,synthetic_accounts_payable,PAY-00232,Payment against vendor invoice INV-00278,posted,USD
+JE-AP-00279,2026-07-13,2026-07,synthetic_accounts_payable,INV-00279,Vendor invoice INV-00279,posted,USD
+JE-PAY-00233,2026-07-19,2026-07,synthetic_accounts_payable,PAY-00233,Payment against vendor invoice INV-00279,posted,USD
+JE-AP-00280,2026-07-04,2026-07,synthetic_accounts_payable,INV-00280,Vendor invoice INV-00280,posted,USD
+JE-AP-00281,2026-08-24,2026-08,synthetic_accounts_payable,INV-00281,Vendor invoice INV-00281,posted,USD
+JE-PAY-00234,2026-09-09,2026-09,synthetic_accounts_payable,PAY-00234,Payment against vendor invoice INV-00281,posted,USD
+JE-AP-00282,2026-08-01,2026-08,synthetic_accounts_payable,INV-00282,Vendor invoice INV-00282,posted,USD
+JE-PAY-00235,2026-08-07,2026-08,synthetic_accounts_payable,PAY-00235,Payment against vendor invoice INV-00282,posted,USD
+JE-AP-00283,2026-08-19,2026-08,synthetic_accounts_payable,INV-00283,Vendor invoice INV-00283,posted,USD
+JE-PAY-00236,2026-09-07,2026-09,synthetic_accounts_payable,PAY-00236,Payment against vendor invoice INV-00283,posted,USD
+JE-AP-00284,2026-08-09,2026-08,synthetic_accounts_payable,INV-00284,Vendor invoice INV-00284,posted,USD
+JE-PAY-00237,2026-08-31,2026-08,synthetic_accounts_payable,PAY-00237,Payment against vendor invoice INV-00284,posted,USD
+JE-AP-00285,2026-08-03,2026-08,synthetic_accounts_payable,INV-00285,Vendor invoice INV-00285,posted,USD
+JE-PAY-00238,2026-08-03,2026-08,synthetic_accounts_payable,PAY-00238,Payment against vendor invoice INV-00285,posted,USD
+JE-AP-00286,2026-08-15,2026-08,synthetic_accounts_payable,INV-00286,Vendor invoice INV-00286,posted,USD
+JE-AP-00287,2026-08-13,2026-08,synthetic_accounts_payable,INV-00287,Vendor invoice INV-00287,posted,USD
+JE-PAY-00239,2026-08-27,2026-08,synthetic_accounts_payable,PAY-00239,Payment against vendor invoice INV-00287,posted,USD
+JE-AP-00288,2026-08-31,2026-08,synthetic_accounts_payable,INV-00288,Vendor invoice INV-00288,posted,USD
+JE-PAY-00240,2026-09-29,2026-09,synthetic_accounts_payable,PAY-00240,Payment against vendor invoice INV-00288,posted,USD
+JE-AP-00289,2026-08-04,2026-08,synthetic_accounts_payable,INV-00289,Vendor invoice INV-00289,posted,USD
+JE-PAY-00241,2026-08-20,2026-08,synthetic_accounts_payable,PAY-00241,Payment against vendor invoice INV-00289,posted,USD
+JE-AP-00290,2026-08-07,2026-08,synthetic_accounts_payable,INV-00290,Vendor invoice INV-00290,posted,USD
+JE-PAY-00242,2026-08-15,2026-08,synthetic_accounts_payable,PAY-00242,Payment against vendor invoice INV-00290,posted,USD
+JE-AP-00291,2026-08-19,2026-08,synthetic_accounts_payable,INV-00291,Vendor invoice INV-00291,posted,USD
+JE-PAY-00243,2026-08-26,2026-08,synthetic_accounts_payable,PAY-00243,Payment against vendor invoice INV-00291,posted,USD
+JE-AP-00292,2026-08-05,2026-08,synthetic_accounts_payable,INV-00292,Vendor invoice INV-00292,posted,USD
+JE-AP-00293,2026-08-02,2026-08,synthetic_accounts_payable,INV-00293,Vendor invoice INV-00293,posted,USD
+JE-PAY-00244,2026-08-16,2026-08,synthetic_accounts_payable,PAY-00244,Payment against vendor invoice INV-00293,posted,USD
+JE-AP-00294,2026-08-15,2026-08,synthetic_accounts_payable,INV-00294,Vendor invoice INV-00294,posted,USD
+JE-PAY-00245,2026-09-25,2026-09,synthetic_accounts_payable,PAY-00245,Payment against vendor invoice INV-00294,posted,USD
+JE-AP-00295,2026-08-31,2026-08,synthetic_accounts_payable,INV-00295,Vendor invoice INV-00295,posted,USD
+JE-PAY-00246,2026-10-22,2026-10,synthetic_accounts_payable,PAY-00246,Payment against vendor invoice INV-00295,posted,USD
+JE-AP-00296,2026-08-13,2026-08,synthetic_accounts_payable,INV-00296,Vendor invoice INV-00296,posted,USD
+JE-PAY-00247,2026-09-01,2026-09,synthetic_accounts_payable,PAY-00247,Payment against vendor invoice INV-00296,posted,USD
+JE-AP-00297,2026-08-04,2026-08,synthetic_accounts_payable,INV-00297,Vendor invoice INV-00297,posted,USD
+JE-PAY-00248,2026-08-16,2026-08,synthetic_accounts_payable,PAY-00248,Payment against vendor invoice INV-00297,posted,USD
+JE-AP-00298,2026-08-03,2026-08,synthetic_accounts_payable,INV-00298,Vendor invoice INV-00298,posted,USD
+JE-PAY-00249,2026-08-17,2026-08,synthetic_accounts_payable,PAY-00249,Payment against vendor invoice INV-00298,posted,USD
+JE-AP-00299,2026-08-06,2026-08,synthetic_accounts_payable,INV-00299,Vendor invoice INV-00299,posted,USD
+JE-AP-00300,2026-08-10,2026-08,synthetic_accounts_payable,INV-00300,Vendor invoice INV-00300,posted,USD
+JE-PAY-00250,2026-09-12,2026-09,synthetic_accounts_payable,PAY-00250,Payment against vendor invoice INV-00300,posted,USD
+JE-AP-00301,2026-08-14,2026-08,synthetic_accounts_payable,INV-00301,Vendor invoice INV-00301,posted,USD
+JE-PAY-00251,2026-08-31,2026-08,synthetic_accounts_payable,PAY-00251,Payment against vendor invoice INV-00301,posted,USD
+JE-AP-00302,2026-08-14,2026-08,synthetic_accounts_payable,INV-00302,Vendor invoice INV-00302,posted,USD
+JE-PAY-00252,2026-09-11,2026-09,synthetic_accounts_payable,PAY-00252,Payment against vendor invoice INV-00302,posted,USD
+JE-AP-00303,2026-08-22,2026-08,synthetic_accounts_payable,INV-00303,Vendor invoice INV-00303,posted,USD
+JE-PAY-00253,2026-09-03,2026-09,synthetic_accounts_payable,PAY-00253,Payment against vendor invoice INV-00303,posted,USD
+JE-AP-00304,2026-08-09,2026-08,synthetic_accounts_payable,INV-00304,Vendor invoice INV-00304,posted,USD
+JE-PAY-00254,2026-09-22,2026-09,synthetic_accounts_payable,PAY-00254,Payment against vendor invoice INV-00304,posted,USD
+JE-AP-00305,2026-08-04,2026-08,synthetic_accounts_payable,INV-00305,Vendor invoice INV-00305,posted,USD
+JE-PAY-00255,2026-08-09,2026-08,synthetic_accounts_payable,PAY-00255,Payment against vendor invoice INV-00305,posted,USD
+JE-AP-00306,2026-08-08,2026-08,synthetic_accounts_payable,INV-00306,Vendor invoice INV-00306,posted,USD
+JE-AP-00307,2026-08-05,2026-08,synthetic_accounts_payable,INV-00307,Vendor invoice INV-00307,posted,USD
+JE-AP-00308,2026-08-14,2026-08,synthetic_accounts_payable,INV-00308,Vendor invoice INV-00308,posted,USD
+JE-AP-00309,2026-08-17,2026-08,synthetic_accounts_payable,INV-00309,Vendor invoice INV-00309,posted,USD
+JE-AP-00310,2026-08-25,2026-08,synthetic_accounts_payable,INV-00310,Vendor invoice INV-00310,posted,USD
+JE-AP-00311,2026-08-11,2026-08,synthetic_accounts_payable,INV-00311,Vendor invoice INV-00311,posted,USD
+JE-PAY-00256,2026-08-23,2026-08,synthetic_accounts_payable,PAY-00256,Payment against vendor invoice INV-00311,posted,USD
+JE-AP-00312,2026-08-10,2026-08,synthetic_accounts_payable,INV-00312,Vendor invoice INV-00312,posted,USD
+JE-AP-00313,2026-08-09,2026-08,synthetic_accounts_payable,INV-00313,Vendor invoice INV-00313,posted,USD
+JE-PAY-00257,2026-08-23,2026-08,synthetic_accounts_payable,PAY-00257,Payment against vendor invoice INV-00313,posted,USD
+JE-AP-00314,2026-08-09,2026-08,synthetic_accounts_payable,INV-00314,Vendor invoice INV-00314,posted,USD
+JE-PAY-00258,2026-08-12,2026-08,synthetic_accounts_payable,PAY-00258,Payment against vendor invoice INV-00314,posted,USD
+JE-AP-00315,2026-08-10,2026-08,synthetic_accounts_payable,INV-00315,Vendor invoice INV-00315,posted,USD
+JE-PAY-00259,2026-10-08,2026-10,synthetic_accounts_payable,PAY-00259,Payment against vendor invoice INV-00315,posted,USD
+JE-AP-00316,2026-08-04,2026-08,synthetic_accounts_payable,INV-00316,Vendor invoice INV-00316,posted,USD
+JE-AP-00317,2026-08-17,2026-08,synthetic_accounts_payable,INV-00317,Vendor invoice INV-00317,posted,USD
+JE-PAY-00260,2026-09-22,2026-09,synthetic_accounts_payable,PAY-00260,Payment against vendor invoice INV-00317,posted,USD
+JE-AP-00318,2026-08-24,2026-08,synthetic_accounts_payable,INV-00318,Vendor invoice INV-00318,posted,USD
+JE-AP-00319,2026-08-07,2026-08,synthetic_accounts_payable,INV-00319,Vendor invoice INV-00319,posted,USD
+JE-PAY-00261,2026-09-05,2026-09,synthetic_accounts_payable,PAY-00261,Payment against vendor invoice INV-00319,posted,USD
+JE-AP-00320,2026-08-04,2026-08,synthetic_accounts_payable,INV-00320,Vendor invoice INV-00320,posted,USD
+JE-PAY-00262,2026-09-11,2026-09,synthetic_accounts_payable,PAY-00262,Payment against vendor invoice INV-00320,posted,USD
+JE-AP-00321,2026-09-04,2026-09,synthetic_accounts_payable,INV-00321,Vendor invoice INV-00321,posted,USD
+JE-PAY-00263,2026-09-23,2026-09,synthetic_accounts_payable,PAY-00263,Payment against vendor invoice INV-00321,posted,USD
+JE-AP-00322,2026-09-30,2026-09,synthetic_accounts_payable,INV-00322,Vendor invoice INV-00322,posted,USD
+JE-PAY-00264,2026-10-18,2026-10,synthetic_accounts_payable,PAY-00264,Payment against vendor invoice INV-00322,posted,USD
+JE-AP-00323,2026-09-19,2026-09,synthetic_accounts_payable,INV-00323,Vendor invoice INV-00323,posted,USD
+JE-PAY-00265,2026-09-23,2026-09,synthetic_accounts_payable,PAY-00265,Payment against vendor invoice INV-00323,posted,USD
+JE-AP-00324,2026-09-13,2026-09,synthetic_accounts_payable,INV-00324,Vendor invoice INV-00324,posted,USD
+JE-PAY-00266,2026-10-16,2026-10,synthetic_accounts_payable,PAY-00266,Payment against vendor invoice INV-00324,posted,USD
+JE-AP-00325,2026-09-22,2026-09,synthetic_accounts_payable,INV-00325,Vendor invoice INV-00325,posted,USD
+JE-AP-00326,2026-09-07,2026-09,synthetic_accounts_payable,INV-00326,Vendor invoice INV-00326,posted,USD
+JE-PAY-00267,2026-10-07,2026-10,synthetic_accounts_payable,PAY-00267,Payment against vendor invoice INV-00326,posted,USD
+JE-AP-00327,2026-09-20,2026-09,synthetic_accounts_payable,INV-00327,Vendor invoice INV-00327,posted,USD
+JE-PAY-00268,2026-09-22,2026-09,synthetic_accounts_payable,PAY-00268,Payment against vendor invoice INV-00327,posted,USD
+JE-AP-00328,2026-09-25,2026-09,synthetic_accounts_payable,INV-00328,Vendor invoice INV-00328,posted,USD
+JE-PAY-00269,2026-11-02,2026-11,synthetic_accounts_payable,PAY-00269,Payment against vendor invoice INV-00328,posted,USD
+JE-AP-00329,2026-09-21,2026-09,synthetic_accounts_payable,INV-00329,Vendor invoice INV-00329,posted,USD
+JE-PAY-00270,2026-10-11,2026-10,synthetic_accounts_payable,PAY-00270,Payment against vendor invoice INV-00329,posted,USD
+JE-AP-00330,2026-09-19,2026-09,synthetic_accounts_payable,INV-00330,Vendor invoice INV-00330,posted,USD
+JE-PAY-00271,2026-10-31,2026-10,synthetic_accounts_payable,PAY-00271,Payment against vendor invoice INV-00330,posted,USD
+JE-AP-00331,2026-09-21,2026-09,synthetic_accounts_payable,INV-00331,Vendor invoice INV-00331,posted,USD
+JE-PAY-00272,2026-10-02,2026-10,synthetic_accounts_payable,PAY-00272,Payment against vendor invoice INV-00331,posted,USD
+JE-AP-00332,2026-09-25,2026-09,synthetic_accounts_payable,INV-00332,Vendor invoice INV-00332,posted,USD
+JE-PAY-00273,2026-09-25,2026-09,synthetic_accounts_payable,PAY-00273,Payment against vendor invoice INV-00332,posted,USD
+JE-AP-00333,2026-09-18,2026-09,synthetic_accounts_payable,INV-00333,Vendor invoice INV-00333,posted,USD
+JE-PAY-00274,2026-10-15,2026-10,synthetic_accounts_payable,PAY-00274,Payment against vendor invoice INV-00333,posted,USD
+JE-AP-00334,2026-09-24,2026-09,synthetic_accounts_payable,INV-00334,Vendor invoice INV-00334,posted,USD
+JE-PAY-00275,2026-12-01,2026-12,synthetic_accounts_payable,PAY-00275,Payment against vendor invoice INV-00334,posted,USD
+JE-AP-00335,2026-09-26,2026-09,synthetic_accounts_payable,INV-00335,Vendor invoice INV-00335,posted,USD
+JE-PAY-00276,2026-11-04,2026-11,synthetic_accounts_payable,PAY-00276,Payment against vendor invoice INV-00335,posted,USD
+JE-AP-00336,2026-09-18,2026-09,synthetic_accounts_payable,INV-00336,Vendor invoice INV-00336,posted,USD
+JE-PAY-00277,2026-11-16,2026-11,synthetic_accounts_payable,PAY-00277,Payment against vendor invoice INV-00336,posted,USD
+JE-AP-00337,2026-09-01,2026-09,synthetic_accounts_payable,INV-00337,Vendor invoice INV-00337,posted,USD
+JE-PAY-00278,2026-09-21,2026-09,synthetic_accounts_payable,PAY-00278,Payment against vendor invoice INV-00337,posted,USD
+JE-AP-00338,2026-09-06,2026-09,synthetic_accounts_payable,INV-00338,Vendor invoice INV-00338,posted,USD
+JE-AP-00339,2026-09-25,2026-09,synthetic_accounts_payable,INV-00339,Vendor invoice INV-00339,posted,USD
+JE-PAY-00279,2026-10-17,2026-10,synthetic_accounts_payable,PAY-00279,Payment against vendor invoice INV-00339,posted,USD
+JE-AP-00340,2026-09-06,2026-09,synthetic_accounts_payable,INV-00340,Vendor invoice INV-00340,posted,USD
+JE-AP-00341,2026-09-14,2026-09,synthetic_accounts_payable,INV-00341,Vendor invoice INV-00341,posted,USD
+JE-PAY-00280,2026-11-05,2026-11,synthetic_accounts_payable,PAY-00280,Payment against vendor invoice INV-00341,posted,USD
+JE-AP-00342,2026-09-25,2026-09,synthetic_accounts_payable,INV-00342,Vendor invoice INV-00342,posted,USD
+JE-PAY-00281,2026-11-14,2026-11,synthetic_accounts_payable,PAY-00281,Payment against vendor invoice INV-00342,posted,USD
+JE-AP-00343,2026-09-13,2026-09,synthetic_accounts_payable,INV-00343,Vendor invoice INV-00343,posted,USD
+JE-PAY-00282,2026-10-05,2026-10,synthetic_accounts_payable,PAY-00282,Payment against vendor invoice INV-00343,posted,USD
+JE-AP-00344,2026-09-21,2026-09,synthetic_accounts_payable,INV-00344,Vendor invoice INV-00344,posted,USD
+JE-PAY-00283,2026-09-30,2026-09,synthetic_accounts_payable,PAY-00283,Payment against vendor invoice INV-00344,posted,USD
+JE-AP-00345,2026-09-17,2026-09,synthetic_accounts_payable,INV-00345,Vendor invoice INV-00345,posted,USD
+JE-PAY-00284,2026-10-10,2026-10,synthetic_accounts_payable,PAY-00284,Payment against vendor invoice INV-00345,posted,USD
+JE-AP-00346,2026-09-27,2026-09,synthetic_accounts_payable,INV-00346,Vendor invoice INV-00346,posted,USD
+JE-PAY-00285,2026-10-15,2026-10,synthetic_accounts_payable,PAY-00285,Payment against vendor invoice INV-00346,posted,USD
+JE-AP-00347,2026-09-03,2026-09,synthetic_accounts_payable,INV-00347,Vendor invoice INV-00347,posted,USD
+JE-PAY-00286,2026-09-14,2026-09,synthetic_accounts_payable,PAY-00286,Payment against vendor invoice INV-00347,posted,USD
+JE-AP-00348,2026-09-17,2026-09,synthetic_accounts_payable,INV-00348,Vendor invoice INV-00348,posted,USD
+JE-AP-00349,2026-09-19,2026-09,synthetic_accounts_payable,INV-00349,Vendor invoice INV-00349,posted,USD
+JE-PAY-00287,2026-09-22,2026-09,synthetic_accounts_payable,PAY-00287,Payment against vendor invoice INV-00349,posted,USD
+JE-AP-00350,2026-09-27,2026-09,synthetic_accounts_payable,INV-00350,Vendor invoice INV-00350,posted,USD
+JE-PAY-00288,2026-10-05,2026-10,synthetic_accounts_payable,PAY-00288,Payment against vendor invoice INV-00350,posted,USD
+JE-AP-00351,2026-09-13,2026-09,synthetic_accounts_payable,INV-00351,Vendor invoice INV-00351,posted,USD
+JE-PAY-00289,2026-09-25,2026-09,synthetic_accounts_payable,PAY-00289,Payment against vendor invoice INV-00351,posted,USD
+JE-AP-00352,2026-09-23,2026-09,synthetic_accounts_payable,INV-00352,Vendor invoice INV-00352,posted,USD
+JE-PAY-00290,2026-09-25,2026-09,synthetic_accounts_payable,PAY-00290,Payment against vendor invoice INV-00352,posted,USD
+JE-AP-00353,2026-09-11,2026-09,synthetic_accounts_payable,INV-00353,Vendor invoice INV-00353,posted,USD
+JE-PAY-00291,2026-09-19,2026-09,synthetic_accounts_payable,PAY-00291,Payment against vendor invoice INV-00353,posted,USD
+JE-AP-00354,2026-09-18,2026-09,synthetic_accounts_payable,INV-00354,Vendor invoice INV-00354,posted,USD
+JE-PAY-00292,2026-10-13,2026-10,synthetic_accounts_payable,PAY-00292,Payment against vendor invoice INV-00354,posted,USD
+JE-AP-00355,2026-09-17,2026-09,synthetic_accounts_payable,INV-00355,Vendor invoice INV-00355,posted,USD
+JE-PAY-00293,2026-10-15,2026-10,synthetic_accounts_payable,PAY-00293,Payment against vendor invoice INV-00355,posted,USD
+JE-AP-00356,2026-09-03,2026-09,synthetic_accounts_payable,INV-00356,Vendor invoice INV-00356,posted,USD
+JE-PAY-00294,2026-09-11,2026-09,synthetic_accounts_payable,PAY-00294,Payment against vendor invoice INV-00356,posted,USD
+JE-AP-00357,2026-09-10,2026-09,synthetic_accounts_payable,INV-00357,Vendor invoice INV-00357,posted,USD
+JE-PAY-00295,2026-09-15,2026-09,synthetic_accounts_payable,PAY-00295,Payment against vendor invoice INV-00357,posted,USD
+JE-AP-00358,2026-09-18,2026-09,synthetic_accounts_payable,INV-00358,Vendor invoice INV-00358,posted,USD
+JE-AP-00359,2026-09-24,2026-09,synthetic_accounts_payable,INV-00359,Vendor invoice INV-00359,posted,USD
+JE-AP-00360,2026-09-23,2026-09,synthetic_accounts_payable,INV-00360,Vendor invoice INV-00360,posted,USD
+JE-PAY-00296,2026-10-09,2026-10,synthetic_accounts_payable,PAY-00296,Payment against vendor invoice INV-00360,posted,USD
+JE-AP-00361,2026-10-07,2026-10,synthetic_accounts_payable,INV-00361,Vendor invoice INV-00361,posted,USD
+JE-PAY-00297,2026-10-30,2026-10,synthetic_accounts_payable,PAY-00297,Payment against vendor invoice INV-00361,posted,USD
+JE-AP-00362,2026-10-21,2026-10,synthetic_accounts_payable,INV-00362,Vendor invoice INV-00362,posted,USD
+JE-PAY-00298,2026-11-20,2026-11,synthetic_accounts_payable,PAY-00298,Payment against vendor invoice INV-00362,posted,USD
+JE-AP-00363,2026-10-02,2026-10,synthetic_accounts_payable,INV-00363,Vendor invoice INV-00363,posted,USD
+JE-AP-00364,2026-10-08,2026-10,synthetic_accounts_payable,INV-00364,Vendor invoice INV-00364,posted,USD
+JE-PAY-00299,2026-11-08,2026-11,synthetic_accounts_payable,PAY-00299,Payment against vendor invoice INV-00364,posted,USD
+JE-AP-00365,2026-10-02,2026-10,synthetic_accounts_payable,INV-00365,Vendor invoice INV-00365,posted,USD
+JE-PAY-00300,2026-10-03,2026-10,synthetic_accounts_payable,PAY-00300,Payment against vendor invoice INV-00365,posted,USD
+JE-AP-00366,2026-10-09,2026-10,synthetic_accounts_payable,INV-00366,Vendor invoice INV-00366,posted,USD
+JE-PAY-00301,2026-10-15,2026-10,synthetic_accounts_payable,PAY-00301,Payment against vendor invoice INV-00366,posted,USD
+JE-AP-00367,2026-10-21,2026-10,synthetic_accounts_payable,INV-00367,Vendor invoice INV-00367,posted,USD
+JE-PAY-00302,2026-12-02,2026-12,synthetic_accounts_payable,PAY-00302,Payment against vendor invoice INV-00367,posted,USD
+JE-AP-00368,2026-10-12,2026-10,synthetic_accounts_payable,INV-00368,Vendor invoice INV-00368,posted,USD
+JE-AP-00369,2026-10-17,2026-10,synthetic_accounts_payable,INV-00369,Vendor invoice INV-00369,posted,USD
+JE-PAY-00303,2026-11-04,2026-11,synthetic_accounts_payable,PAY-00303,Payment against vendor invoice INV-00369,posted,USD
+JE-AP-00370,2026-10-13,2026-10,synthetic_accounts_payable,INV-00370,Vendor invoice INV-00370,posted,USD
+JE-PAY-00304,2026-11-19,2026-11,synthetic_accounts_payable,PAY-00304,Payment against vendor invoice INV-00370,posted,USD
+JE-AP-00371,2026-10-07,2026-10,synthetic_accounts_payable,INV-00371,Vendor invoice INV-00371,posted,USD
+JE-PAY-00305,2026-12-01,2026-12,synthetic_accounts_payable,PAY-00305,Payment against vendor invoice INV-00371,posted,USD
+JE-AP-00372,2026-10-13,2026-10,synthetic_accounts_payable,INV-00372,Vendor invoice INV-00372,posted,USD
+JE-PAY-00306,2026-10-25,2026-10,synthetic_accounts_payable,PAY-00306,Payment against vendor invoice INV-00372,posted,USD
+JE-AP-00373,2026-10-29,2026-10,synthetic_accounts_payable,INV-00373,Vendor invoice INV-00373,posted,USD
+JE-AP-00374,2026-10-09,2026-10,synthetic_accounts_payable,INV-00374,Vendor invoice INV-00374,posted,USD
+JE-PAY-00307,2026-10-23,2026-10,synthetic_accounts_payable,PAY-00307,Payment against vendor invoice INV-00374,posted,USD
+JE-AP-00375,2026-10-04,2026-10,synthetic_accounts_payable,INV-00375,Vendor invoice INV-00375,posted,USD
+JE-PAY-00308,2026-10-28,2026-10,synthetic_accounts_payable,PAY-00308,Payment against vendor invoice INV-00375,posted,USD
+JE-AP-00376,2026-10-22,2026-10,synthetic_accounts_payable,INV-00376,Vendor invoice INV-00376,posted,USD
+JE-PAY-00309,2026-11-28,2026-11,synthetic_accounts_payable,PAY-00309,Payment against vendor invoice INV-00376,posted,USD
+JE-AP-00377,2026-10-28,2026-10,synthetic_accounts_payable,INV-00377,Vendor invoice INV-00377,posted,USD
+JE-PAY-00310,2026-11-15,2026-11,synthetic_accounts_payable,PAY-00310,Payment against vendor invoice INV-00377,posted,USD
+JE-AP-00378,2026-10-04,2026-10,synthetic_accounts_payable,INV-00378,Vendor invoice INV-00378,posted,USD
+JE-PAY-00311,2026-10-10,2026-10,synthetic_accounts_payable,PAY-00311,Payment against vendor invoice INV-00378,posted,USD
+JE-AP-00379,2026-10-29,2026-10,synthetic_accounts_payable,INV-00379,Vendor invoice INV-00379,posted,USD
+JE-PAY-00312,2026-12-10,2026-12,synthetic_accounts_payable,PAY-00312,Payment against vendor invoice INV-00379,posted,USD
+JE-AP-00380,2026-10-19,2026-10,synthetic_accounts_payable,INV-00380,Vendor invoice INV-00380,posted,USD
+JE-PAY-00313,2026-10-22,2026-10,synthetic_accounts_payable,PAY-00313,Payment against vendor invoice INV-00380,posted,USD
+JE-AP-00381,2026-10-23,2026-10,synthetic_accounts_payable,INV-00381,Vendor invoice INV-00381,posted,USD
+JE-PAY-00314,2026-11-05,2026-11,synthetic_accounts_payable,PAY-00314,Payment against vendor invoice INV-00381,posted,USD
+JE-AP-00382,2026-10-01,2026-10,synthetic_accounts_payable,INV-00382,Vendor invoice INV-00382,posted,USD
+JE-PAY-00315,2026-10-12,2026-10,synthetic_accounts_payable,PAY-00315,Payment against vendor invoice INV-00382,posted,USD
+JE-AP-00383,2026-10-25,2026-10,synthetic_accounts_payable,INV-00383,Vendor invoice INV-00383,posted,USD
+JE-AP-00384,2026-10-22,2026-10,synthetic_accounts_payable,INV-00384,Vendor invoice INV-00384,posted,USD
+JE-PAY-00316,2026-11-23,2026-11,synthetic_accounts_payable,PAY-00316,Payment against vendor invoice INV-00384,posted,USD
+JE-AP-00385,2026-10-18,2026-10,synthetic_accounts_payable,INV-00385,Vendor invoice INV-00385,posted,USD
+JE-PAY-00317,2026-10-26,2026-10,synthetic_accounts_payable,PAY-00317,Payment against vendor invoice INV-00385,posted,USD
+JE-AP-00386,2026-10-02,2026-10,synthetic_accounts_payable,INV-00386,Vendor invoice INV-00386,posted,USD
+JE-PAY-00318,2026-10-03,2026-10,synthetic_accounts_payable,PAY-00318,Payment against vendor invoice INV-00386,posted,USD
+JE-AP-00387,2026-10-27,2026-10,synthetic_accounts_payable,INV-00387,Vendor invoice INV-00387,posted,USD
+JE-PAY-00319,2026-10-31,2026-10,synthetic_accounts_payable,PAY-00319,Payment against vendor invoice INV-00387,posted,USD
+JE-AP-00388,2026-10-18,2026-10,synthetic_accounts_payable,INV-00388,Vendor invoice INV-00388,posted,USD
+JE-PAY-00320,2026-11-02,2026-11,synthetic_accounts_payable,PAY-00320,Payment against vendor invoice INV-00388,posted,USD
+JE-AP-00389,2026-10-01,2026-10,synthetic_accounts_payable,INV-00389,Vendor invoice INV-00389,posted,USD
+JE-PAY-00321,2026-10-16,2026-10,synthetic_accounts_payable,PAY-00321,Payment against vendor invoice INV-00389,posted,USD
+JE-AP-00390,2026-10-30,2026-10,synthetic_accounts_payable,INV-00390,Vendor invoice INV-00390,posted,USD
+JE-PAY-00322,2026-11-01,2026-11,synthetic_accounts_payable,PAY-00322,Payment against vendor invoice INV-00390,posted,USD
+JE-AP-00391,2026-10-25,2026-10,synthetic_accounts_payable,INV-00391,Vendor invoice INV-00391,posted,USD
+JE-PAY-00323,2026-11-10,2026-11,synthetic_accounts_payable,PAY-00323,Payment against vendor invoice INV-00391,posted,USD
+JE-AP-00392,2026-10-05,2026-10,synthetic_accounts_payable,INV-00392,Vendor invoice INV-00392,posted,USD
+JE-PAY-00324,2026-11-06,2026-11,synthetic_accounts_payable,PAY-00324,Payment against vendor invoice INV-00392,posted,USD
+JE-AP-00393,2026-10-05,2026-10,synthetic_accounts_payable,INV-00393,Vendor invoice INV-00393,posted,USD
+JE-PAY-00325,2026-10-05,2026-10,synthetic_accounts_payable,PAY-00325,Payment against vendor invoice INV-00393,posted,USD
+JE-AP-00394,2026-10-07,2026-10,synthetic_accounts_payable,INV-00394,Vendor invoice INV-00394,posted,USD
+JE-PAY-00326,2026-10-21,2026-10,synthetic_accounts_payable,PAY-00326,Payment against vendor invoice INV-00394,posted,USD
+JE-AP-00395,2026-10-30,2026-10,synthetic_accounts_payable,INV-00395,Vendor invoice INV-00395,posted,USD
+JE-PAY-00327,2026-11-08,2026-11,synthetic_accounts_payable,PAY-00327,Payment against vendor invoice INV-00395,posted,USD
+JE-AP-00396,2026-10-02,2026-10,synthetic_accounts_payable,INV-00396,Vendor invoice INV-00396,posted,USD
+JE-PAY-00328,2026-10-20,2026-10,synthetic_accounts_payable,PAY-00328,Payment against vendor invoice INV-00396,posted,USD
+JE-AP-00397,2026-10-12,2026-10,synthetic_accounts_payable,INV-00397,Vendor invoice INV-00397,posted,USD
+JE-PAY-00329,2026-10-23,2026-10,synthetic_accounts_payable,PAY-00329,Payment against vendor invoice INV-00397,posted,USD
+JE-AP-00398,2026-10-30,2026-10,synthetic_accounts_payable,INV-00398,Vendor invoice INV-00398,posted,USD
+JE-PAY-00330,2026-12-07,2026-12,synthetic_accounts_payable,PAY-00330,Payment against vendor invoice INV-00398,posted,USD
+JE-AP-00399,2026-10-02,2026-10,synthetic_accounts_payable,INV-00399,Vendor invoice INV-00399,posted,USD
+JE-PAY-00331,2026-10-28,2026-10,synthetic_accounts_payable,PAY-00331,Payment against vendor invoice INV-00399,posted,USD
+JE-AP-00400,2026-10-17,2026-10,synthetic_accounts_payable,INV-00400,Vendor invoice INV-00400,posted,USD
+JE-PAY-00332,2026-10-25,2026-10,synthetic_accounts_payable,PAY-00332,Payment against vendor invoice INV-00400,posted,USD
+JE-AP-00401,2026-11-09,2026-11,synthetic_accounts_payable,INV-00401,Vendor invoice INV-00401,posted,USD
+JE-PAY-00333,2026-11-18,2026-11,synthetic_accounts_payable,PAY-00333,Payment against vendor invoice INV-00401,posted,USD
+JE-AP-00402,2026-11-04,2026-11,synthetic_accounts_payable,INV-00402,Vendor invoice INV-00402,posted,USD
+JE-PAY-00334,2026-11-11,2026-11,synthetic_accounts_payable,PAY-00334,Payment against vendor invoice INV-00402,posted,USD
+JE-AP-00403,2026-11-04,2026-11,synthetic_accounts_payable,INV-00403,Vendor invoice INV-00403,posted,USD
+JE-AP-00404,2026-11-30,2026-11,synthetic_accounts_payable,INV-00404,Vendor invoice INV-00404,posted,USD
+JE-PAY-00335,2026-12-14,2026-12,synthetic_accounts_payable,PAY-00335,Payment against vendor invoice INV-00404,posted,USD
+JE-AP-00405,2026-11-24,2026-11,synthetic_accounts_payable,INV-00405,Vendor invoice INV-00405,posted,USD
+JE-PAY-00336,2026-12-23,2026-12,synthetic_accounts_payable,PAY-00336,Payment against vendor invoice INV-00405,posted,USD
+JE-AP-00406,2026-11-24,2026-11,synthetic_accounts_payable,INV-00406,Vendor invoice INV-00406,posted,USD
+JE-PAY-00337,2026-12-26,2026-12,synthetic_accounts_payable,PAY-00337,Payment against vendor invoice INV-00406,posted,USD
+JE-AP-00407,2026-11-18,2026-11,synthetic_accounts_payable,INV-00407,Vendor invoice INV-00407,posted,USD
+JE-PAY-00338,2026-12-17,2026-12,synthetic_accounts_payable,PAY-00338,Payment against vendor invoice INV-00407,posted,USD
+JE-AP-00408,2026-11-09,2026-11,synthetic_accounts_payable,INV-00408,Vendor invoice INV-00408,posted,USD
+JE-AP-00409,2026-11-15,2026-11,synthetic_accounts_payable,INV-00409,Vendor invoice INV-00409,posted,USD
+JE-PAY-00339,2026-12-02,2026-12,synthetic_accounts_payable,PAY-00339,Payment against vendor invoice INV-00409,posted,USD
+JE-AP-00410,2026-11-17,2026-11,synthetic_accounts_payable,INV-00410,Vendor invoice INV-00410,posted,USD
+JE-PAY-00340,2026-11-22,2026-11,synthetic_accounts_payable,PAY-00340,Payment against vendor invoice INV-00410,posted,USD
+JE-AP-00411,2026-11-10,2026-11,synthetic_accounts_payable,INV-00411,Vendor invoice INV-00411,posted,USD
+JE-AP-00412,2026-11-06,2026-11,synthetic_accounts_payable,INV-00412,Vendor invoice INV-00412,posted,USD
+JE-PAY-00341,2026-12-07,2026-12,synthetic_accounts_payable,PAY-00341,Payment against vendor invoice INV-00412,posted,USD
+JE-AP-00413,2026-11-09,2026-11,synthetic_accounts_payable,INV-00413,Vendor invoice INV-00413,posted,USD
+JE-PAY-00342,2026-11-28,2026-11,synthetic_accounts_payable,PAY-00342,Payment against vendor invoice INV-00413,posted,USD
+JE-AP-00414,2026-11-16,2026-11,synthetic_accounts_payable,INV-00414,Vendor invoice INV-00414,posted,USD
+JE-PAY-00343,2026-12-02,2026-12,synthetic_accounts_payable,PAY-00343,Payment against vendor invoice INV-00414,posted,USD
+JE-AP-00415,2026-11-19,2026-11,synthetic_accounts_payable,INV-00415,Vendor invoice INV-00415,posted,USD
+JE-AP-00416,2026-11-08,2026-11,synthetic_accounts_payable,INV-00416,Vendor invoice INV-00416,posted,USD
+JE-PAY-00344,2026-11-21,2026-11,synthetic_accounts_payable,PAY-00344,Payment against vendor invoice INV-00416,posted,USD
+JE-AP-00417,2026-11-03,2026-11,synthetic_accounts_payable,INV-00417,Vendor invoice INV-00417,posted,USD
+JE-PAY-00345,2026-12-26,2026-12,synthetic_accounts_payable,PAY-00345,Payment against vendor invoice INV-00417,posted,USD
+JE-AP-00418,2026-11-16,2026-11,synthetic_accounts_payable,INV-00418,Vendor invoice INV-00418,posted,USD
+JE-AP-00419,2026-11-05,2026-11,synthetic_accounts_payable,INV-00419,Vendor invoice INV-00419,posted,USD
+JE-PAY-00346,2026-12-19,2026-12,synthetic_accounts_payable,PAY-00346,Payment against vendor invoice INV-00419,posted,USD
+JE-AP-00420,2026-11-14,2026-11,synthetic_accounts_payable,INV-00420,Vendor invoice INV-00420,posted,USD
+JE-PAY-00347,2026-12-09,2026-12,synthetic_accounts_payable,PAY-00347,Payment against vendor invoice INV-00420,posted,USD
+JE-AP-00421,2026-11-10,2026-11,synthetic_accounts_payable,INV-00421,Vendor invoice INV-00421,posted,USD
+JE-PAY-00348,2026-11-18,2026-11,synthetic_accounts_payable,PAY-00348,Payment against vendor invoice INV-00421,posted,USD
+JE-AP-00422,2026-11-21,2026-11,synthetic_accounts_payable,INV-00422,Vendor invoice INV-00422,posted,USD
+JE-PAY-00349,2026-12-20,2026-12,synthetic_accounts_payable,PAY-00349,Payment against vendor invoice INV-00422,posted,USD
+JE-AP-00423,2026-11-24,2026-11,synthetic_accounts_payable,INV-00423,Vendor invoice INV-00423,posted,USD
+JE-PAY-00350,2026-12-30,2026-12,synthetic_accounts_payable,PAY-00350,Payment against vendor invoice INV-00423,posted,USD
+JE-AP-00424,2026-11-13,2026-11,synthetic_accounts_payable,INV-00424,Vendor invoice INV-00424,posted,USD
+JE-AP-00425,2026-11-13,2026-11,synthetic_accounts_payable,INV-00425,Vendor invoice INV-00425,posted,USD
+JE-PAY-00351,2026-11-18,2026-11,synthetic_accounts_payable,PAY-00351,Payment against vendor invoice INV-00425,posted,USD
+JE-AP-00426,2026-11-23,2026-11,synthetic_accounts_payable,INV-00426,Vendor invoice INV-00426,posted,USD
+JE-PAY-00352,2026-12-31,2026-12,synthetic_accounts_payable,PAY-00352,Payment against vendor invoice INV-00426,posted,USD
+JE-AP-00427,2026-11-21,2026-11,synthetic_accounts_payable,INV-00427,Vendor invoice INV-00427,posted,USD
+JE-PAY-00353,2026-11-21,2026-11,synthetic_accounts_payable,PAY-00353,Payment against vendor invoice INV-00427,posted,USD
+JE-AP-00428,2026-11-04,2026-11,synthetic_accounts_payable,INV-00428,Vendor invoice INV-00428,posted,USD
+JE-PAY-00354,2026-12-30,2026-12,synthetic_accounts_payable,PAY-00354,Payment against vendor invoice INV-00428,posted,USD
+JE-AP-00429,2026-11-13,2026-11,synthetic_accounts_payable,INV-00429,Vendor invoice INV-00429,posted,USD
+JE-PAY-00355,2026-12-11,2026-12,synthetic_accounts_payable,PAY-00355,Payment against vendor invoice INV-00429,posted,USD
+JE-AP-00430,2026-11-22,2026-11,synthetic_accounts_payable,INV-00430,Vendor invoice INV-00430,posted,USD
+JE-PAY-00356,2026-12-02,2026-12,synthetic_accounts_payable,PAY-00356,Payment against vendor invoice INV-00430,posted,USD
+JE-AP-00431,2026-11-12,2026-11,synthetic_accounts_payable,INV-00431,Vendor invoice INV-00431,posted,USD
+JE-PAY-00357,2026-12-02,2026-12,synthetic_accounts_payable,PAY-00357,Payment against vendor invoice INV-00431,posted,USD
+JE-AP-00432,2026-11-12,2026-11,synthetic_accounts_payable,INV-00432,Vendor invoice INV-00432,posted,USD
+JE-PAY-00358,2026-11-22,2026-11,synthetic_accounts_payable,PAY-00358,Payment against vendor invoice INV-00432,posted,USD
+JE-AP-00433,2026-11-28,2026-11,synthetic_accounts_payable,INV-00433,Vendor invoice INV-00433,posted,USD
+JE-AP-00434,2026-11-20,2026-11,synthetic_accounts_payable,INV-00434,Vendor invoice INV-00434,posted,USD
+JE-PAY-00359,2026-11-20,2026-11,synthetic_accounts_payable,PAY-00359,Payment against vendor invoice INV-00434,posted,USD
+JE-AP-00435,2026-11-29,2026-11,synthetic_accounts_payable,INV-00435,Vendor invoice INV-00435,posted,USD
+JE-PAY-00360,2026-12-06,2026-12,synthetic_accounts_payable,PAY-00360,Payment against vendor invoice INV-00435,posted,USD
+JE-AP-00436,2026-11-23,2026-11,synthetic_accounts_payable,INV-00436,Vendor invoice INV-00436,posted,USD
+JE-AP-00437,2026-11-20,2026-11,synthetic_accounts_payable,INV-00437,Vendor invoice INV-00437,posted,USD
+JE-PAY-00361,2026-12-29,2026-12,synthetic_accounts_payable,PAY-00361,Payment against vendor invoice INV-00437,posted,USD
+JE-AP-00438,2026-11-13,2026-11,synthetic_accounts_payable,INV-00438,Vendor invoice INV-00438,posted,USD
+JE-PAY-00362,2026-12-16,2026-12,synthetic_accounts_payable,PAY-00362,Payment against vendor invoice INV-00438,posted,USD
+JE-AP-00439,2026-11-28,2026-11,synthetic_accounts_payable,INV-00439,Vendor invoice INV-00439,posted,USD
+JE-PAY-00363,2026-12-25,2026-12,synthetic_accounts_payable,PAY-00363,Payment against vendor invoice INV-00439,posted,USD
+JE-AP-00440,2026-11-24,2026-11,synthetic_accounts_payable,INV-00440,Vendor invoice INV-00440,posted,USD
+JE-PAY-00364,2026-12-07,2026-12,synthetic_accounts_payable,PAY-00364,Payment against vendor invoice INV-00440,posted,USD
+JE-AP-00441,2026-12-22,2026-12,synthetic_accounts_payable,INV-00441,Vendor invoice INV-00441,posted,USD
+JE-PAY-00365,2026-12-22,2026-12,synthetic_accounts_payable,PAY-00365,Payment against vendor invoice INV-00441,posted,USD
+JE-AP-00442,2026-12-12,2026-12,synthetic_accounts_payable,INV-00442,Vendor invoice INV-00442,posted,USD
+JE-PAY-00366,2026-12-19,2026-12,synthetic_accounts_payable,PAY-00366,Payment against vendor invoice INV-00442,posted,USD
+JE-AP-00443,2026-12-22,2026-12,synthetic_accounts_payable,INV-00443,Vendor invoice INV-00443,posted,USD
+JE-PAY-00367,2026-12-24,2026-12,synthetic_accounts_payable,PAY-00367,Payment against vendor invoice INV-00443,posted,USD
+JE-AP-00444,2026-12-29,2026-12,synthetic_accounts_payable,INV-00444,Vendor invoice INV-00444,posted,USD
+JE-PAY-00368,2026-12-30,2026-12,synthetic_accounts_payable,PAY-00368,Payment against vendor invoice INV-00444,posted,USD
+JE-AP-00445,2026-12-08,2026-12,synthetic_accounts_payable,INV-00445,Vendor invoice INV-00445,posted,USD
+JE-PAY-00369,2026-12-29,2026-12,synthetic_accounts_payable,PAY-00369,Payment against vendor invoice INV-00445,posted,USD
+JE-AP-00446,2026-12-07,2026-12,synthetic_accounts_payable,INV-00446,Vendor invoice INV-00446,posted,USD
+JE-PAY-00370,2026-12-16,2026-12,synthetic_accounts_payable,PAY-00370,Payment against vendor invoice INV-00446,posted,USD
+JE-AP-00447,2026-12-21,2026-12,synthetic_accounts_payable,INV-00447,Vendor invoice INV-00447,posted,USD
+JE-PAY-00371,2026-12-31,2026-12,synthetic_accounts_payable,PAY-00371,Payment against vendor invoice INV-00447,posted,USD
+JE-AP-00448,2026-12-25,2026-12,synthetic_accounts_payable,INV-00448,Vendor invoice INV-00448,posted,USD
+JE-PAY-00372,2026-12-25,2026-12,synthetic_accounts_payable,PAY-00372,Payment against vendor invoice INV-00448,posted,USD
+JE-AP-00449,2026-12-27,2026-12,synthetic_accounts_payable,INV-00449,Vendor invoice INV-00449,posted,USD
+JE-PAY-00373,2026-12-31,2026-12,synthetic_accounts_payable,PAY-00373,Payment against vendor invoice INV-00449,posted,USD
+JE-AP-00450,2026-12-20,2026-12,synthetic_accounts_payable,INV-00450,Vendor invoice INV-00450,posted,USD
+JE-PAY-00374,2026-12-28,2026-12,synthetic_accounts_payable,PAY-00374,Payment against vendor invoice INV-00450,posted,USD
+JE-AP-00451,2026-12-02,2026-12,synthetic_accounts_payable,INV-00451,Vendor invoice INV-00451,posted,USD
+JE-PAY-00375,2026-12-11,2026-12,synthetic_accounts_payable,PAY-00375,Payment against vendor invoice INV-00451,posted,USD
+JE-AP-00452,2026-12-03,2026-12,synthetic_accounts_payable,INV-00452,Vendor invoice INV-00452,posted,USD
+JE-PAY-00376,2026-12-16,2026-12,synthetic_accounts_payable,PAY-00376,Payment against vendor invoice INV-00452,posted,USD
+JE-AP-00453,2026-12-06,2026-12,synthetic_accounts_payable,INV-00453,Vendor invoice INV-00453,posted,USD
+JE-PAY-00377,2026-12-28,2026-12,synthetic_accounts_payable,PAY-00377,Payment against vendor invoice INV-00453,posted,USD
+JE-AP-00454,2026-12-28,2026-12,synthetic_accounts_payable,INV-00454,Vendor invoice INV-00454,posted,USD
+JE-PAY-00378,2026-12-28,2026-12,synthetic_accounts_payable,PAY-00378,Payment against vendor invoice INV-00454,posted,USD
+JE-AP-00455,2026-12-25,2026-12,synthetic_accounts_payable,INV-00455,Vendor invoice INV-00455,posted,USD
+JE-AP-00456,2026-12-03,2026-12,synthetic_accounts_payable,INV-00456,Vendor invoice INV-00456,posted,USD
+JE-PAY-00379,2026-12-06,2026-12,synthetic_accounts_payable,PAY-00379,Payment against vendor invoice INV-00456,posted,USD
+JE-AP-00457,2026-12-10,2026-12,synthetic_accounts_payable,INV-00457,Vendor invoice INV-00457,posted,USD
+JE-PAY-00380,2026-12-21,2026-12,synthetic_accounts_payable,PAY-00380,Payment against vendor invoice INV-00457,posted,USD
+JE-AP-00458,2026-12-27,2026-12,synthetic_accounts_payable,INV-00458,Vendor invoice INV-00458,posted,USD
+JE-AP-00459,2026-12-26,2026-12,synthetic_accounts_payable,INV-00459,Vendor invoice INV-00459,posted,USD
+JE-PAY-00381,2026-12-27,2026-12,synthetic_accounts_payable,PAY-00381,Payment against vendor invoice INV-00459,posted,USD
+JE-AP-00460,2026-12-20,2026-12,synthetic_accounts_payable,INV-00460,Vendor invoice INV-00460,posted,USD
+JE-PAY-00382,2026-12-21,2026-12,synthetic_accounts_payable,PAY-00382,Payment against vendor invoice INV-00460,posted,USD
+JE-AP-00461,2026-12-08,2026-12,synthetic_accounts_payable,INV-00461,Vendor invoice INV-00461,posted,USD
+JE-PAY-00383,2026-12-31,2026-12,synthetic_accounts_payable,PAY-00383,Payment against vendor invoice INV-00461,posted,USD
+JE-AP-00462,2026-12-22,2026-12,synthetic_accounts_payable,INV-00462,Vendor invoice INV-00462,posted,USD
+JE-AP-00463,2026-12-16,2026-12,synthetic_accounts_payable,INV-00463,Vendor invoice INV-00463,posted,USD
+JE-PAY-00384,2026-12-29,2026-12,synthetic_accounts_payable,PAY-00384,Payment against vendor invoice INV-00463,posted,USD
+JE-AP-00464,2026-12-16,2026-12,synthetic_accounts_payable,INV-00464,Vendor invoice INV-00464,posted,USD
+JE-PAY-00385,2026-12-17,2026-12,synthetic_accounts_payable,PAY-00385,Payment against vendor invoice INV-00464,posted,USD
+JE-AP-00465,2026-12-23,2026-12,synthetic_accounts_payable,INV-00465,Vendor invoice INV-00465,posted,USD
+JE-PAY-00386,2026-12-24,2026-12,synthetic_accounts_payable,PAY-00386,Payment against vendor invoice INV-00465,posted,USD
+JE-AP-00466,2026-12-22,2026-12,synthetic_accounts_payable,INV-00466,Vendor invoice INV-00466,posted,USD
+JE-PAY-00387,2026-12-31,2026-12,synthetic_accounts_payable,PAY-00387,Payment against vendor invoice INV-00466,posted,USD
+JE-AP-00467,2026-12-27,2026-12,synthetic_accounts_payable,INV-00467,Vendor invoice INV-00467,posted,USD
+JE-PAY-00388,2026-12-28,2026-12,synthetic_accounts_payable,PAY-00388,Payment against vendor invoice INV-00467,posted,USD
+JE-AP-00468,2026-12-03,2026-12,synthetic_accounts_payable,INV-00468,Vendor invoice INV-00468,posted,USD
+JE-PAY-00389,2026-12-06,2026-12,synthetic_accounts_payable,PAY-00389,Payment against vendor invoice INV-00468,posted,USD
+JE-AP-00469,2026-12-14,2026-12,synthetic_accounts_payable,INV-00469,Vendor invoice INV-00469,posted,USD
+JE-PAY-00390,2026-12-25,2026-12,synthetic_accounts_payable,PAY-00390,Payment against vendor invoice INV-00469,posted,USD
+JE-AP-00470,2026-12-04,2026-12,synthetic_accounts_payable,INV-00470,Vendor invoice INV-00470,posted,USD
+JE-AP-00471,2026-12-30,2026-12,synthetic_accounts_payable,INV-00471,Vendor invoice INV-00471,posted,USD
+JE-AP-00472,2026-12-24,2026-12,synthetic_accounts_payable,INV-00472,Vendor invoice INV-00472,posted,USD
+JE-PAY-00391,2026-12-30,2026-12,synthetic_accounts_payable,PAY-00391,Payment against vendor invoice INV-00472,posted,USD
+JE-AP-00473,2026-12-14,2026-12,synthetic_accounts_payable,INV-00473,Vendor invoice INV-00473,posted,USD
+JE-PAY-00392,2026-12-29,2026-12,synthetic_accounts_payable,PAY-00392,Payment against vendor invoice INV-00473,posted,USD
+JE-AP-00474,2026-12-15,2026-12,synthetic_accounts_payable,INV-00474,Vendor invoice INV-00474,posted,USD
+JE-PAY-00393,2026-12-20,2026-12,synthetic_accounts_payable,PAY-00393,Payment against vendor invoice INV-00474,posted,USD
+JE-AP-00475,2026-12-18,2026-12,synthetic_accounts_payable,INV-00475,Vendor invoice INV-00475,posted,USD
+JE-PAY-00394,2026-12-25,2026-12,synthetic_accounts_payable,PAY-00394,Payment against vendor invoice INV-00475,posted,USD
+JE-AP-00476,2026-12-27,2026-12,synthetic_accounts_payable,INV-00476,Vendor invoice INV-00476,posted,USD
+JE-PAY-00395,2026-12-30,2026-12,synthetic_accounts_payable,PAY-00395,Payment against vendor invoice INV-00476,posted,USD
+JE-AP-00477,2026-12-02,2026-12,synthetic_accounts_payable,INV-00477,Vendor invoice INV-00477,posted,USD
+JE-PAY-00396,2026-12-24,2026-12,synthetic_accounts_payable,PAY-00396,Payment against vendor invoice INV-00477,posted,USD
+JE-AP-00478,2026-12-08,2026-12,synthetic_accounts_payable,INV-00478,Vendor invoice INV-00478,posted,USD
+JE-PAY-00397,2026-12-09,2026-12,synthetic_accounts_payable,PAY-00397,Payment against vendor invoice INV-00478,posted,USD
+JE-AP-00479,2026-12-13,2026-12,synthetic_accounts_payable,INV-00479,Vendor invoice INV-00479,posted,USD
+JE-PAY-00398,2026-12-14,2026-12,synthetic_accounts_payable,PAY-00398,Payment against vendor invoice INV-00479,posted,USD
+JE-AP-00480,2026-12-09,2026-12,synthetic_accounts_payable,INV-00480,Vendor invoice INV-00480,posted,USD
+JE-PAY-00399,2026-12-09,2026-12,synthetic_accounts_payable,PAY-00399,Payment against vendor invoice INV-00480,posted,USD

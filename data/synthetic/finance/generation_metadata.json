@@ -1,0 +1,42 @@
+{
+  "dataset": "Puffy Enterprise Finance Synthetic Dataset",
+  "version": "1.0.0",
+  "generated_at_utc": "2026-12-23T12:30:36+00:00",
+  "seed": 20261223,
+  "currency": "USD",
+  "period_start": "2026-01-01",
+  "period_end": "2026-12-31",
+  "accounting_basis": "accrual",
+  "journal_policy": "double_entry",
+  "commerce_source_note": "Monthly commerce journals are synthetic scenarios. They are not reconciled to Shopify V2 source transactions.",
+  "row_counts": {
+    "chart_of_accounts": 18,
+    "vendors": 35,
+    "gl_journal_entries": 927,
+    "gl_journal_lines": 2392,
+    "ap_invoices": 480,
+    "ap_invoice_lines": 970,
+    "invoice_payments": 399,
+    "budgets": 72
+  },
+  "validation": {
+    "journal_entries_balanced": 927,
+    "journal_lines_checked": 2392,
+    "invoice_headers_reconciled": 480,
+    "invoice_lines_reconciled": 970,
+    "invoice_payments_reconciled": 399,
+    "unbalanced_journal_entries": 0,
+    "invoice_reconciliation_failures": 0,
+    "validation_status": "PASS"
+  },
+  "checksums_sha256": {
+    "chart_of_accounts.csv": "6dffe101d263f5557245a0033b86f2cfbae01cdbb097c49c2ef48b19804991a7",
+    "vendors.csv": "cf0da75c6bfea196e95936e7bd5257bbd90544ed3f13a24a0feaf98554c36567",
+    "gl_journal_entries.csv": "8b8314be8f5d7a9211ef6346438e88770c04dd89398728fc3c368880eb944991",
+    "gl_journal_lines.csv": "bf53ce888b57308a0b826a6717fe6546c1bd9b6cdbc9a5404883904ae567dba6",
+    "ap_invoices.csv": "4c4348c26142e5d56b35df73cc67cfb7dd3c8633c756153d5e0dd751bbf123a2",
+    "ap_invoice_lines.csv": "2e025f2a2b623d64397497945f1cf58c60331d40d694a3e0f2ce5c9512f2bb12",
+    "invoice_payments.csv": "b6434b7c27b653e44cf1facec7a4171307408300149cb07a2c02e1168c7f6a99",
+    "budgets.csv": "d274c709b5b731034df1c143a0e0dd39cc33e8c53f53845835d55d0002f1466d"
+  }
+}

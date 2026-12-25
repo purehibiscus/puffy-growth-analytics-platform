@@ -650,3 +650,119 @@ The four tests validate session uniqueness, non-null session IDs, stage dependen
 ### Interpretation and limitations
 
 The corrected dataset is synthetic and was generated using predefined event probabilities. Its funnel conversion rates are demonstration metrics, not estimates of actual Puffy customer performance. The candidate should remain separate from the original dataset until its source configuration, dbt models, and downstream reporting have been explicitly reviewed and validated.
+
+---
+
+# Project 2 — Enterprise Finance, FinOps & AI Accounting
+
+## Overview
+
+An integrated finance and cloud cost intelligence platform built with BigQuery, dbt and Python. It combines general ledger accounting, accounts payable, cash-flow reporting, budget management and cloud FinOps analytics into a consolidated reporting layer.
+
+All finance and cloud billing records in this portfolio project are synthetic datasets created for analytics engineering, financial reporting and demonstration purposes.
+
+## Architecture
+
+```text
+Python Synthetic Data Generators
+              |
+              v
+       BigQuery Raw Layer
+       |              |
+       |              |
+    Finance         FinOps
+       |              |
+       v              v
+   dbt Staging     dbt Staging
+       |              |
+       v              v
+   Finance Marts   FinOps Marts
+       |              |
+       |              v
+       |       Executive FinOps Overview
+       |
+       v
+   Executive Finance Overview
+       |
+       v
+   BI Reporting & Dashboards
+
+
+## Project 2 — Enterprise Finance & Cloud FinOps Intelligence
+An integrated Finance and Cloud Financial Operations (FinOps) analytics platform built with BigQuery, dbt, synthetic enterprise financial data, and Tableau Desktop. The project demonstrates financial reporting, accounts payable monitoring, budget control, cloud-cost allocation, and cloud optimization intelligence.
+
+### Business Capabilities
+
+- **Financial reporting:** Monthly P&L, gross profit, operating income, and cash movement.
+- **Accounts payable:** Invoice aging, overdue balances, and vendor exposure.
+- **Budget control:** Monthly budget-versus-actual analysis and variance monitoring.
+- **Cloud FinOps:** Monthly cloud costs, service-level spending, and project/department cost allocation.
+- **Optimization intelligence:** Prioritized cloud-cost recommendations and estimated savings.
+
+### Technology Stack
+
+- **Data warehouse:** Google BigQuery
+- **Transformation:** dbt Core 1.11.2
+- **Warehouse adapter:** dbt-bigquery 1.11.0
+- **Data visualization:** Tableau Desktop
+- **Data generation:** Python 3.12
+- **Query language:** SQL
+- **Data quality:** dbt schema tests, custom reconciliation tests, and independent validation scripts
+- **Cloud platform:** Google Cloud Platform (GCP)
+
+### Data Models
+
+**Finance**
+- `mart_finance__monthly_pnl`
+- `mart_finance__ap_aging`
+- `mart_finance__budget_vs_actuals`
+- `mart_finance__executive_overview`
+
+**Cloud FinOps**
+- `mart_finops__monthly_service_costs`
+- `mart_finops__project_cost_allocation`
+- `mart_finops__optimization_opportunities`
+- `mart_finops__budget_vs_actuals`
+- `mart_finops__executive_overview`
+
+### Tableau Dashboards
+
+1. Executive Finance Overview I – Revenue & Profitability
+2. Executive Finance Overview II – Operating Performance & Liquidity
+3. Dashboard III – Budget & Expense Control
+4. Dashboard IV – Accounts Payable & Vendor Exposure
+5. Dashboard V – Cloud FinOps: Executive Overview
+6. Dashboard VI – Cloud FinOps: Allocation & Optimization
+
+### Tableau Deliverables
+
+- [Tableau workbook](docs/tableau/workbook/Puffy%20Enterprise%20Finance%20Finops.twb)
+- [Dashboard screenshots](docs/tableau/screenshots/)
+- Tableau Hyper extracts: `docs/tableau/extracts/`
+
+#### Dashboard Preview Images
+
+- [01 – Revenue & Profitability](docs/tableau/screenshots/dashboard-01-revenue-profitability.png)
+- [02 – Operating Performance & Liquidity](docs/tableau/screenshots/dashboard-02-operating-liquidity.png)
+- [03 – Budget & Expense Control](docs/tableau/screenshots/dashboard-03-budget-expense-control.png)
+- [04 – Accounts Payable & Vendor Exposure](docs/tableau/screenshots/dashboard-04-ap-vendor-exposure.png)
+- [05 – Cloud FinOps Executive Overview](docs/tableau/screenshots/dashboard-05-cloud%20finops%20executive%20overview.png)
+- [06 – Cloud FinOps Allocation & Optimization](docs/tableau/screenshots/dashboard-06-allocation%20and%20optimization.png)
+
+The workbook uses live Google BigQuery JDBC connections to the `puffy-platform` project. Access to the underlying BigQuery data and compatible Tableau connectivity is required to refresh the live data sources.
+
+### Validation & Reconciliation
+
+- Finance journal entries: 927 balanced entries validated.
+- Finance journal lines: 2,392 records.
+- Accounts payable: 480 invoices reconciled against invoice lines and payments.
+- Budget data: 72 monthly budget records across 6 expense accounts.
+- Cloud billing: 13,140 synthetic billing records.
+- Cloud cost allocation: allocated costs reconcile to total net cloud costs.
+- Monthly cloud costs: service-level costs reconcile to the executive overview.
+- Optimization opportunities: 12 recommendations with estimated monthly savings of $5,370.
+- Finance and FinOps dbt models include schema tests and custom SQL reconciliation tests.
+
+### Data Disclaimer
+
+All Finance and Cloud FinOps records in this project are synthetic and generated for demonstration, analytics engineering, and portfolio purposes. Cloud billing figures do not represent actual Google Cloud expenditure. Budget variances and optimization savings are illustrative estimates, not actual financial outcomes.

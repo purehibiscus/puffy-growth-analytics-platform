@@ -26,3 +26,23 @@ sources:
 
       - name: shopify_order_items_v2
         identifier: raw_shopify_order_items_v2
+
+  - name: finance_raw
+    database: puffy-platform
+    schema: finance
+    tables:
+      - name: chart_of_accounts
+
+      - name: vendors
+
+      - name: gl_journal_entries
+
+      - name: gl_journal_lines
+
+      - name: ap_invoices
+
+      - name: ap_invoice_lines
+
+      - name: invoice_payments
+
+      - name: budgets

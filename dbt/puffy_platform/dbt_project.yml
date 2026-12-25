@@ -17,6 +17,8 @@ models:
   puffy_platform:
     staging:
       +materialized: view
+      finance:
+        +schema: finance_staging
     intermediate:
       +materialized: view
     marts:

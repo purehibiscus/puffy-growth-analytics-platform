@@ -1,0 +1,79 @@
+version: 2
+
+models:
+  - name: mart_finops__monthly_service_costs
+    description: "Monthly cloud costs and budgets aggregated by service and currency."
+    columns:
+      - name: period
+        data_tests:
+          - not_null
+      - name: service_id
+        data_tests:
+          - not_null
+      - name: gross_cost
+        data_tests:
+          - not_null
+      - name: net_cost
+        data_tests:
+          - not_null
+
+  - name: mart_finops__project_cost_allocation
+    description: "Cloud costs allocated to projects, departments and cost centres."
+    columns:
+      - name: project_id
+        data_tests:
+          - not_null
+      - name: service_id
+        data_tests:
+          - not_null
+      - name: allocated_net_cost
+        data_tests:
+          - not_null
+
+  - name: mart_finops__optimization_opportunities
+    description: "Synthetic cloud cost optimization recommendations."
+    columns:
+      - name: recommendation_id
+        data_tests:
+          - unique
+          - not_null
+      - name: estimated_monthly_savings
+        data_tests:
+          - not_null
+
+  - name: mart_finops__budget_vs_actuals
+    description: "Monthly cloud budget versus actual spending by service."
+    columns:
+      - name: period
+        data_tests:
+          - not_null
+      - name: service_id
+        data_tests:
+          - not_null
+      - name: budget_status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Over Budget', 'Under Budget', 'On Budget', 'No Budget']
+
+  - name: mart_finops__executive_overview
+    description: "Executive monthly overview of synthetic cloud spend, budget performance, project allocation and optimization opportunities."
+    columns:
+      - name: period
+        data_tests:
+          - not_null
+      - name: currency
+        data_tests:
+          - not_null
+      - name: actual_cloud_cost
+        data_tests:
+          - not_null
+      - name: cloud_budget
+        data_tests:
+          - not_null
+      - name: allocated_cloud_cost
+        data_tests:
+          - not_null
+      - name: budget_variance
+        data_tests:
+          - not_null

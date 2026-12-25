@@ -1,0 +1,73 @@
+budget_id,period,invoice_month,service_id,service_description,department,cost_centre,budget_amount,currency,budget_version,budget_status
+BUDGET-2026-01-service-bigquery,2026-01-01,202601,service-bigquery,BigQuery,Data & Analytics,CC-DA-001,11592.0,USD,approved_v1,approved
+BUDGET-2026-01-service-compute,2026-01-01,202601,service-compute,Compute Engine,Engineering,CC-ENG-001,9576.0,USD,approved_v1,approved
+BUDGET-2026-01-service-storage,2026-01-01,202601,service-storage,Cloud Storage,Engineering,CC-ENG-001,3225.6,USD,approved_v1,approved
+BUDGET-2026-01-service-network,2026-01-01,202601,service-network,Networking,Infrastructure,CC-INF-001,4838.4,USD,approved_v1,approved
+BUDGET-2026-01-service-cloudrun,2026-01-01,202601,service-cloudrun,Cloud Run,Engineering,CC-ENG-001,2822.4,USD,approved_v1,approved
+BUDGET-2026-01-service-monitoring,2026-01-01,202601,service-monitoring,Cloud Monitoring,Infrastructure,CC-INF-001,1814.4,USD,approved_v1,approved
+BUDGET-2026-02-service-bigquery,2026-02-01,202602,service-bigquery,BigQuery,Data & Analytics,CC-DA-001,11592.0,USD,approved_v1,approved
+BUDGET-2026-02-service-compute,2026-02-01,202602,service-compute,Compute Engine,Engineering,CC-ENG-001,9576.0,USD,approved_v1,approved
+BUDGET-2026-02-service-storage,2026-02-01,202602,service-storage,Cloud Storage,Engineering,CC-ENG-001,3225.6,USD,approved_v1,approved
+BUDGET-2026-02-service-network,2026-02-01,202602,service-network,Networking,Infrastructure,CC-INF-001,4838.4,USD,approved_v1,approved
+BUDGET-2026-02-service-cloudrun,2026-02-01,202602,service-cloudrun,Cloud Run,Engineering,CC-ENG-001,2822.4,USD,approved_v1,approved
+BUDGET-2026-02-service-monitoring,2026-02-01,202602,service-monitoring,Cloud Monitoring,Infrastructure,CC-INF-001,1814.4,USD,approved_v1,approved
+BUDGET-2026-03-service-bigquery,2026-03-01,202603,service-bigquery,BigQuery,Data & Analytics,CC-DA-001,11592.0,USD,approved_v1,approved
+BUDGET-2026-03-service-compute,2026-03-01,202603,service-compute,Compute Engine,Engineering,CC-ENG-001,9576.0,USD,approved_v1,approved
+BUDGET-2026-03-service-storage,2026-03-01,202603,service-storage,Cloud Storage,Engineering,CC-ENG-001,3225.6,USD,approved_v1,approved
+BUDGET-2026-03-service-network,2026-03-01,202603,service-network,Networking,Infrastructure,CC-INF-001,4838.4,USD,approved_v1,approved
+BUDGET-2026-03-service-cloudrun,2026-03-01,202603,service-cloudrun,Cloud Run,Engineering,CC-ENG-001,2822.4,USD,approved_v1,approved
+BUDGET-2026-03-service-monitoring,2026-03-01,202603,service-monitoring,Cloud Monitoring,Infrastructure,CC-INF-001,1814.4,USD,approved_v1,approved
+BUDGET-2026-04-service-bigquery,2026-04-01,202604,service-bigquery,BigQuery,Data & Analytics,CC-DA-001,11592.0,USD,approved_v1,approved
+BUDGET-2026-04-service-compute,2026-04-01,202604,service-compute,Compute Engine,Engineering,CC-ENG-001,9576.0,USD,approved_v1,approved
+BUDGET-2026-04-service-storage,2026-04-01,202604,service-storage,Cloud Storage,Engineering,CC-ENG-001,3225.6,USD,approved_v1,approved
+BUDGET-2026-04-service-network,2026-04-01,202604,service-network,Networking,Infrastructure,CC-INF-001,4838.4,USD,approved_v1,approved
+BUDGET-2026-04-service-cloudrun,2026-04-01,202604,service-cloudrun,Cloud Run,Engineering,CC-ENG-001,2822.4,USD,approved_v1,approved
+BUDGET-2026-04-service-monitoring,2026-04-01,202604,service-monitoring,Cloud Monitoring,Infrastructure,CC-INF-001,1814.4,USD,approved_v1,approved
+BUDGET-2026-05-service-bigquery,2026-05-01,202605,service-bigquery,BigQuery,Data & Analytics,CC-DA-001,11592.0,USD,approved_v1,approved
+BUDGET-2026-05-service-compute,2026-05-01,202605,service-compute,Compute Engine,Engineering,CC-ENG-001,9576.0,USD,approved_v1,approved
+BUDGET-2026-05-service-storage,2026-05-01,202605,service-storage,Cloud Storage,Engineering,CC-ENG-001,3225.6,USD,approved_v1,approved
+BUDGET-2026-05-service-network,2026-05-01,202605,service-network,Networking,Infrastructure,CC-INF-001,4838.4,USD,approved_v1,approved
+BUDGET-2026-05-service-cloudrun,2026-05-01,202605,service-cloudrun,Cloud Run,Engineering,CC-ENG-001,2822.4,USD,approved_v1,approved
+BUDGET-2026-05-service-monitoring,2026-05-01,202605,service-monitoring,Cloud Monitoring,Infrastructure,CC-INF-001,1814.4,USD,approved_v1,approved
+BUDGET-2026-06-service-bigquery,2026-06-01,202606,service-bigquery,BigQuery,Data & Analytics,CC-DA-001,11592.0,USD,approved_v1,approved
+BUDGET-2026-06-service-compute,2026-06-01,202606,service-compute,Compute Engine,Engineering,CC-ENG-001,9576.0,USD,approved_v1,approved
+BUDGET-2026-06-service-storage,2026-06-01,202606,service-storage,Cloud Storage,Engineering,CC-ENG-001,3225.6,USD,approved_v1,approved
+BUDGET-2026-06-service-network,2026-06-01,202606,service-network,Networking,Infrastructure,CC-INF-001,4838.4,USD,approved_v1,approved
+BUDGET-2026-06-service-cloudrun,2026-06-01,202606,service-cloudrun,Cloud Run,Engineering,CC-ENG-001,2822.4,USD,approved_v1,approved
+BUDGET-2026-06-service-monitoring,2026-06-01,202606,service-monitoring,Cloud Monitoring,Infrastructure,CC-INF-001,1814.4,USD,approved_v1,approved
+BUDGET-2026-07-service-bigquery,2026-07-01,202607,service-bigquery,BigQuery,Data & Analytics,CC-DA-001,11592.0,USD,approved_v1,approved
+BUDGET-2026-07-service-compute,2026-07-01,202607,service-compute,Compute Engine,Engineering,CC-ENG-001,9576.0,USD,approved_v1,approved
+BUDGET-2026-07-service-storage,2026-07-01,202607,service-storage,Cloud Storage,Engineering,CC-ENG-001,3225.6,USD,approved_v1,approved
+BUDGET-2026-07-service-network,2026-07-01,202607,service-network,Networking,Infrastructure,CC-INF-001,4838.4,USD,approved_v1,approved
+BUDGET-2026-07-service-cloudrun,2026-07-01,202607,service-cloudrun,Cloud Run,Engineering,CC-ENG-001,2822.4,USD,approved_v1,approved
+BUDGET-2026-07-service-monitoring,2026-07-01,202607,service-monitoring,Cloud Monitoring,Infrastructure,CC-INF-001,1814.4,USD,approved_v1,approved
+BUDGET-2026-08-service-bigquery,2026-08-01,202608,service-bigquery,BigQuery,Data & Analytics,CC-DA-001,11592.0,USD,approved_v1,approved
+BUDGET-2026-08-service-compute,2026-08-01,202608,service-compute,Compute Engine,Engineering,CC-ENG-001,9576.0,USD,approved_v1,approved
+BUDGET-2026-08-service-storage,2026-08-01,202608,service-storage,Cloud Storage,Engineering,CC-ENG-001,3225.6,USD,approved_v1,approved
+BUDGET-2026-08-service-network,2026-08-01,202608,service-network,Networking,Infrastructure,CC-INF-001,4838.4,USD,approved_v1,approved
+BUDGET-2026-08-service-cloudrun,2026-08-01,202608,service-cloudrun,Cloud Run,Engineering,CC-ENG-001,2822.4,USD,approved_v1,approved
+BUDGET-2026-08-service-monitoring,2026-08-01,202608,service-monitoring,Cloud Monitoring,Infrastructure,CC-INF-001,1814.4,USD,approved_v1,approved
+BUDGET-2026-09-service-bigquery,2026-09-01,202609,service-bigquery,BigQuery,Data & Analytics,CC-DA-001,11592.0,USD,approved_v1,approved
+BUDGET-2026-09-service-compute,2026-09-01,202609,service-compute,Compute Engine,Engineering,CC-ENG-001,9576.0,USD,approved_v1,approved
+BUDGET-2026-09-service-storage,2026-09-01,202609,service-storage,Cloud Storage,Engineering,CC-ENG-001,3225.6,USD,approved_v1,approved
+BUDGET-2026-09-service-network,2026-09-01,202609,service-network,Networking,Infrastructure,CC-INF-001,4838.4,USD,approved_v1,approved
+BUDGET-2026-09-service-cloudrun,2026-09-01,202609,service-cloudrun,Cloud Run,Engineering,CC-ENG-001,2822.4,USD,approved_v1,approved
+BUDGET-2026-09-service-monitoring,2026-09-01,202609,service-monitoring,Cloud Monitoring,Infrastructure,CC-INF-001,1814.4,USD,approved_v1,approved
+BUDGET-2026-10-service-bigquery,2026-10-01,202610,service-bigquery,BigQuery,Data & Analytics,CC-DA-001,11592.0,USD,approved_v1,approved
+BUDGET-2026-10-service-compute,2026-10-01,202610,service-compute,Compute Engine,Engineering,CC-ENG-001,9576.0,USD,approved_v1,approved
+BUDGET-2026-10-service-storage,2026-10-01,202610,service-storage,Cloud Storage,Engineering,CC-ENG-001,3225.6,USD,approved_v1,approved
+BUDGET-2026-10-service-network,2026-10-01,202610,service-network,Networking,Infrastructure,CC-INF-001,4838.4,USD,approved_v1,approved
+BUDGET-2026-10-service-cloudrun,2026-10-01,202610,service-cloudrun,Cloud Run,Engineering,CC-ENG-001,2822.4,USD,approved_v1,approved
+BUDGET-2026-10-service-monitoring,2026-10-01,202610,service-monitoring,Cloud Monitoring,Infrastructure,CC-INF-001,1814.4,USD,approved_v1,approved
+BUDGET-2026-11-service-bigquery,2026-11-01,202611,service-bigquery,BigQuery,Data & Analytics,CC-DA-001,11592.0,USD,approved_v1,approved
+BUDGET-2026-11-service-compute,2026-11-01,202611,service-compute,Compute Engine,Engineering,CC-ENG-001,9576.0,USD,approved_v1,approved
+BUDGET-2026-11-service-storage,2026-11-01,202611,service-storage,Cloud Storage,Engineering,CC-ENG-001,3225.6,USD,approved_v1,approved
+BUDGET-2026-11-service-network,2026-11-01,202611,service-network,Networking,Infrastructure,CC-INF-001,4838.4,USD,approved_v1,approved
+BUDGET-2026-11-service-cloudrun,2026-11-01,202611,service-cloudrun,Cloud Run,Engineering,CC-ENG-001,2822.4,USD,approved_v1,approved
+BUDGET-2026-11-service-monitoring,2026-11-01,202611,service-monitoring,Cloud Monitoring,Infrastructure,CC-INF-001,1814.4,USD,approved_v1,approved
+BUDGET-2026-12-service-bigquery,2026-12-01,202612,service-bigquery,BigQuery,Data & Analytics,CC-DA-001,11592.0,USD,approved_v1,approved
+BUDGET-2026-12-service-compute,2026-12-01,202612,service-compute,Compute Engine,Engineering,CC-ENG-001,9576.0,USD,approved_v1,approved
+BUDGET-2026-12-service-storage,2026-12-01,202612,service-storage,Cloud Storage,Engineering,CC-ENG-001,3225.6,USD,approved_v1,approved
+BUDGET-2026-12-service-network,2026-12-01,202612,service-network,Networking,Infrastructure,CC-INF-001,4838.4,USD,approved_v1,approved
+BUDGET-2026-12-service-cloudrun,2026-12-01,202612,service-cloudrun,Cloud Run,Engineering,CC-ENG-001,2822.4,USD,approved_v1,approved
+BUDGET-2026-12-service-monitoring,2026-12-01,202612,service-monitoring,Cloud Monitoring,Infrastructure,CC-INF-001,1814.4,USD,approved_v1,approved
